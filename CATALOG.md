@@ -7,6 +7,7 @@
 | Kartik and Tripurasundari Sambad | unassessed | false | 24 | [an-100-kartikandtripurasundarisambad.md](texts/devanagari/an-100-kartikandtripurasundarisambad.md) |
 | Basundhara Katha | new | true | 34 | [an-101-basundhara-katha.md](texts/devanagari/an-101-basundhara-katha.md) |
 | Gunakarunamaya Biu | mixed | true | 4 | [an-102-gunakarunamaya-biu.md](texts/devanagari/an-102-gunakarunamaya-biu.md) |
+| Gunakarunamaya Biu | mixed | true | 4 | [an-102-gunakarunamaya-biu.md (IAST)](texts/romanized/an-102-gunakarunamaya-biu.md) |
 | Madhava Nidana | unassessed | false | 2 | [an-12.md](texts/devanagari/an-12.md) |
 | Ragmala | unassessed | false | 281 | [an-13.md](texts/devanagari/an-13.md) |
 | Chanakyasara Samgraha | unassessed | false | 79 | [an-16.md](texts/devanagari/an-16.md) |
@@ -47,15 +48,25 @@
 | Bhajan | unassessed | false | 7 | [an-77-bhajan.md](texts/devanagari/an-77-bhajan.md) |
 | स्वस्थानी | unassessed | false | 12 | [an-78-1.md](texts/devanagari/an-78-1.md) |
 | 21 Tara Sotra (Gold Writing) | sa | true | 15 | [an-87-21-tara-sotra.md](texts/devanagari/an-87-21-tara-sotra.md) |
+| 21 Tara Sotra (Gold Writing) | sa | true | 15 | [an-87-21-tara-sotra.md (IAST)](texts/romanized/an-87-21-tara-sotra.md) |
 | Carya git | mixed | true | 89 | [an-88-carya-git.md](texts/devanagari/an-88-carya-git.md) |
+| Carya git | mixed | true | 89 | [an-88-carya-git.md (IAST)](texts/romanized/an-88-carya-git.md) |
 | Pancharakshya Path | sa | true | 22 | [an-89-pancharakshya-path.md](texts/devanagari/an-89-pancharakshya-path.md) |
+| Pancharakshya Path | sa | true | 22 | [an-89-pancharakshya-path.md (IAST)](texts/romanized/an-89-pancharakshya-path.md) |
 | Ashtami Bartha Katha | new | true | 300 | [an-90-ashtami-bartha-katha.md](texts/devanagari/an-90-ashtami-bartha-katha.md) |
 | Amoghapāśahṛdaya Mahāyāna Sūtra | sa | true | 36 | [an-91-amoha-paas-lokeshwor-path.md](texts/devanagari/an-91-amoha-paas-lokeshwor-path.md) |
+| Amoghapāśahṛdaya Mahāyāna Sūtra | sa | true | 36 | [an-91-amoha-paas-lokeshwor-path.md (IAST)](texts/romanized/an-91-amoha-paas-lokeshwor-path.md) |
 | Namasangati | sa | true | 19 | [an-92-namsangati.md](texts/devanagari/an-92-namsangati.md) |
+| Namasangati | sa | true | 19 | [an-92-namsangati.md (IAST)](texts/romanized/an-92-namsangati.md) |
 | Mahayan Sutra | sa | true | 198 | [an-93-mahayan-sutra.md](texts/devanagari/an-93-mahayan-sutra.md) |
+| Mahayan Sutra | sa | true | 198 | [an-93-mahayan-sutra.md (IAST)](texts/romanized/an-93-mahayan-sutra.md) |
 | Karanya Biu Paath | sa | true | 198 | [an-94-karanya-biu-paath.md](texts/devanagari/an-94-karanya-biu-paath.md) |
-| Bali Raja Sambodan Katha | mixed | true | 32 | [an-95-bali-raja-sambodan-katha.md](texts/devanagari/an-95-bali-raja-sambodan-katha.md) |
+| Karanya Biu Paath | sa | true | 198 | [an-94-karanya-biu-paath.md (IAST)](texts/romanized/an-94-karanya-biu-paath.md) |
+| Bali Raja Sambodan Katha | mixed | true | 34 | [an-95-bali-raja-sambodan-katha.md](texts/devanagari/an-95-bali-raja-sambodan-katha.md) |
+| Bali Raja Sambodan Katha | mixed | true | 34 | [an-95-bali-raja-sambodan-katha.md (IAST)](texts/romanized/an-95-bali-raja-sambodan-katha.md) |
 | Debya Awadan | sa | true | 67 | [an-96-debya-awadan.md](texts/devanagari/an-96-debya-awadan.md) |
+| Debya Awadan | sa | true | 67 | [an-96-debya-awadan.md (IAST)](texts/romanized/an-96-debya-awadan.md) |
 | Uposadh Badhan | sa | true | 6 | [an-97-uposadh-badhan.md](texts/devanagari/an-97-uposadh-badhan.md) |
+| Uposadh Badhan | sa | true | 6 | [an-97-uposadh-badhan.md (IAST)](texts/romanized/an-97-uposadh-badhan.md) |
 | Kapisa Awadan | new | true | 184 | [an-98-kapisa-awadan.md](texts/devanagari/an-98-kapisa-awadan.md) |
 | Bichitra Karni Awadan | new | true | 27 | [an-99-bichitra-karni-awadan.md](texts/devanagari/an-99-bichitra-karni-awadan.md) |

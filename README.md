@@ -5,8 +5,7 @@ Transcriptions of the Nepalbhasa manuscripts of [Archive Nepal](https://www.arch
 
 The pages are manuscripts in Prachalit and Devanāgarī script digitised with UNESCO and the Asha Archives, transcribed
 by volunteers (some by automatic transcription, some proofread). Of the 87 Index pages in the category, 57 have
-transcribed pages and are converted here, one file per Index with its pages in order and page markers
-(`<!-- page N -->`). Each file's front matter gives the Wikisource Index page, the scan, the number of pages and
+transcribed pages and are converted here, one file per Index with its pages in order. Each file's front matter gives the Wikisource Index page, the scan, the number of pages and
 their proofreading levels (Wikisource's levels 1–4; level 3 is proofread, level 4 validated).
 
 Wikisource labels the whole category `new` (Nepal Bhasa), but the manuscripts are in several languages. For the 16
@@ -16,8 +15,8 @@ story collection and the Uposadha vrata), `mixed` (Sanskrit with Newar glosses o
 sambodhana, Guṇakāruṇamaya) or `new` (Newar prose with Sanskrit verses: Svayambhū Purāṇa, Aṣṭamī vrata kathā, Kapiśa
 and Vicitrakarṇī avadāna, Vasundharā kathā). The other 41 files are `unassessed` (they are not Buddhist; most are
 Newar songs and tales). The automatic Nepali and English machine translations that Wikisource's transcription adds
-after the manuscript text on each page were removed from these 16 files (the count is `machine_translations_removed`);
-they remain in the first commit. The pages Wikisource had left as unproofread OCR in five of the Sanskrit and mixed texts (Pañcarakṣā, Kāraṇḍavyūha,
+after the manuscript text on each page have been removed (the count of passages in each file is
+`machine_translations_removed`); they remain in the first commit. The pages Wikisource had left as unproofread OCR in five of the Sanskrit and mixed texts (Pañcarakṣā, Kāraṇḍavyūha,
 Uposadha vrata, Bali Rāja, Guṇakāruṇamaya; 194 pages) were re-read against the manuscript scans and rewritten; the
 front matter says `proofread` and the corrections are in `errata/`. The manuscripts are in difficult hands (several
 of them Prachalit), so some readings are uncertain, `…` marks illegible words, and the pages should still be
@@ -27,3 +26,27 @@ Each file has `buddhist: true` or `false`; the MEOBTIS index lists the Sanskrit
 Buddhist ones.
 
 See [CATALOG.md](CATALOG.md) for the list.
+
+## Markdown layout
+
+The files are written to be read as they stand, in the same way in every MEOBTIS source repository:
+
+- A title, headings for chapters and sections, one paragraph per line, and one verse line per line with a blank line
+  between stanzas.
+- Section and verse numbers are kept. Line numbers, printed page numbers and manuscript folio numbers are left out;
+  cite from the printed edition or the source.
+- Words divided at a line end are joined.
+- Ordinary Markdown: signs in the text that Markdown would read as markup are escaped with a backslash.
+
+## Conversion
+
+    python3 scripts/format_texts.py
+
+It needs Python 3 and no other package; `scripts/readable.py` holds the rules shared by the MEOBTIS source
+repositories and `scripts/layout.py` the steps shared by this script and its siblings. The script converts the files that are still in the as-transcribed layout (front matter `plain: true`) and
+leaves the others as they are, so a second run changes nothing. Manuscript lines are joined into paragraphs, also
+across a page break where the text runs on; each verse closed by a number between double dandas is set apart, in
+lines where its dandas divide it clearly; page markers and bare leaf numbers are removed. Machine translations that
+follow the manuscript text on a page are removed, from the files listed in the script (`TRANSLATED`). A romanised file is laid out from its
+Devanāgarī source, line for line. The script also writes `CATALOG.md`. To run it again after changing a rule,
+restore the transcribed files first (`git checkout d855cc0 -- texts`).
