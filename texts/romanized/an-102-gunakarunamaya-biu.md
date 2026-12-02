@@ -1,18 +1,18 @@
 ---
-title: "Gunakarunamaya Biu"
+title: "Guṇakāraṇḍavyūha"
 wikisource_index: "https://wikisource.org/wiki/Index%3AAN_102_Gunakarunamaya_Biu.pdf"
 source_url: "https://wikisource.org/wiki/Index%3AAN_102_Gunakarunamaya_Biu.pdf"
-language: mixed
+language: sa
 script: iast
 buddhist: true
-language_note: "Sanskrit with Newar or Old Newar glosses and songs (assessed by reading samples)"
+language_note: "Sanskrit; the manuscript has Newar glosses, which are not transcribed"
 machine_translations_removed: 0
 transliterated_from: "texts/devanagari/an-102-gunakarunamaya-biu.md"
 transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written . and ..; "·" separates two consonants that would otherwise read as one letter (p·h), and stands for the Devanāgarī abbreviation dot.
 source_scan: "https://commons.wikimedia.org/wiki/File:AN_102_Gunakarunamaya_Biu.pdf"
 pages: 4
 proofreading: "level 1: 4"
@@ -20,9 +20,11 @@ proofread: "second pass against the scan, 2026-11-22; pages 1, 2, 33, 60"
 note: "Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR."
 ---
 
-# Gunakarunamaya Biu
+# Guṇakāraṇḍavyūha
 
-oṃ namaḥ śrīratnatrayāya .. oṃ namaḥ śrīsarvvavuddhabodhisatve(bhyaḥ) .. yaḥ śrīghananāmā mahāvuddhaḥ sarvvalokādhipā jinaḥ śrīnāthaṃ … gatalokaga … rthī .. 1 ..
+oṃ namaḥ śrīratnatrayāya ..  
+oṃ namaḥ śrīsarvvavuddhabodhisatve(bhyaḥ) ..  
+yaḥ śrīghananāmā mahāvuddhaḥ sarvvalokādhipā jinaḥ śrīnāthaṃ … gatalokaga … rthī .. 1 ..
 
 yā śrībhagavatīdevī sarvvadharmmavipaścitaḥ .  
 tasyā e ki prasādena vakṣyāmi vodhisādhanaṃ .. 2 ..

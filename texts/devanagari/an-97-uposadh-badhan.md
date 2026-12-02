@@ -1,5 +1,5 @@
 ---
-title: "Uposadh Badhan"
+title: "Uposadhāvadāna"
 wikisource_index: "https://wikisource.org/wiki/Index%3AAN_97_Uposadh_Badhan.pdf"
 source_url: "https://wikisource.org/wiki/Index%3AAN_97_Uposadh_Badhan.pdf"
 language: sa
@@ -14,7 +14,7 @@ proofread: "second pass against the scan, 2026-11-22; pages 2, 3, 4, 5, 6"
 note: "Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR."
 ---
 
-# Uposadh Badhan
+# Uposadhāvadāna
 
 श्री उपोषधा बदान वाशिध्रक चोघारंड पत्र १३
 

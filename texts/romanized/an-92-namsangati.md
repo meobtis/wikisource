@@ -1,5 +1,5 @@
 ---
-title: "Namasangati"
+title: "Nāmasaṅgīti"
 wikisource_index: "https://wikisource.org/wiki/Index%3AAN_92_Namsangati.pdf"
 source_url: "https://wikisource.org/wiki/Index%3AAN_92_Namsangati.pdf"
 language: sa
@@ -12,43 +12,43 @@ transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written . and ..; "·" separates two consonants that would otherwise read as one letter (p·h), and stands for the Devanāgarī abbreviation dot.
 source_scan: "https://commons.wikimedia.org/wiki/File:AN_92_Namsangati.pdf"
 pages: 19
 proofreading: "level 3: 19"
 note: "Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR."
 ---
 
-# Namasangati
+# Nāmasaṅgīti
 
-1 oṃ namāe vuddhāya .. gurūve namāe dharmmāya : tārane namāe saṃghāya .. ma krakṣā pātāle jebhukṣaṃgā : phanimaṇi kiranā : dhyaṣṭhasarvāndha ndrā : trimukṣaṃ dvāra bhutaṃ : muṇī varavacanaṃṃ guruṃtamāyānti : sarvya kṣākumbhāṇu kinna candrā : garūḍa hariharā sakrabramhāti daivā haṃvārayāmi : praṇamita śilasā. tnaṃ mahāyāna gurutaṃ .. ḥ .. namo yu maṃjunāthāya namo .. .. athavarjadharaśrīmāna durdāntatra
+1 oṃ namo vuddhāya .. gurūve namo dharmmāya : tārane namo saṃghāya .. ma krakṣā pātāle jebhukṣaṃgā : phanimaṇi kiranā : dhyaṣṭhasarvāndha ndrā : trimukṣaṃ dvāra bhutaṃ : muṇī varavacanaṃṃ guruṃtamāyānti : sarvya kṣākumbhāṇu kinna candrā : garūḍa hariharā sakrabramhāti daivā haṃvārayāmi : praṇamita śilasā. tnaṃ mahāyāna gurutaṃ .. ḥ .. namo yu maṃjunāthāya namo .. .. athavarjadharaśrīmāna durdāntatra
 
 hatame namo .. edevāsānatimeru : vacakanakamayamaṇḍileyaca kālā : kailāsya trivirāse : pramudita hṛdayājrecavidyādhare āyāntu : sutakāmā asurasuraganā : siddhigandharvanāgāya pujāyacopacāre : stri bhūvananamitaṃ : medanihurabhaya bhakaptā dcāya namo dharmāya namo saṃghāya .. .. oṃ namo śrī mahā makaparastai lokya vijayīvīro guhyacātkūliśeśvara
 
 .. 1 ..
 
 vibuddha : puṇḍalīkākṣa : posphulakamalānana : ..  
-porāraya vajravalaṃ : sāekareṇa muhurmahu .. 2 ..
+porāraya vajravalaṃ : sokareṇa muhurmahu .. 2 ..
 
 bhṛkuti talaṃga pramukhai : ratnataivajrapāṇibhi : ..  
 durdāntatramakaivīrai : vīravībhatsarūpibhi .. 3 ..
 
-ullālayabhi sāekarai : prasphullavajrakāeṭibhi : ..  
+ullālayabhi sokarai : prasphullavajrakoṭibhi : ..  
 prajñopāyamahākarūṇā : jragadarthakalaipalai : 4 ..  
-haṣtabhuṣtāśayamūditai krāedhavigraharūpibhi ..  
+haṣtabhuṣtāśayamūditai krodhavigraharūpibhi ..  
 vuddhakṛtyakarainārtha : sārddha praṇantavigrahai .. 5 ..
 
 praṇamya nātha saṃbuddha : bhagavantaṃ tathāgata ..  
 kṛtāñjalipuṭo bhutvā : indramāhasthitoḍagrata .. 6 ..
 
-marddhitāya mamārthāya : anukampāyemevibho : māyājālābhisamvāedhi : yathālābhi bhavāmyahaṃ .. 7 ..
+marddhitāya mamārthāya : anukampāyemevibho : māyājālābhisamvodhi : yathālābhi bhavāmyahaṃ .. 7 ..
 
 ajñānapaṃkamagnānāṃ : kleśavyākulacetasā : hitāyasarvasatvānāṃ : manuttaraphalāptaya .. 8 ..
 
 prakāśayatu sambuddha : bhagavānsāstā jatgurū : ..  
 mahā samayatatvajña : indriyāsaya vitpara .. 9 ..
 
-bhagavān jñānakāyasya : mahāeṣṇīṣasya gṛyate ..  
+bhagavān jñānakāyasya : mahoṣṇīṣasya gṛyate ..  
 maṃjuśrījñānasa .  
 tvasya : jñānamutte svayambhuva .. 10 ..
 
@@ -70,9 +70,9 @@ prakāśayiṣya satvānāṃ : yathārsayaviśeṣaṭa ..
 asyaṣakleśanāsāya : a śeṣajñānahānaya .. 15 ..
 
 evaṃmadhya guhyandro bajrapāṇitathāgat ..  
-kṛtāñjalipuṭāe bhutvā : prakakāyasthito ' grata .. 16 ..
+kṛtāñjalipuṭo bhutvā : prakakāyasthito ' grata .. 16 ..
 
-adhyekhanajñāṇa gā thāṣāedaśa .. .. athaśākyamuni bhagavānsaṃbuddhodvīpadotama .. 1 ..
+adhyekhanajñāṇa gā thāṣodaśa .. .. athaśākyamuni bhagavānsaṃbuddhodvīpadotama .. 1 ..
 
 smitaśandasyalokānāṃmapā yatrayaśodhana ..  
 stailokyabhāsakalena : caturmārālisāsanaṃ .. 2 ..
@@ -91,14 +91,14 @@ tatsādhu deśayāmeṣa : ahaṃte guhyakādhipa ..
 
 prativacanagā thāṣat ..  
 athasākyamuni bhagavāna : sakala mantrakula mahat ..  
-mantravidyādharaṃkula : vyavalāeka kulaṃtraya .. 1 ..
+mantravidyādharaṃkula : vyavaloka kulaṃtraya .. 1 ..
 
-lāekā lāekāettaraṃkula : lāekālāekakulaṃ mahat ..  
-mahāmudrākulaṃ cāgra : mahāeṣhīṣakulaṃ mahat .. 2 ..
+lokā lokottaraṃkula : lokālokakulaṃ mahat ..  
+mahāmudrākulaṃ cāgra : mahoṣhīṣakulaṃ mahat .. 2 ..
 
-ṣaṭkurāevalāekamalāgāthā dve .. 1 ..
+ṣaṭkurovalokamalāgāthā dve .. 1 ..
 
-imā ṣatmantra rājānaṃ : saṃyuktomadvayāe : anutpādadharmī ṇī gāthā bhāṣante samagirāṃmpate .. 1 ..
+imā ṣatmantra rājānaṃ : saṃyuktomadvayo : anutpādadharmī ṇī gāthā bhāṣante samagirāṃmpate .. 1 ..
 
 a ā i ī u ū e ai o au aṃ a ..  
 sṭhito hudi jñānamurttirahaṃ buddho vuddhānāṃdhvavarttinā .. 2 ..
@@ -157,9 +157,8 @@ daśajñānavisuddhadhṛka .. 17 ..
 
 daśākārodaśāthārtho : mūnindrodaśavalo vibhu .. aśeṣaviśvārthakāro : daśākārovaśi mahān .. ḥ .. anādinikṣapaṃcātmā suddhātmā tathatātmaka .. bhutavādi yathāvādi tathākāli anayonyavān .. 18 ..
 
-advayo dvayavādī caḥ bhūtakoṭivyavasṭhita .. nairātmyasiṃhanīrā
-
-da : kūṭītthamṛgabhītkara .. 6 ..
+advayo dvayavādī caḥ bhūtakoṭivyavasṭhita ..  
+nairātmyasiṃhanīrā da : kūṭītthamṛgabhītkara .. 6 ..
 
 sarvvatragomodyagati : tathāgatamanojrava jrino jritālivijrayi : cakravarttimahāvala .. 7 ..
 
@@ -241,9 +240,7 @@ hāhāhāso nirghoṣo vajraghoṣo batrakṣara .. 9 ..
 maṃjughoṣo mahānāda : stailokyā karavā mahān ..  
 ākāśaghātuparyyanto : ghoṣā ghauṣomatāmvara .. 10 ..
 
-ādarśaṇajñānagāthā pādonā sādodaśa .. .. tathatābhutanairātmyabhūtakoṭiraṇakṣara .. śunyatāvā
-
-divṛṣabho : gambhīrodāragarjana .. 1 ..
+ādarśaṇajñānagāthā pādonā sādodaśa .. .. tathatābhutanairātmyabhūtakoṭiraṇakṣara .. śunyatāvā divṛṣabho : gambhīrodāragarjana .. 1 ..
 
 dharmasaṃkhomahāśabdo dharmagaṇḍimahāraṇa ..  
 apratisṭhitanirvāno daśadigdhamaduṃndubhi .. 2 ..
@@ -320,9 +317,9 @@ stailokyatilaka krāntā śrīmān kṣatramaṇḍala daśadigvomaparyyanto dha
 
 jagachatraikaviro maitrīkaruṇamaṇḍala padmanṛtyaśvarā śrīmān ratnachatro mahāvibhu .. 29 ..
 
-sarvavuddhamahārājā sarvavuddhatmabhāvadhṛk : sarvavuddhamahāyoga sarvavuddhakasāsana .. 30 ... vajraratnābhiṣekaśrī sarvasnādhī
-
-peśvara .. sarvalokyaśvarapatī sarvavajradharādhipa .. 31 ..
+sarvavuddhamahārājā sarvavuddhatmabhāvadhṛk : sarvavuddhamahāyoga sarvavuddhakasāsana .. 30 ...  
+vajraratnābhiṣekaśrī sarvasnādhī peśvara ..  
+sarvalokyaśvarapatī sarvavajradharādhipa .. 31 ..
 
 sarvabuddhamahācitta sarvavuddhamanogati sarvavuddhamahākāya sarvavuddhasarasvati .. 32 ..
 
@@ -346,7 +343,8 @@ sarvadharmābhisayo bhūtāṃtamaṇiraṃgadhṛka .. 41 ..
 
 smitīta śuprasaṃnātmāsamyaksaṃvuddhavodhidhṛka pratyavyakṣa sarvavuddhānāṃ jñānācitsaprabhāsvara .. 42 ..
 
-pratyavya kṣanājñānagāthā dvācatvāriṃśata : .. iṣṭāthasādhakapara sarvopāyaviśodhaka sarvasatvattamo nārtha sarvasatvapramocaka .. 1 ..
+pratyavya kṣanājñānagāthā dvācatvāriṃśata : ..  
+iṣṭāthasādhakapara sarvopāyaviśodhaka sarvasatvattamo nārtha sarvasatvapramocaka .. 1 ..
 
 kleśasaṃjñāmaśuraika ajñānaripūda ryyahā : dhiśrīgrāradhara śrīman vīrabībhatsarupadhṛka .. 2 ..
 
@@ -392,9 +390,7 @@ nānāyāyananayoyāya jagadarthavibhāvaka ..
 yānastrīyāniryāta ..  
 ekayānaphalesṭhita .. 1 ..
 
-kleśadhātuvi suddhātmā krasadhāttukṣayaṃkala odyodadhisamuttīrṇo yogakāṃtāraṇīsuta ..
-
-rthakṛt . sarvasaṃjñāprahīnā thovijñānārthī nirodhaghṛka sarvasatvamanoviṣaya sarvasatvamanogati .. .. sarvasatvamanotasṭha stacittasamatāgatasarva satva manolhādi sarvasatvamanorati .. .. siddhāntovitramāpreta sarvatrānti vivarjrita nisadvigdharmmatitryartha sarvārthatriguṇātmaka .. .. paṃcaskaṃdhārthastrikā la sarvakṣanavibhāvaka .. ekakṣanābhisambuddha sarvabuddhasvabhāvadhṛka .. .. anagakāyakāyāgyra kāyakoṭivibhāvaka aśeṣarupasaṃdarśi ratnaketumahāmṛni .. .. samatānajñānagāthācaturviśati : .. .. sarvvasavuddhavodhavyo buddhavodhiranuttara .. anantakṣaro mantrayoni mahāmantrakulaṃtraya .. .. sarvamaṃtrārthajanako mahāvinduraṇakṣara .. paṃcākṣaromahāśunyavinduśunya ṣatakṣara .. .. sarvvakālābhijña samādhikulagotravit .. samādhikāya kāyāgyra sarvasaṃbhogakāyadhṛka .. nirmmānakāya kāyāgayre buddha nirmāna vaṃśadhṛka .. daśādi gvīsvanirmāno yathāvajragadarthakṛt .. 5 ..
+kleśadhātuvi suddhātmā krasadhāttukṣayaṃkala odyodadhisamuttīrṇo yogakāṃtāraṇīsuta .. rthakṛt . sarvasaṃjñāprahīnā thovijñānārthī nirodhaghṛka sarvasatvamanoviṣaya sarvasatvamanogati .. .. sarvasatvamanotasṭha stacittasamatāgatasarva satva manolhādi sarvasatvamanorati .. .. siddhāntovitramāpreta sarvatrānti vivarjrita nisadvigdharmmatitryartha sarvārthatriguṇātmaka .. .. paṃcaskaṃdhārthastrikā la sarvakṣanavibhāvaka .. ekakṣanābhisambuddha sarvabuddhasvabhāvadhṛka .. .. anagakāyakāyāgyra kāyakoṭivibhāvaka aśeṣarupasaṃdarśi ratnaketumahāmṛni .. .. samatānajñānagāthācaturviśati : .. .. sarvvasavuddhavodhavyo buddhavodhiranuttara .. anantakṣaro mantrayoni mahāmantrakulaṃtraya .. .. sarvamaṃtrārthajanako mahāvinduraṇakṣara .. paṃcākṣaromahāśunyavinduśunya ṣatakṣara .. .. sarvvakālābhijña samādhikulagotravit .. samādhikāya kāyāgyra sarvasaṃbhogakāyadhṛka .. nirmmānakāya kāyāgayre buddha nirmāna vaṃśadhṛka .. daśādi gvīsvanirmāno yathāvajragadarthakṛt .. 5 ..
 
 devāntideva devendra surendro dānavādhipa ..  
 amarendra suraguru pramārtha pramathyesvara .. 6 ..
@@ -427,9 +423,7 @@ sarvvasapatkela : śrīmā maṃjuśrī śrīvatāvara .. .. 1 ..
 
 kṛtānusṭhānajñānagāthā pacadaśa : .. namaste valatrarvajrāgya bhūtakoṭi namastute .. namoste śunyatāgarbha buddhabodhibanamoṃstute .. .. buddha rāga namastute buddha kāya namo nama : . buddhapriti namastubhyaṃ buddhamoda namo nama .. .. buddha smitī namostugya buddhahāsa namo namaḥ .. buddhavāca namastastu buddha bhāvo namo namaḥ .. .. abhavodbha va namastestu namaste buddhasaṃbhava .. gaganobhava namostubhya namaste jñānasaṃbhava .. .. māyājālā namastuta namaste buddhanāṃtaka .. namoste sarvasatvebhyo jñānakāya namostute .. 5 ..
 
-itipaṃcatathāgata stuti jñānagāthā paṃca .. .. oṃ sarvadharmmā bhāva svabhāva viśuddha bajra a ā auṃ a prakittī parīśuddhā .. sarvadharmāyadusta sarvatathāgata : jñānakāyamaṃjuśrī pariśudhitāupādāpati a ā sarvatathāgata hṛdaya harahara um̐ hu hrī bhagavajñānakāya vāgīśvara mahāvāca sarvadharmmagaganāmara suyurī śudha dharmma dhātu jñāna .. drbhaā .. maṃtra vinyāsa .. athavajradhara : śrīmān hṛṣṭhabhustā kṛtājrali .. praṇampanātha saṃvuddha bhagavanta tathāgata .. .. anyeśvavalhavidhenārthai guhyandro vajrapāṇi
-
-bhi : .. saṃsārddhakrodha rājānāṃ provācāmairidaṃvaca .. 2 ..
+itipaṃcatathāgata stuti jñānagāthā paṃca .. .. oṃ sarvadharmmā bhāva svabhāva viśuddha bajra a ā auṃ a prakittī parīśuddhā .. sarvadharmāyadusta sarvatathāgata : jñānakāyamaṃjuśrī pariśudhitāupādāpati a ā sarvatathāgata hṛdaya harahara um̐ hu hrī bhagavajñānakāya vāgīśvara mahāvāca sarvadharmmagaganāmara suyurī śudha dharmma dhātu jñāna .. drbhaā .. maṃtra vinyāsa .. athavajradhara : śrīmān hṛṣṭhabhustā kṛtājrali .. praṇampanātha saṃvuddha bhagavanta tathāgata .. .. anyeśvavalhavidhenārthai guhyandro vajrapāṇi bhi : .. saṃsārddhakrodha rājānāṃ provācāmairidaṃvaca .. 2 ..
 
 anumodomahānārtha sādhu sādhu śubhāṣitaṃ ..  
 kṛtosmākaṃ mahānārtha sampaksaṃ buddhaprāpaka : .. 3 ..

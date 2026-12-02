@@ -1,0 +1,26 @@
+file	key	value
+an-06	language	new
+an-06	buddhist	true
+an-06	language_note	Nepal Bhasa (Newar) with some Sanskrit verses (assessed by reading samples)
+an-66-bhajan	language	new
+an-66-bhajan	buddhist	true
+an-66-bhajan	language_note	Nepal Bhasa (Newar) with some Sanskrit verses (assessed by reading samples)
+an-73-bhajan	language	new
+an-73-bhajan	buddhist	true
+an-73-bhajan	language_note	Nepal Bhasa (Newar) with some Sanskrit verses (assessed by reading samples)
+an-77-bhajan	title	Grahamātṛkā, Vasudhārā-nāmāṣṭottaraśataka and Vajravidāraṇā dhāraṇīs
+an-77-bhajan	language	sa
+an-77-bhajan	buddhist	true
+an-77-bhajan	language_note	Sanskrit (assessed by reading samples)
+an-87-21-tara-sotra	title	Āryatārābhaṭṭārikānāmāṣṭottaraśataka
+an-88-carya-git	title	Caryāgīti
+an-89-pancharakshya-path	title	Pañcarakṣā
+an-92-namsangati	title	Nāmasaṅgīti
+an-93-mahayan-sutra	title	Dharmarājakathā
+an-94-karanya-biu-paath	title	Kāraṇḍavyūha
+an-96-debya-awadan	title	Sudhanakumārāvadāna
+an-97-uposadh-badhan	title	Uposadhāvadāna
+an-102-gunakarunamaya-biu	title	Guṇakāraṇḍavyūha
+an-102-gunakarunamaya-biu	language	sa
+an-102-gunakarunamaya-biu	language_note	Sanskrit; the manuscript has Newar glosses, which are not transcribed
+an-93-mahayan-sutra	pages	199

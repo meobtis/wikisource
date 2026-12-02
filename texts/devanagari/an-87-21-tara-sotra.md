@@ -1,5 +1,5 @@
 ---
-title: "21 Tara Sotra (Gold Writing)"
+title: "Āryatārābhaṭṭārikānāmāṣṭottaraśataka"
 wikisource_index: "https://wikisource.org/wiki/Index%3AAN_87_21_Tara_Sotra.pdf"
 source_url: "https://wikisource.org/wiki/Index%3AAN_87_21_Tara_Sotra.pdf"
 language: sa
@@ -13,9 +13,9 @@ proofreading: "level 3: 15"
 note: "Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR."
 ---
 
-# 21 Tara Sotra (Gold Writing)
+# Āryatārābhaṭṭārikānāmāṣṭottaraśataka
 
-ॐ नमाे रत्न त्रयाय ।।  
+ॐ नमो रत्न त्रयाय ।।  
 ॐ नम: श्री मदायर्य तारायै ।।  
 श्री मत्पोतलके रम्ये ना नाधातु विराजिते ।।  
 नानार्‍दुम लताकीर्णे नानापक्षि निकूजिते ॥ १ ॥
@@ -88,9 +88,10 @@ note: "Transcribed by Wikisource volunteers from a manuscript scan digitised wit
 दक्षिणकरमुद्धृत्य पुण्यलक्षणमण्डितं ॥  
 तमुबाच महाप्राज्ञः साधु साधु महातप ॥ २४ ॥
 
-नामान् शृणुमहाभाग सर्बसत्वैक बत्सल ॥ यानि संकीर्त्यमनुजाः सम्यक्तेस्यु र्द्धनेश्व राः ॥ सर्बब्याधिविनिर्मुक्ताः सर्वैश्वर्य्य गुणान्विताः ॥ अकाल मृत्युनिर्दग्धाः
-
-च्युता यान्ति सुखाबती ॥ २६ ॥
+नामान् शृणुमहाभाग सर्बसत्वैक बत्सल ॥  
+यानि संकीर्त्यमनुजाः सम्यक्तेस्यु र्द्धनेश्व राः ॥  
+सर्बब्याधिविनिर्मुक्ताः सर्वैश्वर्य्य गुणान्विताः ॥  
+अकाल मृत्युनिर्दग्धाः च्युता यान्ति सुखाबती ॥ २६ ॥
 
 तान्यहं संप्रवक्षामि देवसंघाः श्रृणोथ मे ॥  
 अनु मोदभबेतद्वा भविष्यध्वं सुनिर्बृताः ॥ २७ ॥
@@ -148,9 +149,7 @@ note: "Transcribed by Wikisource volunteers from a manuscript scan digitised wit
 बन्धनान्मुच्यते बद्धो व्यवहारे जयो भवेत् ॥  
 शत्रवो मित्रतायान्ति शृणगिणश्वापि दंष्ट्रिणः ॥ ४९ ॥
 
-संग्रामेशंकटे दु
-
-र्गे नानाभय समाकुले ॥  
+संग्रामेशंकटे दु र्गे नानाभय समाकुले ॥  
 स्मारणा देवनामानि सर्वभया न्यपोहति ॥ ५० ॥
 
 नाकाल मृत्युंभवति प्राप्नोतिविपुलंयशः ॥  

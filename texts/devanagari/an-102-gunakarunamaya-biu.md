@@ -1,11 +1,11 @@
 ---
-title: "Gunakarunamaya Biu"
+title: "Guṇakāraṇḍavyūha"
 wikisource_index: "https://wikisource.org/wiki/Index%3AAN_102_Gunakarunamaya_Biu.pdf"
 source_url: "https://wikisource.org/wiki/Index%3AAN_102_Gunakarunamaya_Biu.pdf"
-language: mixed
+language: sa
 script: deva
 buddhist: true
-language_note: "Sanskrit with Newar or Old Newar glosses and songs (assessed by reading samples)"
+language_note: "Sanskrit; the manuscript has Newar glosses, which are not transcribed"
 machine_translations_removed: 0
 source_scan: "https://commons.wikimedia.org/wiki/File:AN_102_Gunakarunamaya_Biu.pdf"
 pages: 4
@@ -14,7 +14,7 @@ proofread: "second pass against the scan, 2026-11-22; pages 1, 2, 33, 60"
 note: "Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR."
 ---
 
-# Gunakarunamaya Biu
+# Guṇakāraṇḍavyūha
 
 ॐ नमः श्रीरत्नत्रयाय ॥  
 ॐ नमः श्रीसर्व्ववुद्धबोधिसत्वे(भ्यः) ॥  

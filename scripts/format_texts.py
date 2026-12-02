@@ -4,8 +4,11 @@
 Files still in the as-transcribed layout (front matter "plain: true") are converted in place;
 converted files are left as they are. The transcriptions follow the manuscripts line by line: the
 lines are joined into paragraphs and each numbered verse is set apart. Page markers, bare leaf
-numbers and the machine translations that follow the manuscript text on a page are removed. A romanised file is converted together with its Devanāgarī source, line for
-line, so that the two stay parallel. CATALOG.md is rewritten from the files' front matter.
+numbers and the machine translations that follow the manuscript text on a page are removed, and
+signs that the transcription typed in the wrong way are put right (normalise). data/front.tsv holds
+front matter that was assessed later. Only the Devanāgarī files are converted here; the romanised
+files are then written from them by scripts/transliterate.py. CATALOG.md is rewritten from the
+files' front matter.
 """
 
 from __future__ import annotations
@@ -21,8 +24,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 DIGIT = r"[\d०-९]"
 PAGE = re.compile(r"<!--\s*page [^>]*-->")
-# A bare leaf number: a line of one to three Devanāgarī figures at the head or foot of a block.
-LEAF = re.compile(r"^[०-९]{1,3}$")
+# A bare leaf number: a line of one to three figures at the head or foot of a block.
+LEAF = re.compile(rf"^{DIGIT}{{1,3}}$")
 LISTS = {"an-12"}  # lists of numbered recipes, where a figure on its own line belongs to the list
 # The modern Nepali (and English) translations that some transcriptions carry after the manuscript text.
 NEPALI = re.compile(
@@ -32,11 +35,28 @@ ENGLISH = re.compile(r"\b(?:the|of|and|is|to)\b", re.I)
 LABEL = re.compile(r"^\s*(?:Translation\s*/?\s*)?(?:अनुवाद|Translated|Translation)\s*[-:|।॥]*\s*$")
 # The files whose transcriptions still carried machine translations, each checked by hand.
 TRANSLATED = {f"an-{n}" for n in (46, 73, 74, 87, 88, 90, 91, 92, 93, 94, 98, 99, 100)}
+# Translations that the rules above cannot tell from the text: a block that begins with these words.
+ALSO_TRANSLATED = {"an-88": "मुख्यतया म देवताहरूको", "an-90": "वा इनारपा समाचाल कना",
+                   "an-91": "ऽ ॐ नमो लोकशान्ताय"}
+# A page whose first line, beginning with these words, finishes the last line of the page before.
+CONTINUES = {"an-88": "तं ॥ डाक"}
 
 DANDA = r"(?:॥|।।|\|\||\.\.(?!\.)|।|\||(?<=\s)\.(?=\s|$))"
 DOUBLE = r"(?:॥|।।|\|\||(?<!\.)\.\.(?!\.))"
 SECTION = r"(?:॥\s॥|।।\s।।|\.\.\s\.\.)"
 VERSE_END = re.compile(rf"{DOUBLE}\s*{DIGIT}+\s*{DOUBLE}")
+
+
+def normalise(text: str) -> str:
+    """Signs that the transcription typed in a way that is not Devanāgarī spelling."""
+    for wrong, right in (("\u093e\u0947", "\u094b"), ("\u093e\u0948", "\u094c"),  # ा+े = ो, ा+ै = ौ
+                         ("\u0905\u093e", "\u0906")):  # अ+ा = आ
+        text = text.replace(wrong, right)
+    text = re.sub("\u0902?\u093a\u0902?", "\u0902", text)  # U+093A typed for the anusvara
+    text = re.sub("\u094d+(?=[\u093e-\u094c])", "", text)  # a virāma before a vowel sign
+    text = re.sub("(?<=[\u093e-\u094c])\u094d+", "", text)  # or after one
+    text = re.sub("\u094d{2,}", "\u094d", text)
+    return re.sub("([\u093e-\u094c])\\1", r"\1", text)  # the same vowel sign twice
 
 
 def is_translation(block: list[str]) -> bool:
@@ -107,6 +127,12 @@ def structure(body: str, name: str) -> dict:
     pages = [[b for b in page if b] for page in pages]
     pages = [page for page in pages if page]
     removed = without_translations(pages, lines) if name in TRANSLATED else []
+    if name in ALSO_TRANSLATED:
+        for page in pages:
+            for block in [b for b in page if lines[b[0]].startswith(ALSO_TRANSLATED[name])]:
+                removed.append(block)
+                page.remove(block)
+        pages = [page for page in pages if page]
     translated = set()
     for page in pages:
         after_label = False
@@ -123,12 +149,11 @@ def structure(body: str, name: str) -> dict:
     previous = None
     for page in pages:
         for i, b in enumerate(page):
-            if (i == 0 and previous and previous[0] not in translated and b[0] not in translated
-                    and len(lines[previous[-1]].strip()) >= full and len(lines[b[0]].strip()) >= full
-                    # Where translations stood between the pages, a text with few dandas would otherwise
-                    # run on without any break: a paragraph already long enough ends with its page.
-                    and (name not in TRANSLATED
-                         or sum(len(lines[n]) for n in groups[-1]) < 2 * readable.PARAGRAPH_LIMIT)):
+            # A long stretch is not cut at a page end, which may fall inside a word: sentences()
+            # breaks it at a danda.
+            if i == 0 and previous and previous[0] not in translated and b[0] not in translated and (
+                    len(lines[previous[-1]].strip()) >= full and len(lines[b[0]].strip()) >= full
+                    or name in CONTINUES and lines[b[0]].startswith(CONTINUES[name])):
                 groups[-1].extend(b)
             else:
                 groups.append(list(b))
@@ -204,24 +229,35 @@ def blocks_for(text: str, log) -> list:
     return out
 
 
+def join_numbers(lines: list[str]) -> list[str]:
+    """A verse number divided between two lines ("॥ ३" and "४ ॥") is one number."""
+    result: list[str] = []
+    for line in lines:
+        if result and re.search(r"(?:॥|।।)\s*[०-९]+$", result[-1]) and re.match(r"[०-९]+\s*(?:॥|।।)", line):
+            result[-1] += line
+        else:
+            result.append(line)
+    return result
+
+
 def number_of(path) -> str:
     return re.match(r"an-\d+", path.stem)[0]
 
 
+def assessed(name: str):
+    """The rows of data/front.tsv for a file."""
+    for row in (ROOT / "data" / "front.tsv").read_text(encoding="utf-8").split("\n")[1:]:
+        if row and row.split("\t")[0] == name:
+            yield row.split("\t")[1:]
+
+
 def convert(path, front, body, log) -> str:
-    body = body.rstrip("\n")
-    if path.parent.name == "romanized":
-        source = ROOT / front.get("transliterated_from")
-        deva_front, deva_body = layout.split_file(source.read_text(encoding="utf-8"))
-        if deva_front.get("plain") != "true":
-            raise SystemExit(f"{path.name}: restore {source.name} to its transcribed layout and run again")
-        plan = structure(deva_body.rstrip("\n"), number_of(path))
-        if plan["lines"] != len(body.split("\n")):
-            raise SystemExit(f"{path.name}: no longer parallel to {source.name}")
-    else:
-        plan = structure(body, number_of(path))
+    body = normalise(body.rstrip("\n"))
+    for key, value in assessed(path.stem):
+        typed = value == "true" if key == "buddhist" else int(value) if key == "pages" else value
+        front.set(key, typed, after="language")
+    plan = structure(body, number_of(path))
     lines = body.split("\n")
-    title = next(l[2:] for l in lines if l.startswith("# "))
     for line in lines:
         for match in PAGE.findall(line):
             log.remove("page markers", match.strip("<!->"))
@@ -234,14 +270,14 @@ def convert(path, front, body, log) -> str:
         front.set("machine_translations_removed", total, after="buddhist")
     blocks = []
     for group in plan["groups"]:
-        text = layout.join([PAGE.sub("", lines[n]).strip() for n in group], log)
+        text = layout.join(join_numbers([PAGE.sub("", lines[n]).strip() for n in group]), log)
         if text:
             blocks.extend(blocks_for(text, log))
     front.remove("plain")
-    front.set("script", "iast" if path.parent.name == "romanized" else "deva")
+    front.set("script", "deva")
     if front.get("source_url") is None:
         front.set("source_url", front.get("wikisource_index"), after="wikisource_index")
-    return layout.document(front, readable.escape(title), blocks)
+    return layout.document(front, readable.escape(front.get("title")), blocks)
 
 
 def catalogue():
@@ -258,7 +294,5 @@ def catalogue():
 
 if __name__ == "__main__":
     needs = lambda front, body: front.get("plain") == "true"
-    # The romanised files go first: each is laid out from its Devanāgarī source as transcribed.
-    layout.run(convert, needs, "texts/romanized/*.md")
     layout.run(convert, needs, "texts/devanagari/*.md")
     catalogue()

@@ -1,17 +1,18 @@
 ---
-title: "Bhajan"
+title: "Grahamātṛkā, Vasudhārā-nāmāṣṭottaraśataka and Vajravidāraṇā dhāraṇīs"
 wikisource_index: "https://wikisource.org/wiki/Index%3AAN-PM-77-Bhajan.pdf"
 source_url: "https://wikisource.org/wiki/Index%3AAN-PM-77-Bhajan.pdf"
-language: unassessed
+language: sa
+language_note: "Sanskrit (assessed by reading samples)"
 script: deva
-buddhist: false
+buddhist: true
 source_scan: "https://commons.wikimedia.org/wiki/File:AN-PM-77-Bhajan.pdf"
 pages: 7
 proofreading: "level 1: 7"
 note: "Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR."
 ---
 
-# Bhajan
+# Grahamātṛkā, Vasudhārā-nāmāṣṭottaraśataka and Vajravidāraṇā dhāraṇīs
 
 ग्रह ।। ॐ नमो भगवत्ये आय्र्यश्री ग्रहना इ काय ।। ।। ........... कस्मिल्समय भग वान अत्रकवत्या .....गय्र्या मनेक देवनाग यक्ष पर्वत असुर गरुड किन्नरमहारगा
 

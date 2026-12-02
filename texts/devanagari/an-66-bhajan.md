@@ -2,9 +2,10 @@
 title: "Bhajan from Shree Bishnubir Dafa Bhajan Khala"
 wikisource_index: "https://wikisource.org/wiki/Index%3AAN-PM-66-Bhajan.pdf"
 source_url: "https://wikisource.org/wiki/Index%3AAN-PM-66-Bhajan.pdf"
-language: unassessed
+language: new
+language_note: "Nepal Bhasa (Newar) with some Sanskrit verses (assessed by reading samples)"
 script: deva
-buddhist: false
+buddhist: true
 source_scan: "https://commons.wikimedia.org/wiki/File:AN-PM-66-Bhajan.pdf"
 pages: 7
 proofreading: "level 1: 8"
@@ -81,7 +82,7 @@ note: "Transcribed by Wikisource volunteers from a manuscript scan digitised wit
 राग।।प्रताल।। ।।नामम सदा सुष दाइम हरे कां ।।धु।। पंचारिको राजसभा मे रांम नाम सुद यायि।। ताको दुष हरये करनामय अपमेप यिजव धायि मवावा हरकों ।।१।।
 
 जोनर जसकिर पानिधि गाओ नाको भयस सहायि।।  
-कहेे नानक मोहिय भलोसा न कहोसर नायिम वाचा हरकौैं ।।२।। ।।
+कहे नानक मोहिय भलोसा न कहोसर नायिम वाचा हरकौैं ।।२।। ।।
 
 राग।।चोक।। ।।मय देषो रगुनाथस षिरि।।धुं।। सरजोतिर अक्षुधा नगरि
 

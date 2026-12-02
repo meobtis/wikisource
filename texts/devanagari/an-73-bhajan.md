@@ -2,9 +2,10 @@
 title: "बसुंधरा देवीया तिलाब्रत दनिगुया बाखं"
 wikisource_index: "https://wikisource.org/wiki/Index%3AAN-PM-73-Bhajan.pdf"
 source_url: "https://wikisource.org/wiki/Index%3AAN-PM-73-Bhajan.pdf"
-language: unassessed
+language: new
+language_note: "Nepal Bhasa (Newar) with some Sanskrit verses (assessed by reading samples)"
 script: deva
-buddhist: false
+buddhist: true
 machine_translations_removed: 29
 source_scan: "https://commons.wikimedia.org/wiki/File:AN-PM-73-Bhajan.pdf"
 pages: 18
@@ -89,9 +90,8 @@ note: "Transcribed by Wikisource volunteers from a manuscript scan digitised wit
 
 ध्वाकाया पीनै : सल तोलता सेन न्हेवने तया : भार दार जुजु तया दर्वारे वने ॥ सुवरनया छारी : चुतदेवीं जोना चुतदेवीं जोनव लोषा कोसं दना चोनं : तुती सीकेयात ॥ २५ ॥
 
-प्रथमं न्हापां सेनाया तुती सीकी: लीपा तुती सीकी : रानी जीगु छनं ॥ प्रान पीयारो प्राभु सोमी जी
-
-नं जीनं गथे तुती सिकेगु : थव सेसयात ॥ २६ ॥
+प्रथमं न्हापां सेनाया तुती सीकी: लीपा तुती सीकी : रानी जीगु छनं ॥  
+प्रान पीयारो प्राभु सोमी जी नं जीनं गथे तुती सिकेगु : थव सेसयात ॥ २६ ॥
 
 छाय ग्याना रानीं तुटी सीके यात : थुगु षं सकटां कने : जीनं छीमीत ॥  
 जुजुया हकुमं सेनाया तुती सीका : थव स्वामी सहीतं : अंतपुरे वनं ॥ २७ ॥

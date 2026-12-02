@@ -1,5 +1,5 @@
 ---
-title: "21 Tara Sotra (Gold Writing)"
+title: "Āryatārābhaṭṭārikānāmāṣṭottaraśataka"
 wikisource_index: "https://wikisource.org/wiki/Index%3AAN_87_21_Tara_Sotra.pdf"
 source_url: "https://wikisource.org/wiki/Index%3AAN_87_21_Tara_Sotra.pdf"
 language: sa
@@ -12,16 +12,16 @@ transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written . and ..; "·" separates two consonants that would otherwise read as one letter (p·h), and stands for the Devanāgarī abbreviation dot.
 source_scan: "https://commons.wikimedia.org/wiki/File:AN_87_21_Tara_Sotra.pdf"
 pages: 15
 proofreading: "level 3: 15"
 note: "Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR."
 ---
 
-# 21 Tara Sotra (Gold Writing)
+# Āryatārābhaṭṭārikānāmāṣṭottaraśataka
 
-oṃ namāe ratna trayāya ..  
+oṃ namo ratna trayāya ..  
 oṃ nama: śrī madāyarya tārāyai ..  
 śrī matpotalake ramye nā nādhātu virājite ..  
 nānārduma latākīrṇe nānāpakṣi nikūjite .. 1 ..
@@ -94,9 +94,10 @@ byabalokya diśaḥsarvā maitryrāsharayā dṛśā .. 23 ..
 dakṣiṇakaramuddhṛtya puṇyalakṣaṇamaṇḍitaṃ ..  
 tamubāca mahāprājñaḥ sādhu sādhu mahātapa .. 24 ..
 
-nāmān śṛṇumahābhāga sarbasatvaika batsala .. yāni saṃkīrtyamanujāḥ samyaktesyu rddhaneśva rāḥ .. sarbabyādhivinirmuktāḥ sarvaiśvaryya guṇānvitāḥ .. akāla mṛtyunirdagdhāḥ
-
-cyutā yānti sukhābatī .. 26 ..
+nāmān śṛṇumahābhāga sarbasatvaika batsala ..  
+yāni saṃkīrtyamanujāḥ samyaktesyu rddhaneśva rāḥ ..  
+sarbabyādhivinirmuktāḥ sarvaiśvaryya guṇānvitāḥ ..  
+akāla mṛtyunirdagdhāḥ cyutā yānti sukhābatī .. 26 ..
 
 tānyahaṃ saṃpravakṣāmi devasaṃghāḥ śrṛṇotha me ..  
 anu modabhabetadvā bhaviṣyadhvaṃ sunirbṛtāḥ .. 27 ..
@@ -154,9 +155,7 @@ jaḍo bhabetmahāprājño me dhābī nātra saṃśayaḥ .. 48 ..
 bandhanānmucyate baddho vyavahāre jayo bhavet ..  
 śatravo mitratāyānti śṛṇagiṇaśvāpi daṃṣṭriṇaḥ .. 49 ..
 
-saṃgrāmeśaṃkaṭe du
-
-rge nānābhaya samākule ..  
+saṃgrāmeśaṃkaṭe du rge nānābhaya samākule ..  
 smāraṇā devanāmāni sarvabhayā nyapohati .. 50 ..
 
 nākāla mṛtyuṃbhavati prāpnotivipulaṃyaśaḥ ..  

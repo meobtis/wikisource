@@ -1,5 +1,5 @@
 ---
-title: "Mahayan Sutra"
+title: "Dharmarājakathā"
 wikisource_index: "https://wikisource.org/wiki/Index%3AAN_93_Mahayan_Sutra.pdf"
 source_url: "https://wikisource.org/wiki/Index%3AAN_93_Mahayan_Sutra.pdf"
 language: sa
@@ -12,14 +12,14 @@ transliteration:
   tool: Aksharamukha 2.3
   from: Devanagari
   to: IAST
-  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written | and ||.
+  note: Machine transliteration of the Devanāgarī edition, which is the authoritative text. Dandas are written . and ..; "·" separates two consonants that would otherwise read as one letter (p·h), and stands for the Devanāgarī abbreviation dot.
 source_scan: "https://commons.wikimedia.org/wiki/File:AN_93_Mahayan_Sutra.pdf"
-pages: 198
+pages: 199
 proofreading: "level 2: 1, level 3: 198"
 note: "Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR."
 ---
 
-# Mahayan Sutra
+# Dharmarājakathā
 
 oṃ namaḥ śrī dharmmarājāya .. .. natvā guruṃ triratnañca kathayāmi samāsataḥ .. sarvasatvānu kamyāya dharmmajairosya satkathām .. 1 ..
 
@@ -84,9 +84,11 @@ dūrāntaṃsugataṃdṛṣddā praṇamaṃtaḥ samāgatāḥ .. 21 ..
 indrādayaḥ surāḥ sa rbesaddharmmāmṛtalālasāḥ ..  
 paśyaṃto duratonatvā śāstāraṃtaṃ samāgatāḥ .. 22 ..
 
-tathāgni pramukhāḥ sarvelokapālāḥ pramoditāḥ .. bhagavantaṃtamālokyadūrāṃnnatvā samāgatāḥ .. 3 4 .. tathāsarvecagaṃdharvādhatarāṣdrādayopite .. sudūrātsaṃnirīkṣantā namaṃtaḥ sahasāgatāḥ
+tathāgni pramukhāḥ sarvelokapālāḥ pramoditāḥ ..  
+bhagavantaṃtamālokyadūrāṃnnatvā samāgatāḥ .. 34 ..
 
-.. 25 ..
+tathāsarvecagaṃdharvādhatarāṣdrādayopite ..  
+sudūrātsaṃnirīkṣantā namaṃtaḥ sahasāgatāḥ .. 25 ..
 
 viruḍhakādayaḥ sarve kubhāṇḍaśca pramoditā ..  
 tepisadūratodṛṣdvā namaṃtaḥ saha sāgatāḥ .. 26 ..
@@ -148,14 +150,15 @@ taṃmunaudraṃsamālaukya praṇamaṃtaḥ purogatāḥ .. 44 ..
 yathā vidhisa mābhyarcya praṇatvāca yathākramaṃ ..  
 tritaḥ pradakṣiṇīkṛtya kṛtāṃjalipuṭīmudāḥ .. 45 ..
 
-ta tsadvarmmāmṛtaṃpātuṃ parivṛtyasamaṃtataḥ .. puraskṛtya samādhāya paśyaṃtaḥ samupāśrayan .. 4 6 .. .. dūtiśrīvikramānandaviracitāyāṃ adbhuta kuladīpa dharmmarājakathāyāṃ du ṣṭa satva śāsanānuśaṃsāprathamo'dhyāyaḥ .. 1 ..
+ta tsadvarmmāmṛtaṃpātuṃ parivṛtyasamaṃtataḥ ..  
+puraskṛtya samādhāya paśyaṃtaḥ samupāśrayan .. 46 .. ..
+
+dūtiśrīvikramānandaviracitāyāṃ adbhuta kuladīpa dharmmarājakathāyāṃ du ṣṭa satva śāsanānuśaṃsāprathamo'dhyāyaḥ .. 1 ..
 
 athā nandomahābhijñī bhagavantamavoca tat ..  
 bhagavan śrotumicchāmiśubhāśubhaphalaṃnṛṇām .. 1 ..
 
-evaṃmuktetha bhagavān uvā
-
-cabhikṣusartamam ..  
+evaṃmuktetha bhagavān uvā cabhikṣusartamam ..  
 ṣaṭsugatiṣamagnānāṃ tacchuṇuṣvaśubhāśubham .. 2 ..
 
 śrutaṃpūrvamyānanda sadasavveti jīvinām ..  
@@ -188,9 +191,7 @@ pāpānāṃ mūla lokānāṃ byaktayaṃ sampradarśayaḥ .. 11 ..
 kāya vākmanasākarmaḥ kānikānikṛtānica ..  
 ya tsavaṃrtadviśepaṃca vadamevādirāṭvibho .. 12 ..
 
-bhagavānāha ..  
-śubhāśubhaphalaṃnṛṇāṃyacchṛṇu ṣvasphuṭaṃtataḥ ..  
-dharmmarṇaprāppatemoda mamodamaśubhoṭbhavam .. 13 ..
+bhagavānāha .. śubhāśubhaphalaṃnṛṇāṃyacchṛṇu ṣvasphuṭaṃtataḥ .. dharmmarṇaprāppatemoda mamodamaśubhoṭbhavam .. 13 ..
 
 punaścavistareṇa .. kāyaduścaritaṃkarma tridhābhinnaṃprakāśitam .. adartaprāṇātipātaḥ kāmamithyātathaivaca 14 .. vākaṃduśyaritaṃkarmma catuvidhaṃprakāśitam .. mṛṣāpiśunapāruṣpaṃ sabhinnetyāhadhīma tāḥ .. 15 ..
 
@@ -224,9 +225,11 @@ tasmāccakāraṇānnanda mṛṣāvādaṃ parityajet .. 24 ..
 svadī ṣaṃguptayetpena paradoṣaṃ prakāśyate ..  
 śāpayetmarmādiścetaḥ pāruṣyavacanaṃ viduḥ .. 25 ..
 
-anenacapāruppena mānanāśaṃbhavetsadā .. tasmāccakāraṇānnanda pāruṣyavacanaṃtyajet .. 2
+anenacapāruppena mānanāśaṃbhavetsadā ..  
+tasmāccakāraṇānnanda pāruṣyavacanaṃtyajet .. 26 ..
 
-6 .. durvṛ tivyavahāreṇa vaṃdhumitramvirudhyate .. svenaguṇaścalabdhāya paiśunyaṃvidadhāmataḥ .. 27 ..
+durvṛ tivyavahāreṇa vaṃdhumitramvirudhyate ..  
+svenaguṇaścalabdhāya paiśunyaṃvidadhāmataḥ .. 27 ..
 
 anenacapaiśūnpena niṃdanīyaṃsadā bhavet ..  
 tasmāccakāraṇānnanda paiśunpaṃsarva dātyajet .. 28 ..
@@ -270,9 +273,7 @@ devāsuramanuṣyāśca tiryakpretaścanārakāḥ ..
 itiśrutvā athāṃnaṃda lokārthamanuśocayan ..  
 bhotasaṃsāradurbāra saṃhaṣite stanūruhaḥ .. 41 ..
 
-athabhagavānāha ..  
-dānenaharatepāpaṃ dānenadhanakrddate ..  
-dānena jñānasā dhyaṃtedānenakāmasidhyate .. 12 ..
+athabhagavānāha .. dānenaharatepāpaṃ dānenadhanakrddate .. dānena jñānasā dhyaṃtedānenakāmasidhyate .. 12 ..
 
 kāmasiddaranamokṣaṃca prāṣpate nātrasaṃśayaḥ ..  
 anenadā namāgerṇamucyate pamaśaḥ satam .. 43 ..
@@ -298,9 +299,7 @@ tasmāccakāraṇā nnanda guravekutsāṃtyajetsadā .. 49 ..
 yāsvāmidrohiṃprahaṃrtucapāpaṃ sadaivasvāmiṃcabhaktiṃ prakuryāt ..  
 anenasvāmibhaktena svāmidrohaṃ haretsadā .. 50 ..
 
-tasmāccakāraṇānnanda
-
-svāmidrorhatyajetsadā ..  
+tasmāccakāraṇānnanda svāmidrorhatyajetsadā ..  
 yīraṇyadāhaṃ prahaṃrtucapāpaṃ amarasyacāgrehomamprakuryāt .. 51  
 anenahomakāreṇa vanadāhaṃharetsadā ..  
 tasmācca kāraṇānnanda banadāhaṃ tyajetsadā .. 52 ..
@@ -345,41 +344,32 @@ bhagavantaṃ samālokya sāñjalirevamavravīt .. 8 ..
 bhagarvānvamala maṇiprabhīnāma saptāha maraṇobhavat kuto gataḥ kuto janma najñā tohaṃ mahāvibho .. 9 ..
 
 evamuktepuruhūtaṃ munindreṇasamavrabīt ..  
-devendra vimala maṇi prabhonāmadevaputronisyegataḥ ... 10 ..  
+devendra vimala maṇi prabhonāmadevaputronisyegataḥ . .. 10 ..
+
 ityādiṣṭhaṃmunīndreṇa śrutvāde vendrarīditaḥ ..  
 bhagavan kenapāpena devaputranirayegataḥ .. 11 ..
 
 athabhagavānāha .. daśā kuśalapāpena avīcyāṃnarakegataḥ .. ṣoḍaśa varṣa sahasrāṇi nimagnovaucinārake .. 12 ityādiṣṭaṃ munīndreṇa śrutvādevendra'vocat .. bhagabankenadānena avīcyāḥ mucyatedhruvam .. 13 ..
 
-taddānaṃbruhivādindra lokānāṃ mokṣahetave ..  
-bhagavānāha ..  
-avaucyā vedanāśāṃ taṃcandravimvandadeddudhaiḥ .. 14 ..
+taddānaṃbruhivādindra lokānāṃ mokṣahetave .. bhagavānāha .. avaucyā vedanāśāṃ taṃcandravimvandadeddudhaiḥ .. 14 ..
 
 anena dāna dharmeṇa avīcyāḥ mucyate dhruvam ..  
 tasmāñca kāraṇācchaka candravimbampraśasyate .. 12 ..
 
-athabhagavānāha ..  
-tatonyerauravepāye nīya teyamakiṃkaraiḥ ..  
-pañcadaśasahasrāṇikṛchrāṇirauravesthitaḥ .. 16 ..
+athabhagavānāha .. tatonyerauravepāye nīya teyamakiṃkaraiḥ .. pañcadaśasahasrāṇikṛchrāṇirauravesthitaḥ .. 16 ..
 
-ityādiṣṭhaṃmunīndre
-
-ṇa śrutvādevendraroditaḥ ..  
+ityādiṣṭhaṃmunīndre ṇa śrutvādevendraroditaḥ ..  
 aho duḥkha samudbhuta devaputraḥ kathaṃ sthitaḥ .. 17 ..
 
 ityuktvāsa surendreṇa bhagavantamavocata ..  
 bhagavan kenadānena rauravammucyatedhruvam .. 18 ..
 
-taddāmantra hivādindra lokānāṃmīkṣahetave ..  
-athabhagabānāha ..  
-rauravaṃ vedanāśāntaṃ sūryavimbaṃdadehudhai : .. 19 ..
+taddāmantra hivādindra lokānāṃmīkṣahetave .. athabhagabānāha .. rauravaṃ vedanāśāntaṃ sūryavimbaṃdadehudhai : .. 19 ..
 
 anenadānadharmeṇa rauravaṃmucyate dhruvam ..  
 tasmāccakāraṇācchaka sūrya vimvapuśasya te .. 20 ..
 
-athabhagavānāha ..  
-tatonyenīyatetauryakpretepunarakesuraḥ ..  
-caturdaśasahasrā ṇikṛchrāṇinārakesthitaḥ .. 21 ..
+athabhagavānāha .. tatonyenīyatetauryakpretepunarakesuraḥ .. caturdaśasahasrā ṇikṛchrāṇinārakesthitaḥ .. 21 ..
 
 ityādiṣṭaṃmunīndreṇa śrutvādevendrarīditaḥ ..  
 ahoduḥ khasamuṭbhūtaḥ devaputraḥ kathaṃ sthitaḥ .. 22 ..
@@ -393,9 +383,7 @@ tiryakpretādirtaṃśāṃtaṃ jaladānaṃdadedvudheḥ .. 24 ..
 anenadānadharmmeṇa tīryakpretampramucyate ..  
 tasmācca kāraṇācchakra jalaḍātampraśasyate .. 25 ..
 
-athabhagabā nāha ..  
-tataḥ pratpaṃtakemlekṣe sadevaputrajāyate ..  
-trayodaśasahasrāṇi duḥkhānisthitanārake .. 26 ..
+athabhagabā nāha .. tataḥ pratpaṃtakemlekṣe sadevaputrajāyate .. trayodaśasahasrāṇi duḥkhānisthitanārake .. 26 ..
 
 ityādiṣṭaṃmunīndreṇaśrutvādevendraroditaḥ ..  
 aho duḥkha samuṭbhūta devaputraḥ ka thaṃsthitaḥ .. 27 ..
@@ -403,16 +391,12 @@ aho duḥkha samuṭbhūta devaputraḥ ka thaṃsthitaḥ .. 27 ..
 itpukvāsa surendreṇa bhagavantamavocata ..  
 bhagavan ke nadānena mlecha gatimpramuñcate .. 28 ..
 
-taddānaṃ buhivādindra lokānāṃmoahetave ..  
-athabhagabānāha ..  
-mlechagatiṃpramuñceta piṇḍapātraṃdadeddudhaiḥ .. 29 ..
+taddānaṃ buhivādindra lokānāṃmoahetave .. athabhagabānāha .. mlechagatiṃpramuñceta piṇḍapātraṃdadeddudhaiḥ .. 29 ..
 
 anenadānadharmeṇa mlechagatimpramucya te ..  
 tasmācca kāraṇācchakra piṇḍapātrampraśasyate .. 30 ..
 
-athabhagavānāha ..  
-tatotisā rakeraktaisa devaputrabhuñjate ..  
-dvādaśa varṣa sahasrāṇi malamūtrāṇiveṣṭitaḥ ..31 ..
+athabhagavānāha .. tatotisā rakeraktaisa devaputrabhuñjate .. dvādaśa varṣa sahasrāṇi malamūtrāṇiveṣṭitaḥ ..31 ..
 
 ityādi ṣṭhaṃmunīndreṇa śrutvādevendraroditaḥ ..  
 aho duḥkha samuṭbhūta devaputraḥ kathaṃsthitaḥ .. 32 ..
@@ -420,16 +404,12 @@ aho duḥkha samuṭbhūta devaputraḥ kathaṃsthitaḥ .. 32 ..
 itpuktvāsa surendreṇa bhagavanta mavīcata ..  
 bhagavankenadānena atisārampramucya te .. 33 ..
 
-taddānaṃ buhivādindra lokānāṃ mokṣahetave ..  
-athabhagavānāha ..  
-atisārampramuñceta dānaṃ sanmārjjanaṃdadet .. 34 ..
+taddānaṃ buhivādindra lokānāṃ mokṣahetave .. athabhagavānāha .. atisārampramuñceta dānaṃ sanmārjjanaṃdadet .. 34 ..
 
 anenedānadharmeṇa atisārampramucyate ..  
 tasmāccakāra ṇācchakra dānaṃsanmārjjanamvid .. 35 ..
 
-athabhagavānāha ..  
-tatīpāpekuṣṭharoge sotpa ntejana nindike ..  
-ekādaśasahasrāṇi pūyaśoṇitaprasṛtaḥ .. 36 ..
+athabhagavānāha .. tatīpāpekuṣṭharoge sotpa ntejana nindike .. ekādaśasahasrāṇi pūyaśoṇitaprasṛtaḥ .. 36 ..
 
 ityādiṣṭhaṃ munīndre ṇaśratvādebendraroditaḥ ..  
 ahoduḥkhasamuṭbhūta devaputraḥ kathaṃ sthitaḥ .. 37 ..
@@ -437,17 +417,12 @@ ahoduḥkhasamuṭbhūta devaputraḥ kathaṃ sthitaḥ .. 37 ..
 itpuktvāsa surendreṇa bhagavaṃtamavocata ..  
 bhagavankena dānena kuṣṭharogampramuñcate .. 38 ..
 
-taddānaṃtru hivā dindraṃ lokānāṃ mokṣahetave .  
-athabhagavānāha ..  
-kuṣṭharogaṃpramuñceta ātmadānaṃdade dvurdhe .. 39 ..
+taddānaṃtru hivā dindraṃ lokānāṃ mokṣahetave . athabhagavānāha .. kuṣṭharogaṃpramuñceta ātmadānaṃdade dvurdhe .. 39 ..
 
-anenadānadharmeṇa kuṣṭharogaṃpramucyate .. tasmāccakāraṇācchakra ātmadā
+anenadānadharmeṇa kuṣṭharogaṃpramucyate ..  
+tasmāccakāraṇācchakra ātmadā nampraśasyate .. 40 ..
 
-nampraśasyate .. 40 ..
-
-athabhagabānāha ..  
-tatīhonakule pāye devaputraḥ sajāyate ..  
-daśa varṣasahasrāṇi duḥ khāni parivartate .. 41 ..
+athabhagabānāha .. tatīhonakule pāye devaputraḥ sajāyate .. daśa varṣasahasrāṇi duḥ khāni parivartate .. 41 ..
 
 ityādiṣṭa munīndreṇa śrutvādevendraroditaḥ ..  
 aho duḥkha samuṭbhūta devaputraḥ kathaṃsthitaḥ .. 42 ..
@@ -456,13 +431,9 @@ itpuktvāsa surendreṇa bhagavaṃtamavoca ta ..
 bhagavankena dānena honakulātpramucyate ..  
 taddānaṃ buhivādindra lokānāṃmokṣa hetave .. 43 ..
 
-athabhagavānāha ..  
-honakulātpramuñceta gṛhadānaṃdadedvudhai ..  
-anenadānadharmeṇahī nakulātpramucyate .. 44 ..
+athabhagavānāha .. honakulātpramuñceta gṛhadānaṃdadedvudhai .. anenadānadharmeṇahī nakulātpramucyate .. 44 ..
 
-tasmācca kāraṇācchakra gṛhadānaṃpraśasyate ..  
-athabhagabānāha ..  
-tatotye du: khāti duḥkhe narake jāyate punaḥ .. 45 ..
+tasmācca kāraṇācchakra gṛhadānaṃpraśasyate .. athabhagabānāha .. tatotye du: khāti duḥkhe narake jāyate punaḥ .. 45 ..
 
 nava varṣa sahasrāṇi duḥkhāni parivarrta te ..  
 ityādiṣṭhaṃ munīndreṇa śrutvādevendraroditaḥ .. 46 ..
@@ -473,16 +444,12 @@ ityuktvāsa surendreṇa bhagavantamavocata .. 47 ..
 bhagavankena dānena duḥ khāti duḥ kha mucyate ..  
 taddānaṃ buhivādindra lokānāṃ mokṣa he tave .. 48 ..
 
-atha bhagavānā ha ..  
-duḥkhāti duḥkha muñceta piṇḍa dānaṃ dadedvardhe ..  
-anena dāna dharmeṇa dukhāti duḥkha mucya te .. 49 ..
+atha bhagavānā ha .. duḥkhāti duḥkha muñceta piṇḍa dānaṃ dadedvardhe .. anena dāna dharmeṇa dukhāti duḥkha mucya te .. 49 ..
 
 tasmācca kāraṇācchakra piṇḍa dānaṃ praśasyate ..  
 tisṛpuṣṭaṃṭadetpiṇḍaṃ putrapautre ṇa niścitam .. 50 ..
 
-mātṛ pitṛ paraṃlorka naivakaścitsureśvara ..  
-atha bhagavānāha ..  
-tata ścādhomukhepāye saddharmanindiketathā .. 51 ..
+mātṛ pitṛ paraṃlorka naivakaścitsureśvara .. atha bhagavānāha .. tata ścādhomukhepāye saddharmanindiketathā .. 51 ..
 
 aṣṭavarṣasahasrāṇi adhomukhepratiṣṭhitaḥ ityādiṣṭaṃ munīndreṇa śrutvā vairdendraroditaḥ .. 52 ..
 
@@ -496,9 +463,7 @@ atha bhagavānāha .. 54 ..
 adho mukhātpramuñceta buddhasevāṃprakurvate ..  
 anena dharmakameṃṇa adhomukhātpramucyate .. 55 ..
 
-ta cca kāraṇācchaka dharma kamampuśasyate ..  
-punabhagavānaha ..  
-daśānāmyātake narake devaputraḥ samāśritaḥ .. 56 ..
+ta cca kāraṇācchaka dharma kamampuśasyate .. punabhagavānaha .. daśānāmyātake narake devaputraḥ samāśritaḥ .. 56 ..
 
 saptavarṣasahastrāṇikṛcchaṇaduḥkhabhogitaḥ ..  
 dūtyādiṣṭamunīndreṇa śru vādevendraroditaḥ .. 57 ..
@@ -509,16 +474,15 @@ ityuktyāsa surendreṇa bhagavantamavocat .. 58 ..
 bhagavankenadānena dāpātampumucyate ..  
 tadāna buhi vādindralokānāṃmokṣa hetave .. 59 ..
 
-athabhagavānāha ..  
-daśapāmpumuñceta daśadānampuka lpayet ..  
-gobhūtilahiraṇyājya vāsodhānyagudānica .. 60 ..
+athabhagavānāha .. daśapāmpumuñceta daśadānampuka lpayet .. gobhūtilahiraṇyājya vāsodhānyagudānica .. 60 ..
 
 rupyalavaṇamityāhurda śadānaiḥ pukīrtitāḥ ..  
 anenadānadharma ṇa daśapātaṃ pumucyate .. 61..
 
-taramāccakāraṇāccha ku daśadānaṃpuśasyate .. athabhagavānāha .. kṛmikīṭotpannanara ke deputraḥ sajāyate .. 6 2 .. paṣṭhivarṣasahasrāṇi kul̤e ṇaduḥ khabhogitaḥ .. ityādiṣṭhaṃmunīndreṇa śrutvādevendrarodi
+taramāccakāraṇāccha ku daśadānaṃpuśasyate .. athabhagavānāha .. kṛmikīṭotpannanara ke deputraḥ sajāyate .. 62 ..
 
-taḥ .. 63 ..
+paṣṭhivarṣasahasrāṇi kul̤e ṇaduḥ khabhogitaḥ ..  
+ityādiṣṭhaṃmunīndreṇa śrutvādevendrarodi taḥ .. 63 ..
 
 ahīduḥkhasamuṭbhūto devaputraḥ kathaṃ sthita ..  
 ityuktvāsasurendreṇa bhagavaṃta maveocata .. 64 ..
@@ -526,9 +490,7 @@ ityuktvāsasurendreṇa bhagavaṃta maveocata .. 64 ..
 bhagavankenadānena kṛmikauṭātpumucyate ..  
 tadarānaṃśrṛṃhivādindra lokā nāṃmokṣahe tave ..65..
 
-athabhagabānāha ..  
-kṛmikīṭātpumuñceta gaṃdhadravyadedehudheḥ ..  
-a nenadānadhamme ṇa kṛmikīṭātpumucyate .. 66 ..
+athabhagabānāha .. kṛmikīṭātpumuñceta gaṃdhadravyadedehudheḥ .. a nenadānadhamme ṇa kṛmikīṭātpumucyate .. 66 ..
 
 tasmāccakāraṇācchaku gaṃdhadravyapeśasya te ..  
 kāraṇḍavya heuktaṃ ve kathayāmisureśvaraḥ .. 67 ..
@@ -539,8 +501,7 @@ vārāṇasyāṃsamuddhartta satvānsamabhigacchati .. 68 ..
 dṛṣḍāsaprāṇi nonekā nasaṃravyeyāṃsuduḥkhitān ..  
 savimutramṛdālagnā stiṣṭhatyevaṃ viciṃtayan .. .. 69 ..
 
-hāpāpaṃkathametāni saviśmutrāśritānyahaṃ ...  
-kṛmyasaṃkhyasahastrāṇi pauddhare yaṃpuvaudhayana .. 70 ..
+hāpāpaṃkathametāni saviśmutrāśritānyahaṃ ... kṛmyasaṃkhyasahastrāṇi pauddhare yaṃpuvaudhayana .. 70 ..
 
 tatrasacintayansatvākṛpayāsamvilokayan ..  
 bhumararūpamādhāya bhumatetadu pācaran .. 71 ..
@@ -568,67 +529,50 @@ etatpuṇyaviliptāste sarve saṃjātapakṣakāḥ .. 78 ..
 tataü ḍḍīrya gaṃgā yānipataṃtastyarjatyasun ..  
 tatastevimalātmānaḥ sampuyātāḥ sukhāvatīm .. 79 ..
 
-save sugaṃdhamukhānāma bodhisatvā bhavaṃtyāpi ..  
-atha bhagavānāha ..  
-tatondhakā renarake nīyateyamakiṃkaraḥ .. 80..
+save sugaṃdhamukhānāma bodhisatvā bhavaṃtyāpi .. atha bhagavānāha .. tatondhakā renarake nīyateyamakiṃkaraḥ .. 80..
 
-phacavarṣasahasrāṇi devaputraḥ samāśritaḥ ...  
-ityā diṣṭamunīndreṇaśrutvā devendraroditaḥ ... 81 ..  
+phacavarṣasahasrāṇi devaputraḥ samāśritaḥ ... ityā diṣṭamunīndreṇaśrutvā devendraroditaḥ ... 81 ..
+
 ahoduḥkhasamuṭbhūta devaputraḥ kathaṃ sthitaḥ ..  
 ityuktvāsasurendraṇa sāvaṃtamavocat .. 82 ..
 
 bhagavankena dānena andhakārātpumucyate tahānaṃ gṛhivādindralā kānāmokṣahetave .. 83 ..
 
-athabhagavānāha .  
-andhakārāḥpumuñceta dīpamālāsudhagutaḥ ..  
-anenadīpadānena andhakārātpumucyate .. 84 ..
+athabhagavānāha . andhakārāḥpumuñceta dīpamālāsudhagutaḥ .. anenadīpadānena andhakārātpumucyate .. 84 ..
 
-tasmāccakāra pāca ku dopadāna puśasyate ..  
-athabhagavānāha ..  
-tatonyekṣurudhārārabye nīyateyamakiṃ kareṃ .. 85 ..
+tasmāccakāra pāca ku dopadāna puśasyate .. athabhagavānāha .. tatonyekṣurudhārārabye nīyateyamakiṃ kareṃ .. 85 ..
 
 caturvarvasahasāṇi kṣuradhāre paṅkumat ..  
 hādevetiruditvā ca devaputrakathaṃ sthitaḥ .. 86 ..
 
-ityukvāsasurendraṇa bhagavaṃtamabocattā bhagavankenadānena kṣuradhārātpu
-
-mucyate .. 87 ..
+ityukvāsasurendraṇa bhagavaṃtamabocattā bhagavankenadānena kṣuradhārātpu mucyate .. 87 ..
 
 tadā naṃbuhivādindralokānāmokṣa hetave .. athabhagabānāha .. kṣuradhā rātpumuñceta gumimārgapukalpayet .. [.. 88 ..
 
 anena mārgakalpena kṣuradhārātyumucyate ..  
 tasmāccakāraṇācchaka mārgakalpaṃ mārgakalpaṃ puśasyate .. 89 ..
 
-athabhagavānāha ..  
-tato'sipatrega hane nīyateyamakiṃkaraḥ ..  
-tṛśūvarṣasahasrāṇi devaputravanesthitaḥ ..90 ..
+athabhagavānāha .. tato'sipatrega hane nīyateyamakiṃkaraḥ .. tṛśūvarṣasahasrāṇi devaputravanesthitaḥ ..90 ..
 
-ityādiṣṭamuni ndreṇa śratvādevendra roditaḥ ...  
-asipatravidāryeṇa devaputraḥ kathaṃsthitaḥ .. 91..
+ityādiṣṭamuni ndreṇa śratvādevendra roditaḥ ... asipatravidāryeṇa devaputraḥ kathaṃsthitaḥ .. 91..
 
 ityuktvā sasurendraṇabhagavaṃtamavocat ..  
 bhagavankenadānena asipatrātpumucyat .. 92..
 
-tadānaṃ bahivādindra līkānāṃ mokṣahetave ..  
-athabhagavānāha ..  
-asipatrātpumuñcetaṣṭhatradaṇḍādi kaṃdadet .. 93 ..
+tadānaṃ bahivādindra līkānāṃ mokṣahetave .. athabhagavānāha .. asipatrātpumuñcetaṣṭhatradaṇḍādi kaṃdadet.. 93 ..
 
 anenadānadharmeṇa asipatrātpumucyate ..  
 tasmāca kāraṇācchaku chatrada ṇḍapuśasyate ..94..
 
-athamagavānāha ..  
-tato'gnighaṭenarake nīyateyamakiṃkaraiḥ ..  
-dvi sahasuvaṣāṇi devaputra satiṣṭhati .. 95 ..
+athamagavānāha .. tato'gnighaṭenarake nīyateyamakiṃkaraiḥ .. dvi sahasuvaṣāṇi devaputra satiṣṭhati .. 95 ..
 
-dūtyādiṣṭaṃmunīndreṇa śrutvādevendraroditaḥ ahoda: khaptamuṭbhūna deva gutraḥ kathaṃ sthitaḥ .. ityuktvāsasurendreṇa bhagavaṃtamavocat .. 9 6 .. bhagavan kenadānena agnighaṭātpumucyate .. tadda. naṃbuhivādigdra lokānā mokṣa hatave .. 97 ..
+dūtyādiṣṭaṃmunīndreṇa śrutvādevendraroditaḥ ahoda: khaptamuṭbhūna deva gutraḥ kathaṃ sthitaḥ .. ityuktvāsasurendreṇa bhagavaṃtamavocat .. 96 ..
 
-athabhagavānāha ..  
-agnighaṭātpumuñceta devāgu homakārayet ..  
-anenahīma kāreṇa agnighaṭātpumucyate .. 98 ..
+bhagavan kenadānena agnighaṭātpumucyate .. tadda. naṃbuhivādigdra lokānā mokṣa hatave .. 97 ..
 
-tasmācca kāraṇācchaku homa karma mpuśasyate ..  
-atha bhagavānāha ..  
-tanonveṣu tanadyāṃnīyateyamakiṃkaraḥ .. 99 ..
+athabhagavānāha .. agnighaṭātpumuñceta devāgu homakārayet .. anenahīma kāreṇa agnighaṭātpumucyate .. 98 ..
+
+tasmācca kāraṇācchaku homa karma mpuśasyate .. atha bhagavānāha .. tanonveṣu tanadyāṃnīyateyamakiṃkaraḥ .. 99 ..
 
 ekavarṣasahasrāṇi devaputra : satiṣṭhati ..  
 ityādiṣṭaṃmunindranaśru vādevendraroditaḥ .. 100 ..
@@ -663,9 +607,8 @@ kathaṃpā patrinimuktaḥ sadgatiṃsamuvāpnuyāt .. 9 ..
 tadupāya̍jagannātha kṛpayāsesamādiśaḥ ..  
 yenāsau pāta kānmuktaḥ sadgatiṃsamavāpsyati .. 10 ..
 
-śrāhitaṃ bhagadanaśarataḥ paśyaṃtaṃkṛpā
-
-yādṛśā .. narakebhyaḥ samuddhatya saṅgatausarvatheraya .. 11 ..
+śrāhitaṃ bhagadanaśarataḥ paśyaṃtaṃkṛpā yādṛśā ..  
+narakebhyaḥ samuddhatya saṅgatausarvatheraya .. 11 ..
 
 dūtisampārthitatena śakuṃna samuniśvaraḥ ..  
 taṃsurendrasabhāṃścāpi samālokyevamādiśat .. 12 ..
@@ -679,18 +622,23 @@ ityuktvādhāraṇīmbiyā maṇḍalaścāpida irśayet ..14..
 tadāsave bhikṣugaṇāḥ surendropipumoditāḥ ..  
 svāsanātsahasotthāya puganaṃtaṃmunīśvaram .. 15 ..
 
-tatodivyāpahārereca divyālaṃkārabhūṣaṇeḥ ...  
-sarbopakaraṇe ścāpiśrīdhanaṃtaṃsamarcayet .. 16 ..
+tatodivyāpahārereca divyālaṃkārabhūṣaṇeḥ ... sarbopakaraṇe ścāpiśrīdhanaṃtaṃsamarcayet .. 16 ..
 
-tataḥ pradakṣiṇikṛtyanatvā'ṣṭhaṭogo pumoditaḥ ...  
-ta dāsarve bhinnavopi dhāraṇīntāṃpubhāṣitām .. 17 ..
+tataḥ pradakṣiṇikṛtyanatvā'ṣṭhaṭogo pumoditaḥ ... ta dāsarve bhinnavopi dhāraṇīntāṃpubhāṣitām .. 17 ..
 
-etatpuṇyānubhāvena narakānniḥ sṛ tobhavat ..  
-tateovimalapubhe. nāma devaputradivaṃyayau .. 18 ..
+etatpuṇyānubhāvena narakānniḥ sṛ tobhavat .. tateovimalapubhe. nāma devaputradivaṃyayau .. 18 ..
 
-bhūtvāsagaṃdhamukhonāma deva putraḥpucerire .. dūtyādiṣṭaṃmunīdreṇa śrutvāśa rudivaṃyayau ... 19 .. miśravopitadāsarve saṃ harṣitāstanuru hāḥ .. .. itiśrīvikramānandaviracitāyāṃ aḍatakuladīpadharmrmarā jakathāyāṃṣoḍaśanarakoddhāra dānadhamonuśaṃsātṛtīyodhyāyaḥ .. 3 ..
+bhūtvāsagaṃdhamukhonāma deva putraḥpucerire ..  
+dūtyādiṣṭaṃmunīdreṇa śrutvāśa rudivaṃyayau . .. 19 ..
 
-oṃ namo dharmmarājāya .. athāveocatjagacchāstā sarva villeokajijjinaḥ .. ānandantaṃsamālokyapunarevaṃsamā diśan ... 1 .. yatravanāntarantatra vāriṇāparivantitā .. anekajalajaṃtubhi varvāsitakī ḍitaṃsadaḥ .. 2 ..
+miśravopitadāsarve saṃ harṣitāstanuru hāḥ .. .. itiśrīvikramānandaviracitāyāṃ aḍatakuladīpadharmrmarā jakathāyāṃṣoḍaśanarakoddhāra dānadhamonuśaṃsātṛtīyodhyāyaḥ .. 3 ..
+
+oṃ namo dharmmarājāya ..  
+athāveocatjagacchāstā sarva villeokajijjinaḥ ..  
+ānandantaṃsamālokyapunarevaṃsamā diśan . .. 1 ..
+
+yatravanāntarantatra vāriṇāparivantitā ..  
+anekajalajaṃtubhi varvāsitakī ḍitaṃsadaḥ .. 2 ..
 
 tannadiṃgantukāmānaṃ pāṇīnaṃ bhoktumicchanti ..  
 tadāsave mahātrastā laṃdhitunakadācanaḥ .. 3 ..
@@ -701,9 +649,7 @@ kecitmāsaṃprabhu ñjitaḥ keci netradbhujitaḥ ..4..
 kecicchrotraṃpurbhu jitaḥ kecita ghāṇaṃpurbhu jitaḥ ..  
 ke ci majjapubhaṃ jitaḥ kecidraktapubhaṃ jita .. 5..
 
-kecityādaṃ pubhuñjitaḥ kecita hastaṃ'prabhu ñjataḥ ..  
-tasmādiyāmaha .  
-nayā laṃdhituṃnapuśaknuyāt .. 6..
+kecityādaṃ pubhuñjitaḥ kecita hastaṃ'prabhu ñjataḥ .. tasmādiyāmaha . nayā laṃdhituṃnapuśaknuyāt .. 6..
 
 ityādiṣṭhaṃ munīndreṇa śru tvānaṃdaḥ samavṛvīt ..  
 bhagavantaritoṣāyaṃtannayāḥ pāyaṃtannadyāḥ sahasāvada .. 7 ..
@@ -723,9 +669,7 @@ etatpu vyānubhāvena tannayāḥ pāragaṃbhavet ..
 pādaścāpinarbhujita hastaścāpinakhāti ..  
 majjāścāpinabhuñjita raktaścāprina vivati .. 12..
 
-māṃsaścāpinarbhujita netraścāpinakhādati .. jaṃtorapiparitrastā palā yantidūtastataḥ ..1 3 .. tasmādantamānavenajaladānaṃmahīrtamam .. anenajaladānena na
-
-dyāstarativistaram .. 14 ..
+māṃsaścāpinarbhujita netraścāpinakhādati .. jaṃtorapiparitrastā palā yantidūtastataḥ ..1 3 .. tasmādantamānavenajaladānaṃmahīrtamam .. anenajaladānena na dyāstarativistaram .. 14 ..
 
 tadāsarve janāstatra nadyāḥ santaritogaman..  
 dūtyādiṣṭaṃmu nīdreṇa śratvānaṃdaḥ samavuvīt .. 15 ..
@@ -745,11 +689,10 @@ tesave suci mukhonāmape tayonibhadaṃtihi .. 19 ..
 tasmā ñca kāraṇānanda jaūdānaṃ puśasyate .  
 kāraṇḍavya he uktaṃve putayoniśṛṇukathām .. 20 ..
 
-asauśrīmānmahāsatvo lokeśvarastataścaran. putalokānsamālokyap tālayebhigacha ti .. 21..
+asauśrīmānmahāsatvo lokeśvarastataścaran.  
+putalokānsamālokyap tālayebhigacha ti .. 21..
 
-tatrapu tālayegatvāpetānyaśyansadūrataḥ ..  
-śītaraśmisamu tsṛjyapuviveśapu ..  
-bhāsayan .. 22 ..
+tatrapu tālayegatvāpetānyaśyansadūrataḥ .. śītaraśmisamu tsṛjyapuviveśapu .. bhāsayan .. 22 ..
 
 tadraśmisampabhāsaṃti samavabhāsyasavetaḥ ..  
 tatpetabhudhanasarva karoti śotatānvitaṃ .. 23 ..
@@ -771,14 +714,12 @@ vilokyāsau mahāraudra cillopi vismayānvitaḥ .. 28 ..
 tadraśmi samparispṛṣṭaḥ kāruṇyacittamāptavān ..  
 svapāpa sādhanaṃ kama saṃbhāvyaivaṃvicintate .. 29 ..
 
-dhigma. yadīḍaśepāpa sādhane duṣṭakammaṇi ..  
-sarektīdvārapālotra bhūtvākaromipāpakān .. .. 30 ..
+dhigma. yadīḍaśepāpa sādhane duṣṭakammaṇi .. sarektīdvārapālotra bhūtvākaromipāpakān .. .. 30 ..
 
 naivamedūdṛśaṃkammeṃ pālayataḥ śubhaṃbhavet ..  
 nūnametatmahatyāpa phalaṃbhujyobhave tsadā .. 31 ..
 
-kimīdṛkkarmasādhavyaṃ kevaladuḥkhasādhanaḥ ...  
-tadahanātratiṣṭheyaṃ tyaktvā gehūṃvu vujānyapi .. 32 ..
+kimīdṛkkarmasādhavyaṃ kevaladuḥkhasādhanaḥ ... tadahanātratiṣṭheyaṃ tyaktvā gehūṃvu vujānyapi .. 32 ..
 
 itivicintyasadvārapālotikaruṇānvita ..  
 puratastaṃ mahāsa tvaṃ puṇatvācaratetataḥ .. 33 ..
@@ -795,9 +736,8 @@ dagdhasphuṇāśrayānasthi yaṃtravadatimūrkitān [.. .. 36 ..
 svakeśaromasaṃchanna kṛśāṃ gāndhikatānnām ..  
 kṣutpipāsāgnisaṃ dagdhān viṇmūtraśre mabhojinaḥ .. 37 ..
 
-dūṭṭa śānyāpinoduṣṭān ve tānsarvānvilokayan .. tebhyotikaruṇārtā mā dadātyabje gardaja
-
-lam .. 38 ..
+dūṭṭa śānyāpinoduṣṭān ve tānsarvānvilokayan ..  
+tebhyotikaruṇārtā mā dadātyabje gardaja lam .. 38 ..
 
 tadambu te niṣīyāpi pātu miṅantatatpuraḥ ..  
 tānatuptānsa cyālokya lo keśotiddyākuṭhaḥ .. 39 ..
@@ -847,7 +787,8 @@ namobuddhāyadhamīya saṃghāyacanamonamaḥ ..
 ititri bhyonamaskāraṃ kṛtvācarataḥ sarvataḥ .. 54 ..
 
 etatpuṇyānubhāvena sarvatrā piśubhaṃbhavet ..  
-ityevaṃsamahāsatbolokeśvare. jinā majaḥ .. 55 ..
+ityevaṃsamahāsatbolokeśvare.  
+jinā majaḥ .. 55 ..
 
 sarvānpre tānsamukṣuṣya preṣayatisu khāvatīm ..  
 ityādiṣṭaṃmunīndu ṇaśrutvānandapumoditaḥ .. 56 ..
@@ -859,18 +800,15 @@ vāpīpanārīnirmitvā jaṭadānaṃdai sadā .. 57 ..
 etatpuṇyānubhāvana naivabhavatipe tikāḥ ..  
 tasmāccakāraṇānanda jaladānaṃmaho rtamam .. 58 ..
 
-ityādiṣṭhamunīndreṇaśrutvānandaḥ samaduvaut ....  
-bhagavan śrotumicchā mi anyeyamapuriṃkathām ..59..
+ityādiṣṭhamunīndreṇaśrutvānandaḥ samaduvaut .... bhagavan śrotumicchā mi anyeyamapuriṃkathām ..59..
 
 itivijñāpitaṃ śrutvā śakyasiṃhotiharṣitaḥ ..  
-a thaśākyamunirbhagavan ānandatasamak_auta .. 60 ..
+a thaśākyamunirbhagavan ānandatasamakauta .. 60 ..
 
 tannadyānnetaraṃ vahni prākāraṃ pariva ntitam ..  
 agnigvālāsamākulā mnevagantuṃ puśaknuyāt .. 61 ..
 
-kasminkāleśa
-
-mībhūtaṃ kasminkāle mahojvalam ..  
+kasminkāleśa mībhūtaṃ kasminkāle mahojvalam ..  
 tasmāccakāraṇānandaladhituṃ navaśaknuyāta .. 62 ..
 
 pāpinaḥ pāṇinoṣṭaṣṭaṃ hukāra śabdanāditam ..  
@@ -900,8 +838,7 @@ aspaśāṃtimpravakṣyāmi pūrvapāpaviśuddhayet .. 70 ..
 sūrba mārādhayennityaṃ vartasūpasyavāsare ..  
 gāyatrīmūlamaṃtraṇa daśāyutajapaṃstathā .. 71 ..
 
-pre yāgeniṣataḥ snānaṃ mādhaveśāṣakāntike ..  
-yajñadde. tataḥ kuyāhidhipūrva sviśeṣataḥ .. .. 72 ..
+pre yāgeniṣataḥ snānaṃ mādhaveśāṣakāntike .. yajñadde. tataḥ kuyāhidhipūrva sviśeṣataḥ .. .. 72 ..
 
 vivirdhagaṃdhadravyaṃca nānāratnasamāyutama ..  
 ācāyāṃyatateodadyāt_sarvapāpavi śuddhaye .. 73 ..
@@ -935,11 +872,9 @@ bhikṣuṇibhisuśīlāni vo dhisatvogaṇairapi .. 2 ..
 bihūtyaparvatepṛṣṭhe indramālāguhītake ..  
 ādimadhpatikalpāṇaṃ dideśadhammamuttamaṃ .. 3 ..
 
-tatsaddhargmadeśa nāśrotu sabai lokāsamāgatāḥ .. devādetyāścagaṃdharvā siddāyakṣāścakinnarā ..ḥ 4 .. sādhyāvidyādharāścāpi rākṣasāga ruḍāapi .. evamanyepilokāśca sahammabāṃdhinoja
+tatsaddhargmadeśa nāśrotu sabai lokāsamāgatāḥ .. devādetyāścagaṃdharvā siddāyakṣāścakinnarā ..ḥ 4 .. sādhyāvidyādharāścāpi rākṣasāga ruḍāapi .. evamanyepilokāśca sahammabāṃdhinoja nāḥ .. 5 ..
 
-nāḥ .. 5 ..
-
-sahasāsamu pāgatya hun_ātaṃvodhanaṃmudā ..  
+sahasāsamu pāgatya hunātaṃvodhanaṃmudā ..  
 natvāpudakṣiṇikṛtya purataḥ samupā gatā .. 6 ..
 
 yathākurmasamabhyacyaṃ natvākāntenupāśrayan ..  
@@ -1008,9 +943,8 @@ vibudhyate surendrasya śokāṃtiviramayānvitaḥ .. 27 ..
 indrāsanesamā ruhya parideveoviṣāditaḥ .  
 tasminkālesurandrasya siṃhāsanaprarkapi taḥ .. 28 ..
 
-suvarṇarala nimīlyakirīṭopipupātitaḥ .. etaccyutinimittāni dṛṣdvā
-
-satridaśādhipaṃḥ .. 29 ..
+suvarṇarala nimīlyakirīṭopipupātitaḥ ..  
+etaccyutinimittāni dṛṣdvā satridaśādhipaṃḥ .. 29 ..
 
 hāsvagāṃvyatitausmīti dhyātvavaṃcavyacintayeta ..  
 hāhāme jāyatekaṣṭaṃ puṇyañcīyate dhunā .. 30 ..
@@ -1027,10 +961,7 @@ hāhākutuśatela bvaṃ svargarājyaṃmayācirāt .. 33 ..
 svapnānubhūta vatsarvaṃ yatsaukhyaṃ bhajyatedhunā ..  
 sarvamevaṃparityanya gaṃtavyaṃnarakemayā .. 34 ..
 
-jñātvā pināvyatene. sāmprtakiṃ kariṣyate ..  
-pūvorjitaṃ hiyatpuṇyaṃ tatsarva kṣīyate dhunā .. 35  
-tatkomāṃnarakeraleta hāitosmisvakannaṃṇā ..  
-punarakṣitālokāḥ puṇyena cirajīvinaḥ .. 36 ..
+jñātvā pināvyatene. sāmprtakiṃ kariṣyate .. pūvorjitaṃ hiyatpuṇyaṃ tatsarva kṣīyate dhunā .. 35 tatkomāṃnarakeraleta hāitosmisvakannaṃṇā .. punarakṣitālokāḥ puṇyena cirajīvinaḥ .. 36 ..
 
 puṇyenasukhabhokārasarvavidyāvipāapi ..  
 pāvata puṇyaṃsukhaṃbhuktyā caraṃti sarvajaṃtayaḥ .. 37 ..
@@ -1079,9 +1010,10 @@ parākumavaśakyaṃyatatropāyenaśakyate .. 51 ..
 tasmāda traputīkārakarttandaṃsahasāpubho ..  
 payastātuputīkāra kimervateviṣāditā .. 52 ..
 
-yadi nāsti putī kāra stenāpikivipāditaḥ .. dūtiśacyoditaṃbhuvā saśakaḥ kumbhitāśa
-
-yamā 53 .. mṛtyuśaṃkāni saṃtapto'ddhāśacīmuvācatā .. pivetrakiṃkariṣyāmi yatropā yaṃnaśakyate .. 54 ..
+yadi nāsti putī kāra stenāpikivipāditaḥ ..  
+dūtiśacyoditaṃbhuvā saśakaḥ kumbhitāśa yamā 53 ..  
+mṛtyuśaṃkāni saṃtapto'ddhāśacīmuvācatā ..  
+pivetrakiṃkariṣyāmi yatropā yaṃnaśakyate .. 54 ..
 
 sarvapātādivaścyutvā pateyetara kepravam ..  
 avaśyaṃbhāvinobhā vā mavetibhavacāriṇām .. 55 ..
@@ -1116,7 +1048,8 @@ grahāścasarvalokānāṃsukhaduḥkhapradāya kāḥ .. 64 ..
 tepihisamayemṛtayo varaṇadātuṃnaśaknuyuḥ ..  
 sarvāścamātṛkādebyā yathepsita baraphudāḥ .. 65 ..
 
-tā apisamapemṛtyubaradānaparādamāḥ. gaṇeśovinadantāraḥ sarvasi dvipradāyinaḥ .. 66 ..
+tā apisamapemṛtyubaradānaparādamāḥ.  
+gaṇeśovinadantāraḥ sarvasi dvipradāyinaḥ .. 66 ..
 
 tepicasamaye yo kiñcitkartu śaknuyaḥ ..  
 mahākālamahāvau rā duṣṭhadārakārakāḥ .. 67 ..
@@ -1150,7 +1083,11 @@ bhūtāścāpimahodāmā jagadunmādakārakāḥ .. 78 ..
 tepimṛtyumukhaṃ prāpda niruddhāntāśamaṃgatāḥ ..  
 piśācāścamahonmantā jagadojopahāriṇaḥ .. 79 ..
 
-te vimṛtyurbalaṃḍaṇḍā nirmadāvilayaṃ gatāḥ .. kṣetriyāścamahāsūrāḥ nirjitasarvaśatravaḥ .. 8 0 .. taipimṛtyuñjagacchatra mayitopiamaṃ tinaḥ .. vāhmaṇāḥ vedevi jñāśca sarvarevastyayanaṃ karāḥ .. 81 ..
+te vimṛtyurbalaṃḍaṇḍā nirmadāvilayaṃ gatāḥ ..  
+kṣetriyāścamahāsūrāḥ nirjitasarvaśatravaḥ .. 80 ..
+
+taipimṛtyuñjagacchatra mayitopiamaṃ tinaḥ ..  
+vāhmaṇāḥ vedevi jñāśca sarvarevastyayanaṃ karāḥ .. 81 ..
 
 tepimṛtyuparighāte kiṃcitkantu kṣamaṃtinaḥ ..  
 ṛṣayopimahābhijñāḥsa valokaśubhaṃkarāḥ .. 82 ..
@@ -1164,9 +1101,7 @@ yoginopimahāsiddā yogadhyānasamāhitāḥ .. 84 ..
 tepicasamayemutyo mohitānai vaśaknuyāt ..  
 sādhakāmantriṇaḥ siddhāḥ sarvakarmābhisādhakāḥ .. 85 ..
 
-te picasamayemṛ
-
-tyo nasiddhāḥ śubhasādhanaḥ ..  
+te picasamayemṛ tyo nasiddhāḥ śubhasādhanaḥ ..  
 ḍākinyaupimahāsiddhāḥ sarvakāthyārthasādhakāḥ .. 86 ..
 
 tāścāpisamaye mṛtyoḥ kiṃcitkartannaśaknuyuḥ ..  
@@ -1176,7 +1111,8 @@ sopicasamayemulīḥ pumohimapapusthitaḥ ..
 auṣadhpopimahāvīryyāḥ pathyāpahārakāsadāḥ .. 89 ..
 
 apitāmṛtpunāghāte hyapathyāsaviṣādbhavā ..  
-cintāmaṇi mahāratno vāñchitārthasusiddhihaḥ ... 90 ..  
+cintāmaṇi mahāratno vāñchitārthasusiddhihaḥ . .. 90 ..
+
 sopihimṛtpunāpūṣṭe nirvaleoguṇabajjitaḥ ..  
 evamanyepuyogāśca raāyatnādidhāraṇāḥ .. 91 ..
 
@@ -1237,20 +1173,17 @@ dṛṣhāsasurarā jopi tantikādayāsaran .. 9 ..
 tekuyu mekathaṃrana māmavapuṇamaṃtiye ..  
 itidhyātvā sadevendrobhagnāsvapadeyayau .. 10 ..
 
-tatraśokālevesthitvā cyatimevaṃ viciṃtayet ..
+tatraśokālevesthitvā cyatimevaṃ viciṃtayet ..  
+sasvarga viṣayaṃ dhyātvātastha.  
+kleśāgnitāpitaḥ .. 11 ..
 
-sasvarga viṣayaṃ dhyātvātastha. kleśāgnitāpitaḥ .. 11 ..
-
-evaṃlīnaṃ cataṃśakaṃ dṛp_hāsāca kitāśacī ..  
+evaṃlīnaṃ cataṃśakaṃ dṛp·hāsāca kitāśacī ..  
 upetyasvāminastasyapura: sthitvābhyapṛchat .. 12 ..
 
 kimervatiṣṭamesvā minmāviṣīdajagatpubho ..  
 jamvadvīpebhavānekaṃ śramaṇaṃrṇāṃkannapaśyati .. 13 ..
 
-itiśa cyāsamaṃ pṛṣṭhe saśakutridaśādhipaḥ ..  
-niścasastyaṃ priyaṃbhāryā samālokyaitadavuvīt .. 14  
-kimatrārhapucalete sarvathāsmidivacyutaḥ ...  
-ekopibhramaṇonaiva śabanuyādra.kṣituṃ mama .. .. 15 ..
+itiśa cyāsamaṃ pṛṣṭhe saśakutridaśādhipaḥ .. niścasastyaṃ priyaṃbhāryā samālokyaitadavuvīt .. 14 kimatrārhapucalete sarvathāsmidivacyutaḥ ... ekopibhramaṇonaiva śabanuyādra.kṣituṃ mama .. .. 15 ..
 
 jambūhopesvayaṃgatvā śramaṇānanviṣpasarvataḥ ..  
 dṛṣṭāpiṇḍamopāyaṃ paripraṣṭa mupācaret .. .. 16 ..
@@ -1299,9 +1232,9 @@ vipatiṃśamanopāyaṃ pārthayasvasvayaṃpubho .. .. 33 ..
 
 etadviparamopāya mihāmutraśubhāptaye .. yadidaivādvipantiḥ syācchubhaṃtupā psyate dhruvam .. 34... śumenajeṣyataipāpaṃ niṣyāpohibhavecchudhīḥ .. tatobodhimatiṃprā ppa carellokā hite sadā .. 35 ..
 
-tataḥ kleśānvinirjitya pariśudhyatrimaṇḍalaḥ .. kra mātyāramitāpūthya sambodhipadmāpsyasi .. 36 etadevaṃmahāratnaṃ sarvasatva hitārthadaṃ
-
-bodhisatvaimahāsatve prāpta pauṭa gamyatabhavam .. 37..
+tataḥ kleśānvinirjitya pariśudhyatrimaṇḍalaḥ ..  
+kra mātyāramitāpūthya sambodhipadmāpsyasi .. 36  
+etadevaṃmahāratnaṃ sarvasatva hitārthadaṃ bodhisatvaimahāsatve prāpta pauṭa gamyatabhavam .. 37..
 
 evamatrabhagavān samārabhyasamā ptaye ..  
 sambuddabhajanakṛtvā caratāṃsarvadāpubho .. 38 ..
@@ -1334,7 +1267,8 @@ tejaudhātuṃ samāpannaṃ bhagavaṃ taṃsukhe bunā ..
 sakalākauśalenatvaṃ puvoghayatumahām̐sa .. 47 ..
 
 upasarpatyakāle yaṃ puvisatya niveditaḥ ..  
-satāṃmanāśayajñaḥ saṃpebamānasvabhāṃjanaṃ ... 48 ..  
+satāṃmanāśayajñaḥ saṃpebamānasvabhāṃjanaṃ . .. 48 ..
+
 ityuktvetenaśa kena sopigaṃdharvadārakaḥ ..  
 vyadhāvaiduryadaṇḍānoṃ visasvarasāraṇāṃ .. 49 ..
 
@@ -1364,7 +1298,8 @@ tadahaṃ svargataścyutvā pateyanarakeṣvapi ..
 tahipantiśamanopāyaṃpradātumesamaha ti .. 38 ..
 
 etadarthamahābhijñama vatāsaraṇaṃbuje ..  
-tadbhavāṃn kṛpayādṛṣthya. paśyamāṃtrāṃtu maīti .. 59 ..
+tadbhavāṃn kṛpayādṛṣthya.  
+paśyamāṃtrāṃtu maīti .. 59 ..
 
 nānyiosmivyasa naśāsta vidyaterakṣakomama ..  
 bhavānnevajagatrāpi tathāmāṃtrātumaīti .. 60 ..
@@ -1375,8 +1310,7 @@ triratnasevakaścāhaṃ bhaviṣyāmisamāhitaḥ .. 61 ..
 yathāpurāpuptijñānaṃ bhavatātratathāmama ..  
 vipatiśamanopāyaṃ putvāparipūryatā .. 62 ..
 
-itite nasurendra ṇa pārthi tenamunīśvaraḥ ...  
-kṛpāṣṭaṣṭāsurendrantaṃ samālokyevamavṛvīt .. 63 ..
+itite nasurendra ṇa pārthi tenamunīśvaraḥ ... kṛpāṣṭaṣṭāsurendrantaṃ samālokyevamavṛvīt .. 63 ..
 
 heśakusamādhāya śṛṇuvakṣyāmite hitam ..  
 sarvavuīmunīndrya, samākhyātaṃ mayāśru tam .. 64..
@@ -1420,8 +1354,7 @@ punastaṃśrīrghanaṃnatvā sāñjalīrevamabuvīt .. 76 ..
 bhagavannāthalo keśabhavatkṛ pāpusādataḥ ..  
 yaccyutinimitamme tatsarve goppatedhunā .. 77..
 
-tacciraṃjīvitosmoṃ ti madhyata sugatādhipaḥ ...  
-tatkleśābdheḥ samutīrya labhāmisvasanaṃpunaḥ .. 78 ..
+tacciraṃjīvitosmoṃ ti madhyata sugatādhipaḥ ... tatkleśābdheḥ samutīrya labhāmisvasanaṃpunaḥ .. 78 ..
 
 tadatra śraddayānitvaṃ yāvajjīvaṃśubhecaran . triratnabhajanaṃkṛtvā careyaṃsampumodittaḥ .. 79 ityuktvāsamahendrastaṃ bhagavantaṃ kṛtāṃjaliḥ .. puṇatvāsasahāyaśca tridvisvālayaṃyayau 80 .. tatrasastrāsane sthitvā śacyāsaha pumoditaḥ ... sarvāndensamāmaṃtyu punarevamabhā ṣat .. 83..
 
@@ -1437,9 +1370,7 @@ sidhyatemebha vadbhistu jñātavyānānyathākhalu .. 84..
 evaṃmatvābhavaṃtopi sasbuddhasaraṇegatā ..  
 trira tnasaraṇaṃ gatvā bhajadhvaṃ nityamādarāt .. 85 ..
 
-tatovomaṅgalaṃ nityaṃ sarvatrā pibhave dhruvam
-
-kumātyāramitā pathyaddatvaṃ casamāpnuyāt .. 86 ..
+tatovomaṅgalaṃ nityaṃ sarvatrā pibhave dhruvam kumātyāramitā pathyaddatvaṃ casamāpnuyāt .. 86 ..
 
 ityādiṣṭhaṃ surendreṇaśrū vāsave pitema rāḥ ..  
 tathāhītiputijñāya triratnaṃsampubhejire .. 87 ..
@@ -1460,7 +1391,8 @@ yenacyutopibhūyopi svāsana prāptavānasau .. 92
 ititabhinnabhi. sarve sampṛṣṭasa. munīśvaraḥ ..  
 savā stānsāṃghikāṃścāpi saṃmālokyaiva mādiśat .. 93 ..
 
-śṛṇudhvaṃbhikṣavaḥ sarve yacchake ṇapurākṛtamā. taṃdvaścittaprabodhārthaka thayāmyatrasāmputam .. 94 ..
+śṛṇudhvaṃbhikṣavaḥ sarve yacchake ṇapurākṛtamā.  
+taṃdvaścittaprabodhārthaka thayāmyatrasāmputam .. 94 ..
 
 purābhatbhagavānvuddha kakukundobhidhījinaḥ ..  
 sarvajña: suga taḥ śāstā dhammaṃrājastathāgata: ..  
@@ -1494,11 +1426,14 @@ rājansaśakunivateca svarga cakārayāmāsasvarājyabhogama .. 3 ..
 
 ityādivācyaṃ puśśrutaṃparetarāṭa atīva āścayyavabhūvabhūyaḥ .. .. būtiśrī vikumānaṃdaviracitāyāṃ adbhutakula hodadhamrmarājakathāyāṃyamahārānuśaṃsāpañcamo'dhyā yaḥ .. 5 ..
 
-athānandomahābhijño bhagavantaṃsamavṛvit .. kṛttāntasyarājadvārā nuśaṃsāva dame vibho ... 1.. kogatānugatoṭoṃka : paśyaka kobhaviṣyati .. tatsarva bhagavanmahāṃ sa mu pāde ṣṭumarhati .. 2 ..
+athānandomahābhijño bhagavantaṃsamavṛvit ..  
+kṛttāntasyarājadvārā nuśaṃsāva dame vibho . .. 1..
 
-itivijñāpitaṃ śrutvā udyācabhinusaptamam .. ānandaśūṇu
+kogatānugatoṭoṃka : paśyaka kobhaviṣyati ..  
+tatsarva bhagavanmahāṃ sa mu pāde ṣṭumarhati .. 2 ..
 
-vṛtāntaṃ kathayāmisamāsataḥ .. 3 ..
+itivijñāpitaṃ śrutvā udyācabhinusaptamam ..  
+ānandaśūṇu vṛtāntaṃ kathayāmisamāsataḥ .. 3 ..
 
 asti dhammapurā khyāle dhanpakalpābhidhonṛṣaḥ ..  
 tasyapatnīdhammaretī nāmnī bhūtāpatiputaḥ .. 4 ..
@@ -1512,8 +1447,7 @@ tadā cenaparihṛtya daradeśesanīyate .. 6 ..
 tataścāsaurājaputraścaṃparka nagaregamat ..  
 tatrāsīdapsarāvahudhā ramyamānātisundarā .. 7 ..
 
-tatragatvāratikuḍāsa māśritāpsarāsahaḥ ...  
-tatratyakvādhātu teja śrīnāmnīnagaregamat .. 8 ..
+tatragatvāratikuḍāsa māśritāpsarāsahaḥ ... tatratyakvādhātu teja śrīnāmnīnagaregamat .. 8 ..
 
 tatrāppasaura japutra apsarābhiramāśritaḥ..  
 tatratyaktvā dhātutejodakṣiṇābhimukhegamat .. 9 ..
@@ -1544,14 +1478,12 @@ yamapurāntadāgatya dvārapālastasavṛvīta .. 20 ..
 kastvaikutaḥ samāyātaḥ kena the nasamāgataḥ ..  
 itivijñāpitaṃ vā dhātutejasamavṛvīt .. 21 ..
 
-a stidha purākhyāte dhammakalyābhidhe. nṛpaḥ ...  
-tasyapatnīdhammaratī nāsnībhūtā pattivṛtā .. 22 ..
+a stidha purākhyāte dhammakalyābhidhe. nṛpaḥ ... tasyapatnīdhammaratī nāsnībhūtā pattivṛtā .. 22 ..
 
 tasyātsajāghātutejo nāmnohaṃrājanandanaḥ ..  
 ityādiṣṭhaṃdhātutejaṃ dvārapālaḥsa manuvīta .. 23 ..
 
-kenātha vātute ja yamahāresamāgataḥ ...  
-prāṇāṃteprāṇinaḥ sarve āyāṃtirā janandana .. 24 ..
+kenātha vātute ja yamahāresamāgataḥ ... prāṇāṃteprāṇinaḥ sarve āyāṃtirā janandana .. 24 ..
 
 sajjīvabaṃdhātuteja nivṛttaḥ svapuredhunā ..  
 itivijñāpitaṃ śrutvā dvārapāla samabuddīt .. 25 ..
@@ -1562,14 +1494,17 @@ sajjīvepipitṛpa tyu darśa kitumāgataḥ .. 26 ..
 tasmāt dvārapālahi nauyatvaṃ yamasannidhau ..  
 itivijñā pitaṃśrutvā nivṛtodvārapālakaḥ .. 27..
 
-yamarājasyapurogatvā dvārapālaḥ samavravīt ..
-
+yamarājasyapurogatvā dvārapālaḥ samavravīt ..  
 vitupate mahārājadhātu te jābhidhonepaḥ .. 98 ..
 
 sajjīvepisamāyātobhara varśanalālasā ..  
 itivijñāpirtaśrutvā dvārapārṭasamabuvīt .. 29 ..
 
-dvārapāla hānīta dhātute jaṃma māgutaḥ .. dhātute jaṃtadāhūya yamarājasyasannidhī ... 30.. dhātute jastadāgatvā yamarājaṃ namaskṛtam .. dhātute jaṃtedā rupaṃ ḍaṇḍāyamasavismitaḥ .. 31 ..
+dvārapāla hānīta dhātute jaṃma māgutaḥ ..  
+dhātute jaṃtadāhūya yamarājasyasannidhī . .. 30..
+
+dhātute jastadāgatvā yamarājaṃ namaskṛtam ..  
+dhātute jaṃtedā rupaṃ ḍaṇḍāyamasavismitaḥ .. 31 ..
 
 mahaddikaṃmahāte jaṃ mahā bala parākuma ..  
 mahājvalaṃrājaratnaṃ rājapunnaṃtadāvuvīt .. 31 ..
@@ -1580,8 +1515,7 @@ ityuktvāsvāsanātyāya yamarājaḥ samāgataḥ .. 33 ..
 dhātute jaṃ tadāhastaṃ gṛhītvā jñāpitaṃmudā ..  
 dhātute jarājaputra dhanyeositvaṃ kimāgataḥ .. 34 ..
 
-tvatsamānaṃmahāte jaṃkaruyā navadṛśyate ..  
-dayāvānte java. na kaścit dharmātmānaivahaśyate .. .. 35 ..
+tvatsamānaṃmahāte jaṃkaruyā navadṛśyate .. dayāvānte java. na kaścit dharmātmānaivahaśyate .. .. 35 ..
 
 dhātute jaïhāgateṃ kāla naivabhavatihi ..  
 kenārthatva dihāyāta badasvarājananda naḥ .. 36 ..
@@ -1621,7 +1555,7 @@ prāṇaghātakaṃ praku rvami tasmaidtāyaniścinaṃ ..
 suṣṭamutimāgeṇa pugīyasvamamapure .. 48 ..
 
 sarvacaritra darśi vā dhātate jaṃpugīyataḥ ..  
-catuhāraṃ caritraca daśayit_āsunīyataḥ .. 49 ..
+catuhāraṃ caritraca daśayitāsunīyataḥ .. 49 ..
 
 ādī citraguptasyagṛha cāpipudarśaya ..  
 pṭagatyāṃ jāyate jaṃta yayaṃ ke sarapule khitama .. 50 ..
@@ -1631,9 +1565,8 @@ svagāvalā sarva darśayitvā sunīyataḥ .. 51
 atrīcyādinarakakuṇḍa ndarśayitvāpūṇīyataḥ ..  
 dūtyādiṣṭaṃyamadābaeṃ śrutvādatāḥ pubodhi tāḥ .. 52 ..
 
-tadā yādā jñayādate bītate jasamavṛvīt .. dhātune jasamāgaccha triguptasya
-
-sadmani .. 53 ..
+tadā yādā jñayādate bītate jasamavṛvīt ..  
+dhātune jasamāgaccha triguptasya sadmani .. 53 ..
 
 ityuktvā dhātute jāya citraguptasyasannidhau ..  
 citraguptopitaṃṭṭha pdvā puharṣitvāputiṣṭhitaḥ .. 54 ..
@@ -1644,8 +1577,7 @@ kikāraṇaṃ dhātute ja ihāyātosītyapṛ chat .. 55 ..
 dhātute jaścitraguptaṃ samālokyatadādravī t ..  
 citraguptabhavānsahyaṃ pusaudasvadayākuru .. 56 ..
 
-daityādimana jailoke. pāpapuṇyaṃ kutraṃvaṅaḥ ...  
-tatsalikhitaṃ patraṃ bhavānmahmapudarśaye .. 57 ..
+daityādimana jailoke. pāpapuṇyaṃ kutraṃvaṅaḥ ... tatsalikhitaṃ patraṃ bhavānmahmapudarśaye .. 57 ..
 
 itivijñāpitaṃśrutvā ci traguptaḥ pudarpita ..  
 caurāśiyonikāmanujaḥ pāpapuṇyañcayatkṛtam .. 58 ..
@@ -1653,18 +1585,22 @@ caurāśiyonikāmanujaḥ pāpapuṇyañcayatkṛtam .. 58 ..
 tatsarva dhātute jāya citraguptaḥ pradarśayet ..  
 dhātute jopitaṃhṛṣḍā mahāścayasamanvitaḥ .. 59 .. ..
 
-tadāsanātsamutthāyadū te sahasamācaret .. catudvārasya caritraṃ darśanārthatataścarat .. 6 0 .. tatrādaupādiśedvāre gatvā saudarśayetmudā ... tatradvāresthitāsatvādharmātmāsukhabhogi kā .. 61 ..
+tadāsanātsamutthāyadū te sahasamācaret ..  
+catudvārasya caritraṃ darśanārthatataścarat .. 60 ..
+
+tatrādaupādiśedvāre gatvā saudarśayetmudā ... tatradvāresthitāsatvādharmātmāsukhabhogi kā .. 61 ..
 
 tathācortaredvāre gatvā saudarśa yetmudā ..  
 tatradvāre sthitāsavvāstīthikāḥ sa khataugikāḥ .. 62 ..
 
-tathāca paścime dvāre gatvāse darśaye mudā ...  
-tatrahāre sthitāsatvā puṇyātmāsukhabhogikāḥ ... 33 ..  
+tathāca paścime dvāre gatvāse darśaye mudā ... tatrahāre sthitāsatvā puṇyātmāsukhabhogikāḥ ... 33 ..
+
 tathācadakṣiṇedvāre gatvāsaudarśayetmudā ..  
 anekāpāpa kāriṇyā nānādaḥ khābhighātikāḥ ..34..
 
 te sarve pāṇinohaṇḍā saṃtrastā vismayānvi taḥ ..  
-tathānye nārakemagnāḥ satvādṛṇḍa.bhayānvitaḥ .. 64..
+tathānye nārakemagnāḥ satvādṛṇḍa.  
+bhayānvitaḥ .. 64..
 
 kacitkākamukhāda tākaci tsvānamukhāstathā ..  
 kañcit gṛdhumukhāda tā kacittyā ghumukhastathā .. 36..
@@ -1680,13 +1616,14 @@ itiājñāpitaṃ śrutvā dhātute ja kā .. 61 ..
 tathācortaredvāre gatvā saudarśa yetmudā ..  
 tatradvāre sthitāsavvāstīthikāḥ sa khataugikāḥ .. 62 ..
 
-tathāca paścime dvāre gatvāse darśaye mudā ...  
-tatrahāre sthitāsatvā puṇyātmāsukhabhogikāḥ ... 33 ..  
+tathāca paścime dvāre gatvāse darśaye mudā ... tatrahāre sthitāsatvā puṇyātmāsukhabhogikāḥ ... 33 ..
+
 tathācadakṣiṇedvāre gatvāsaudarśayetmudā ..  
 anekāpāpa kāriṇyā nānādaḥ khābhighātikāḥ ..34..
 
 te sarve pāṇinohaṇḍā saṃtrastā vismayānvi taḥ ..  
-tathānye nārakemagnāḥ satvādṛṇḍa.bhayānvitaḥ .. 64..
+tathānye nārakemagnāḥ satvādṛṇḍa.  
+bhayānvitaḥ .. 64..
 
 kacitkākamukhāda tākaci tsvānamukhāstathā ..  
 kañcit gṛdhumukhāda tā kacittyā ghumukhastathā .. 36..
@@ -1696,9 +1633,8 @@ etādūtagaṇādṛṇḍā dhātuta joviṣāditaḥ .. 67
 tasātthānātvātute jaḥpukāntayamasannidhī ..  
 tadācayamarājoso dhātute jasamadubīt .. 68 ..
 
-dhātute jadarititvaṃ rājyaṃcaritrañvamedhunā .. itiājñāpitaṃ śrutvā dhātute ja
-
-stadāduvīt .. 69 ..
+dhātute jadarititvaṃ rājyaṃcaritrañvamedhunā ..  
+itiājñāpitaṃ śrutvā dhātute ja stadāduvīt .. 69 ..
 
 yamarājatvatpusādena darśitohūṃ caritrakam ..  
 dhanyositvaṃyasarā jasākṣibhūrtaśubhāśubham .. 70 ..
@@ -1758,10 +1694,7 @@ itimayoditaṃ śrutvā svarupaṃ darśayettadā .. 12 ..
 ekaveśarire dvi rūpaṃ kṛtvāceyaṃ pudarśayet ..  
 dhamrmiṇaḥ pāṇinīdṛṣṭaṃ śāṃtarūpaṣu darśayet .. 13 ..
 
-kidva śaṃśāṃtarūpa hi yamarājasthasāmputam .. ekāna naṃ ḍiṃbhujaṃca vetavarṇammahojvalam .. 14 vāmahastepadmadhara dahinecābhayaṃtraram .. nānāratnādyalaṃkāraṃ pītāmbaraparivṛtam .. 15
-
-devāsuramanuṣyānāṃ sevyamānaṃ jagatpabhum ..  
-svargamityacapātālevāsitaṃ pāṇinaṃ hitam .. 6..
+kidva śaṃśāṃtarūpa hi yamarājasthasāmputam .. ekāna naṃ ḍiṃbhujaṃca vetavarṇammahojvalam .. 14 vāmahastepadmadhara dahinecābhayaṃtraram .. nānāratnādyalaṃkāraṃ pītāmbaraparivṛtam .. 15 devāsuramanuṣyānāṃ sevyamānaṃ jagatpabhum .. svargamityacapātālevāsitaṃ pāṇinaṃ hitam .. 6..
 
 adīcyādināra kehi nimagnacoddhatasadā ..  
 amṛtavasubacana nityacavapubhāṣitam .. 17 ..
@@ -1795,8 +1728,7 @@ acenāpahṛtaṃ mahyaṃ patitvātaptavāluke .. 26 ..
 tadāhaṃ putyāgataṃ mā gām̐vasmṛtvāpariroditaṃ .  
 ekījantustadāgatya mahyacaiva samavuvīta .. 27 ..
 
-kiṃroda sidhātuteja kenārthamihacāgataḥ ...  
-ityuktvā jantunātena mahyaścevaputrodhitaḥ .. 28 ..
+kiṃroda sidhātuteja kenārthamihacāgataḥ ... ityuktvā jantunātena mahyaścevaputrodhitaḥ .. 28 ..
 
 kutaḥ samāgatodhātu te javakutraga chasi ..  
 pṛṣṭemamāṃge āroha stareyastaptavālukāt .. .. 29 ..
@@ -1828,8 +1760,7 @@ tasyapatnīdhagrmaretīnāmnībhūtāpativṛtā .. 37 ..
 tasyātma jodhātute janāmnaḥha rājanandanaḥ .  
 nayāvijñāpitaṃvākyaṃ śru vacatathābubīta .. 38 ..
 
-dhātutejarājaputra āga chayamasannidhauṃ ...  
-itivijñāpayi yātunīyateya ma sunnidhau .. 39 ..
+dhātutejarājaputra āga chayamasannidhauṃ ... itivijñāpayi yātunīyateya ma sunnidhau .. 39 ..
 
 yamarājāpitadātatra mahyaṃścaiva samabudīta ..  
 kenārtharājaputrāvaṃ yamadvāre samāgataḥ .. 40 ..
@@ -1840,8 +1771,7 @@ dūtyādiṣṭavaca śudā mayācebaṃsa mavubot .. 43 ..
 sajjīvaṃpiyamarāja bhavaddarśanalālasā ..  
 itimayoditaṃ śrutvā yama rājaḥpuharṣitaḥ .. 42 ..
 
-sayatrāvipuharṣitvā yamarājanamaskṛtam ..  
-tadāsauyamarājome varaṃdāsyāmica. buvīt .. 43 ..
+sayatrāvipuharṣitvā yamarājanamaskṛtam .. tadāsauyamarājome varaṃdāsyāmica. buvīt .. 43 ..
 
 tavadarśanamātra gavaraṃ bhūtaṃ pare tarāṭ ..  
 dhamrmarājadarśayatva rājyaṃcaritraṃcamedhunā .. 44 ..
@@ -1857,10 +1787,7 @@ baṅgatyāṃjāyate jantīyayaṃkarmaplekhitam taṃtaṃpacitragupta mahā�
 caurāśiye nikāleokaḥ pāpapuṇyaṃcayatkṛ tam ..  
 tatsarvaci tragujena madhyacetrapudarśitam .. 28 ..
 
-mayāpisarvadarśityā gaṃtavyaṃ
-
-connara diśi .  
-ādīce. taradvārasya puśaṃsākathayāmyahaṃ .. 49 ..
+mayāpisarvadarśityā gaṃtavyaṃ connara diśi . ādīce. taradvārasya puśaṃsākathayāmyahaṃ .. 49 ..
 
 śrūyatāṃmunija nāḥ narve cāntara gamanaṃ ruthām ..  
 suvarṇarupyanirmālya mārgobhaccāsamaṃtataḥ .. 50 ..
@@ -1880,14 +1807,12 @@ anekasugandhadhūpaṃ dhūpitañcadūtaratataḥ ..
 kīḍaśārapsarā save ramyamānātisundarāḥ ..  
 na vayauvanasamvatāḥ kāmarasaiḥ samanvitāḥ .. 35..
 
-gṛhīta. cāmara kābhi gṛhītāsaguṇe stathā ..  
-gṛhītākalaśa. kābhi gṛhītāvāla vyañjane .. 36 ..
+gṛhīta. cāmara kābhi gṛhītāsaguṇe stathā .. gṛhītākalaśa. kābhi gṛhītāvāla vyañjane .. 36 ..
 
 gṛhītāpuṣpamālābhigṛ hī tāpega tānyulaiḥ ..  
 gṛhītādhvajapaṭābhi gṛhītāsarvamaṅgalaḥ .. 57 ..
 
-iṃharīrapsare sa vai mārgamārge putiṣṭhitā ...  
-tathānyedevakanyāni naugakanyābhi' saṃsthitā .. 58 ..
+iṃharīrapsare sa vai mārgamārge putiṣṭhitā ... tathānyedevakanyāni naugakanyābhi' saṃsthitā .. 58 ..
 
 sabame uvastuni gṛhītvāputisaṃsthitā .. tathāgandharvakanyābhigīyamānāpurtisthitā .. 29 tathā kinnara kanyābhi natyaṃtāmāgame baca .. anenacasumārgena gaṃtavyaṃ rājamandire .. 60 rājagṛhaṃ kathaṃ bhūtaṃ svarṇaruppenirmitam .. navaratnādikhacitaṃ vātāyanābhiśobhitama .. 61 ..
 
@@ -1914,9 +1839,7 @@ amṛtādijale sarve rapitadhārmikaṃjanam .. 67 ..
 khādyabhojyāda pānādi samarpitaṃ tathākhalu ..  
 dhārmikaṃdhamrmarājena rājagṛ hepuveśitam .. 86 ..
 
-maṇimu ktā dikhacitaṃ siṃhāsanepuptiṣṭitam .. tadāyamarājosau dhārmikataṃ samavaburvīt .. 39 ṣaṭṅgatyāṃ jāmate jaṃtortha maiṃ vaputiśasyate .. dhammaḍīnaṃ capāpinaṃ nārake nauyate khalu .. 70 dharmaṇanī pate svargapāpenanarakaṃ vṛjet .. ityādiṣṭaṃ kṛtāṃtena śrutvātedhārmikojanāḥ .. 71 dhammarājaspapādābje puṇatvāsaraṇegatāḥ .. dhammerā jo piharṣitvā dhārmikaṃtaṃ samavubīt .
-
-72 .. .. tasmāt kāraṇāta le. ke dharmameṃ vapuśasyata .. ityādiṣṭakṛtāteṃ na śrutvāsa ve puharṣitāḥ .. 73 ..
+maṇimu ktā dikhacitaṃ siṃhāsanepuptiṣṭitam .. tadāyamarājosau dhārmikataṃ samavaburvīt .. 39 ṣaṭṅgatyāṃ jāmate jaṃtortha maiṃ vaputiśasyate .. dhammaḍīnaṃ capāpinaṃ nārake nauyate khalu .. 70 dharmaṇanī pate svargapāpenanarakaṃ vṛjet .. ityādiṣṭaṃ kṛtāṃtena śrutvātedhārmikojanāḥ .. 71 dhammarājaspapādābje puṇatvāsaraṇegatāḥ .. dhammerā jo piharṣitvā dhārmikaṃtaṃ samavubīt . 72 .. .. tasmāt kāraṇāta le. ke dharmameṃ vapuśasyata .. ityādiṣṭakṛtāteṃ na śrutvāsa ve puharṣitāḥ .. 73 ..
 
 etatsarvedhātute jarājaputreṇakathyate tatsarvabhmunijanāḥ sarvaśratvā saṃparivodhitāḥ .. 74 ..
 
@@ -1976,9 +1899,9 @@ kecitkoṣṭha dadhivarṇa dābaṃce aṃnathākacit .. 18 ..
 kecitkaṣṭhaghṛtapūrṇa yavāguñcatathākacit ..  
 kecitkoṣṭhamarīcyādi jīrakaṃpaṇitaṃkecit .. 19 ..
 
-kecitkoṣṭhelavaṃgādi puṃgīphalaṃ tathaivaca . kecitkoṣṭhetāmvalaṃcanārī kelaṃtathākacit .. nānāraṃgikāvastra cakecitko
-
-chapataritam ..  
+kecitkoṣṭhelavaṃgādi puṃgīphalaṃ tathaivaca .  
+kecitkoṣṭhetāmvalaṃcanārī kelaṃtathākacit ..  
+nānāraṃgikāvastra cakecitko chapataritam ..  
 kecitkauśeyavastrādiparitaṃcasuśobhitam .. 21 ..
 
 kancitvī jaṃpurakā di nānāphale samanvitam ..  
@@ -2017,14 +1940,13 @@ itijñātvābhavaṃto pitriratnaṃcasadābhaja .. 38 ..
 devālayaṃ dharmaśālāṃ jīṇoṃ dvāraṃ karoliyaḥ ..  
 sopisarvapā paharaṃ sukhāvatyāṃgamiṣyati .. 39 ..
 
-dūtyādiṣṭhaṃdhātu te jaṃ samalo. kyevamāviśat ..  
+dūtyādiṣṭhaṃdhātu te jaṃ samalo.  
+kyevamāviśat ..  
 anyarevidhātuteja dānaphalaṃvadasvahi .. 40 ..
 
-itivijñāpitaṃśrutvā dhātūte jasamavu bota ....  
-sarveṣāmapidānānāṃ annadānaṃ puśasyate .. 41 ..
+itivijñāpitaṃśrutvā dhātūte jasamavu bota .... sarveṣāmapidānānāṃ annadānaṃ puśasyate .. 41 ..
 
-tadyathāsaudharmarājoloke śvare. jinātmajaḥ ..  
-dāhmaṇarūpamādāya svargalokesagacchati .. 42 ..
+tadyathāsaudharmarājoloke śvare. jinātmajaḥ .. dāhmaṇarūpamādāya svargalokesagacchati .. 42 ..
 
 tatradevālaye sa rva samācaratdonavat ..  
 tatrasukuṇḍalonāma devaputrādariśthitaḥ .. 43 ..
@@ -2032,18 +1954,14 @@ tatrasukuṇḍalonāma devaputrādariśthitaḥ .. 43 ..
 duḥkhitaḥbale śabhinnātmā, durbhagodīnamānasaḥ ..  
 taṃsaṃpaśyansamuddhartu sahasā saṃmupācarata .. 44 ..
 
-śane tasyagṛhahāre mamupāścityatiṣṭati .. taṃhārasamupāsīnaṃ vilokyasasukuḍalaḥ .. 45
-
+śane tasyagṛhahāre mamupāścityatiṣṭati ..  
+taṃhārasamupāsīnaṃ vilokyasasukuḍalaḥ .. 45  
 kastvaṃ kimarthamāyāta dūtyevaṃparipṛcchati ..  
 tenaivaparipṛṣṭhe smai vāhmaṇodhīsuduḥkhivat .. 46 ..
 
-niśvasyaivaṃśanaistasmai saṃpaśpaścaivamavuvīt ..  
-vāhmaṇoīma ha. bhāga dūradeśādi hāgataḥ . 47 ..  
-kṣutpipāsābhistaptosmi tadbhāgyaṃma pudīyattām ..  
-tenaivaṃyācyamāno sau devaputraḥ sukuṇḍalaḥ .. 48 ..
+niśvasyaivaṃśanaistasmai saṃpaśpaścaivamavuvīt .. vāhmaṇoīma ha. bhāga dūradeśādi hāgataḥ . 47 .. kṣutpipāsābhistaptosmi tadbhāgyaṃma pudīyattām .. tenaivaṃyācyamāno sau devaputraḥ sukuṇḍalaḥ .. 48 ..
 
-rudandīnasvaraḥ paśyaṃ vadaṃtye vartamānataḥ ...  
-vāhmaṇa kiṃpu dāsyete kiṃcihastunameṃ gṛhe .. 49 ..
+rudandīnasvaraḥ paśyaṃ vadaṃtye vartamānataḥ ... vāhmaṇa kiṃpu dāsyete kiṃcihastunameṃ gṛhe .. 49 ..
 
 tatkṣamasvāparādhaṃme pārthayānyabhitobujan ..  
 itite noditaṃ śrutvā vadatye vaṃ dvijaḥ sataṃ .. 50 ..
@@ -2094,9 +2012,7 @@ tiṣṭhatu te gṛhe lakṣmīḥ sadā saddharmasādhinī .. 68 ..
 bhavatute sadāśa ddaṃ citaṃsaddarmalālasaṃ ..  
 sihantu te bhilāṣaśvasaṃvṛntikāryasādhanam .. 69 ..
 
-sadaita cchī susaṃpatti surkhabhaktvā hitārthabhṛt .. triratnabhajanaṃ kṛtvā tiṣṭha caratmudāśubhe .. 70 ahaṃ gacchāmi jetaṣe ruyāne sogatā śrame .. viśvabhuvaṃ munidrasaṃ dhruvaṃdituma sahe .. 71 itite nasamādiṣṭa niśampasasa kuṇḍalaḥ .. pracodhita tathetyupaśyā hatye baṃḍijaṃcatraṃ ...
-
-.. 72 ..
+sadaita cchī susaṃpatti surkhabhaktvā hitārthabhṛt .. triratnabhajanaṃ kṛtvā tiṣṭha caratmudāśubhe .. 70 ahaṃ gacchāmi jetaṣe ruyāne sogatā śrame .. viśvabhuvaṃ munidrasaṃ dhruvaṃdituma sahe .. 71 itite nasamādiṣṭa niśampasasa kuṇḍalaḥ .. pracodhita tathetyupaśyā hatye baṃḍijaṃcatraṃ ... .. 72 ..
 
 avaśyaṃ satyamākhyātu maha sime puroḍija ..  
 devosimānabovātvaṃ datyendro vāma rḍimān .. 73 ..
@@ -2137,18 +2053,22 @@ itisaṃ pārthite te navāhmaṇaḥ saṃsukuṇḍalaṃ .. 84 ..
 devaputraṃtamālokya prativravi tivodhayana ..  
 ahamanyatralokepisatvānyaśpanpubodhayan .. 85 ..
 
-vodhimā meṃ niyujyai vaṃgamiṣyāpitadā śrarma ...  
-tvame vapudhamaṃgatvā tatrajetāśvame vane .. 86 ..
+vodhimā meṃ niyujyai vaṃgamiṣyāpitadā śrarma ... tvame vapudhamaṃgatvā tatrajetāśvame vane .. 86 ..
 
 vihāresthaṃmunī ndrantaṃ saṃdarśayasasāṃdhikam ..  
 tatsaddamīma tapautvā savodhinihitāśayaḥ .. 87 ..
 
-tri ratnaṃbhaja nakṛtvā sacarasvasadāśubhe .. dūrakhutkāsamahāsatvo brāhmaṇapusthitastataḥ .. 8 8 .. atahitaḥ aga inhi rivākāśe bhigacchati .. taṭahapdāde vaiputrāsī mudāścayyarku lāśayaḥ .. 89 ..
+tri ratnaṃbhaja nakṛtvā sacarasvasadāśubhe ..  
+dūrakhutkāsamahāsatvo brāhmaṇapusthitastataḥ .. 88 ..
+
+atahitaḥ aga inhi rivākāśe bhigacchati ..  
+taṭahapdāde vaiputrāsī mudāścayyarku lāśayaḥ .. 89 ..
 
 natvākāśa muha paścire ṇaga chateṃ gṛhe ..  
 tatrasasvālayā sīnā vrāhma gaṃtamanusmaran .. 90 ..
 
-tadupadisamādāya tiṣṭhate saṃcara śubho. dūtyādidhuṃdhātutejaṃ saṃ paśyaṃścavamavadīta ..91..
+tadupadisamādāya tiṣṭhate saṃcara śubho.  
+dūtyādidhuṃdhātutejaṃ saṃ paśyaṃścavamavadīta ..91..
 
 annadānamahaṃ dāra sarvaduḥkhavivarjitam ..  
 yatrāyaropitaṃ boja madyasavaidyatephāma .. 92 ..
@@ -2161,9 +2081,7 @@ i ttipubhāṣitaṃ śrutvā virimatāmunijanāstadā .. 94 ..
 
 sarvāmantrigaṇomātyā birima tāḥsaṃpatiṣṭhitāḥ .... dūtiśrīvidmānaṃdaviracitāyāṃ asanakuladīpadhamrmarā nakathāyāṃ yamasyadvadvārānusansā aṣṭamī 'dhyāyaḥ .. 8 ..
 
-athāvīcatdhasmakalpaḥsvā
-
-tmarjadhātutejakam ..  
+athāvīcatdhasmakalpaḥsvā tmarjadhātutejakam ..  
 yamasyapaścimadvārasya kathayasvacaritrakaṃ .. 1 ..
 
 sūtyādiṣṭhajana kaṃtaṃ dhātute jaḥ samādiśat ..  
@@ -2172,7 +2090,9 @@ tātadhammakalyakathayāmisamāsataḥ .. 2 ..
 tatrā dopaści medvāre svarṇa ruppamayaṃsṛtiḥ ..  
 tatrāpimārgasarvatra apsarābhiḥ putiṣṭhitāḥ .. 3 ..
 
-kā bhirjala baṭaṃgṛhya kābhiśca vālavyaṃjanam .. kābhiḥ puṣpamālābhi gṛhitvācasamāśritāḥ kābhirdha mandhajaṃ chatraṃ cāmalaṃsaguṇastathā .. tathānye kinnarakanyābhi gītaṃgānaṃpratiṣṭhi tāḥ .. 5 ..
+kā bhirjala baṭaṃgṛhya kābhiśca vālavyaṃjanam ..  
+kābhiḥ puṣpamālābhi gṛhitvācasamāśritāḥ kābhirdha mandhajaṃ chatraṃ cāmalaṃsaguṇastathā ..  
+tathānye kinnarakanyābhi gītaṃgānaṃpratiṣṭhi tāḥ .. 5 ..
 
 nānārāgaḥ susvarereca gāyamānāsamāśritāḥ ..  
 tathānye gaṃdharvakanyābhi rvādya mānāputiṣṭhitāḥ .. 6 ..
@@ -2192,13 +2112,9 @@ anekadevālayaścāpi nirmitaṃcasamaṃtataḥ .. 10 ..
 anekadharmaśālā bhi nirmitvāpariśobhitāḥ ..  
 anekadānaśālābhi rnirmitācasamantataḥ .. 11 ..
 
-tathā pānīyaśālābhi nirmimatāpariśobhitāḥ ...  
-vāpīpanārīdhārābhi nirmitācasamantataḥ ..  
-tathākacidevamūnti nirmitāputiṣṭāpitāḥ ..  
-tathākacitsiṃhadhvajaṃ nirmitaṃputisaṃsthi tam .. 13 ..
+tathā pānīyaśālābhi nirmimatāpariśobhitāḥ ... vāpīpanārīdhārābhi nirmitācasamantataḥ .. tathākacidevamūnti nirmitāputiṣṭāpitāḥ .. tathākacitsiṃhadhvajaṃ nirmitaṃputisaṃsthi tam .. 13 ..
 
-kcitmayūradhvajaṃca nirmitacasamantataḥ ...  
-devatāputimābhiśca nirmitā pariśobhitāḥ .. 14 ..
+kcitmayūradhvajaṃca nirmitacasamantataḥ ... devatāputimābhiśca nirmitā pariśobhitāḥ .. 14 ..
 
 tasmindvāreratnamayaṃ rājagṛhaṃ sunirmitam ..  
 rājagṛhaṃkathaṃ bhūtaṃ nānāraleḥ supūritam .. 15 ..
@@ -2228,15 +2144,13 @@ ityādiṣvadhātute jaṃ samālīvayavemayuvīla .. 23
 tīrthasnānasyamāhātmya kathayasdamahāvibho ..  
 itivijñāpitaṃ dhā dhātute jaḥsamā di śat .. 24 ..
 
-ekoduḥ śaulako bhikṣu stīthasevānubhāvataḥ . uddhārobhūtkathāṃvakṣye śuṇu
-
-vvavṛvitrīpati .. 25..
+ekoduḥ śaulako bhikṣu stīthasevānubhāvataḥ .  
+uddhārobhūtkathāṃvakṣye śuṇu vvavṛvitrīpati .. 25..
 
 astira, janyammakalpa kāverīnagarīntama ..  
 śraśvirekaḥ kuśo daśca nāmnodāridratuḥ khinaḥ .. 26 ..
 
-tasyahauputrāvastidahale. bālakastataḥ ..  
-kuśauda śraṣṭiścaikasminsamayemaraṇaṃgatam .. 27 ..
+tasyahauputrāvastidahale. bālakastataḥ .. kuśauda śraṣṭiścaikasminsamayemaraṇaṃgatam .. 27 ..
 
 tadāpita kālagate jyeṣṭhaputreṇa bhāṣitam ..  
 are māta maṭgṛ henatiṣṭhapatre psitaṃgacha .. 28 ..
@@ -2258,8 +2172,7 @@ iyuktvāvṛḍayādena gvagṛhāiddinirgataḥ ..
 tataḥ pakṣatra yeśreṣṭiputrakālagatībhavata ..  
 mātṛdrohe napāpena narakenauyatetataḥ .. 26 ..
 
-yamadūtoṣa rigṛhya virāmutreṣukṣipatitaḥ ...  
-tadudhṛtya ayomaye gṛhesamopanīyate .. 27 ..
+yamadūtoṣa rigṛhya virāmutreṣukṣipatitaḥ ... tadudhṛtya ayomaye gṛhesamopanīyate .. 27 ..
 
 tatībhyaṃ tare puviṣṭhaḥ kapāṭa vihitaṃdunam ..  
 puviṣṭamātra maṣṭha ke ' yomadha cakusamudbhavam .. 28 ..
@@ -2290,7 +2203,10 @@ ahaṃ parvapāpaṃna jānāmitatādhunā .. 36 ..
 tatrāpivaṣaparyaṃta duḥkhaṃbhuktvāsamāśritaḥ ..  
 tadudakātsamu chatya agnighaṭe puṇīyate .. 37 ..
 
-tatrāṇi tatrāpiryaṃta paryaṃta agnikaḥ agnikuṇḍepukṣiptica .. tadā sauśreṣṭhiputroha māteti puroditaḥ ... 38 .. tadācāgdipudāhena hastapādaupukhaṇḍitau tanognikuṇḍāṃduddatya honakale pujāyate .. 39 ..
+tatrāṇi tatrāpiryaṃta paryaṃta agnikaḥ agnikuṇḍepukṣiptica ..  
+tadā sauśreṣṭhiputroha māteti puroditaḥ . .. 38 ..
+
+tadācāgdipudāhena hastapādaupukhaṇḍitau tanognikuṇḍāṃduddatya honakale pujāyate .. 39 ..
 
 jāyate kuśīdaputro bhūtvābhogyaṃyathe psitam ..  
 mātṛdrohena pāpena kuṣṭharogenapīḍitaḥ .. 40 ..
@@ -2300,15 +2216,16 @@ torya sevānubhāvana kuṣṭharoga harasantadā ..
 bhūḥvāsuśīlabhikṣudharmmakā yaṃbhavatsadā ..  
 tīrtha levānubhāvanarūrva rāpahare tadā .. 42 ..
 
-aibhatpaṇyānubhāvana mokṣaṃ
-
-prāppasunivṛttau ..  
+aibhatpaṇyānubhāvana mokṣaṃ prāppasunivṛttau ..  
 ityādiṣṭhaṃdhātutejaṃṃ samālokyaivamavurvīt .. 43 ..
 
 tīrtha sevāmaho dāra mitpuktvāsampramoditaḥ ..  
 tadādhātutejosau mātṛpitṛnsaṃṃmavravīt .. 44 ..
 
-mahā rāja dharmmakalya sarvabhayāvalokitam .. yamasyapaścimadvārasya mahātmyaṃkathitaṃmayāḥ .. 4 5 .. itiprabhāṣitaṃśrutvā vismitāmunijanāstadā || sarvāmaṃtrīgaṇomātyā vismitāḥ saṃ pravodhitāḥ .. . itiśrīvikramānandabiracitāyāṃdharmma rājakathāyāṃyamasyapaści mahārānuśaṃsā navamo'dhyāyaḥ.. 9 ..
+mahā rāja dharmmakalya sarvabhayāvalokitam ..  
+yamasyapaścimadvārasya mahātmyaṃkathitaṃmayāḥ .. 45 ..
+
+itiprabhāṣitaṃśrutvā vismitāmunijanāstadā || sarvāmaṃtrīgaṇomātyā vismitāḥ saṃ pravodhitāḥ .. . itiśrīvikramānandabiracitāyāṃdharmma rājakathāyāṃyamasyapaści mahārānuśaṃsā navamo'dhyāyaḥ.. 9 ..
 
 athāvocaddammakalyaḥ svātmājaṃdhātutejakam ..  
 yamaspadakṣiṇadvārasya kathayasvacaritrakam .. 1 ..
@@ -2345,10 +2262,7 @@ pādakhaṇḍenapīḍitvā hāmāte tipraro ditāḥ .. 10 ..
 tathācapāpinolokā nauyatetaptavāluke .  
 pāśairvadbāyamadūtaiḥśāsa nāṃcaprakurvati .. 11 ..
 
-arepāpitvayāpūrvaṃ pulinañcapraṇāśitam ..  
-ityuktvāyamadutai rhiprasupte taptavālurka ... 13 ..  
-tadācapāpinolokā hātātetipraroditāḥ .  
-mayāpū rvakṛtaṃpāpaṃ phalaṃbhuktve tiroditaḥ .. 13 ..
+arepāpitvayāpūrvaṃ pulinañcapraṇāśitam .. ityuktvāyamadutai rhiprasupte taptavālurka ... 13 .. tadācapāpinolokā hātātetipraroditāḥ . mayāpū rvakṛtaṃpāpaṃ phalaṃbhuktve tiroditaḥ .. 13 ..
 
 tathācapāpinolokā agnikuṇḍeprakṣiptica sarvāṅgañcapradāhitvā hāmātetipraroditaḥ .. 14 ..
 
@@ -2365,17 +2279,13 @@ arepāpitvayā .
 pūrva paraḥstrīgamanaṃsadā ..  
 tatyāpakarmeṇetiyamadūtaiḥ pratāpitam .. 17 ..
 
-parapuruṣagama ..  
-nainārī āliṃgitaṃtathākhalu ..  
-arepā pitvayāparva parapuruṣagamanaṃsadā .. 19 ..
+parapuruṣagama .. nainārī āliṃgitaṃtathākhalu .. arepā pitvayāparva parapuruṣagamanaṃsadā .. 19 ..
 
-tatyā
-
-pakarmaiṇeti vamadūtaiḥpratāpitam ..  
+tatyā pakarmaiṇeti vamadūtaiḥpratāpitam ..  
 etatsarvamaṃyālokya nivṛtoiṃmuniśvarāḥ .. 20..
 
-ta thākacitlāeimayaṃ surīñcāpisunirmitam ..  
-tatsuyapāṃpāpināailokāḥsamāśritya prarīdi tāḥ .. 21 ..
+ta thākacitloimayaṃ surīñcāpisunirmitam ..  
+tatsuyapāṃpāpinaulokāḥsamāśritya prarīdi tāḥ .. 21 ..
 
 areṣā pitvayāpūrva bālānāṃpāṇaghātitam .  
 ityuktvāyamadutauhaṃ daṇḍe natāditaṃ bhṛptam .. 22 ..
@@ -2390,7 +2300,7 @@ etatkarmavipākena tailakubheprakathitam ..
 ityu ktvāyamadūtairhipakṣiptaṃtailakubhakeṃ .. 25 ..
 
 tathācavinmutrakuṇḍe pakṣiptaṃpāpinaṃ ci t ..  
-tavasthapāpināelokā hāmātai tiparoditāḥ .. 26 ..
+tavasthapāpinolokā hāmātai tiparoditāḥ .. 26 ..
 
 tadāyamaḍhatairhi pāvācapā pinaṃtataḥ ..  
 arepāpitvayāparva paradravyaṃprahāritam .. 27 ..
@@ -2468,22 +2378,16 @@ ekādaśasahasrāṇi yojanānisṛtirabhūta .. 51 ..
 tasminmārge śīta jala paṃtrāhitaṃsadākilaḥ ..  
 tatmārgapāpinaloka patānanīyatekhalu .. 32 ..
 
-tatśāsanāṃpa
-
-pāśāyajaladānaṃ pudāpadena ..  
-etatpṛṣ_ānubhāvena jalenavāṃhitaṃ nahi .. 54 ..
+tatśāsanāṃpa pāśāyajaladānaṃ pudāpadena ..  
+etatpṛṣānubhāvena jalenavāṃhitaṃ nahi .. 54 ..
 
 hādaśā nisahesu ṇi yojanānisṛttirabhūt .. tasminmārge vaitaraṇī nadoṣuvāhitaṃsadā .. 34 tanadyāpayaraktañca kaphañcaivavāhati . tannadyāyamadūta he pāpinaṃca pravāhitam .. 36 tadāte pāpinolokā striratnañcasadabhijeta, ... etaduḥkhapūṇāśāyagodānaṃ capadāpayeta 37 .. etatpuṇyānubhāvena vaitaraṇyāḥ puttārayet .. etatsarvamayālokya nivṛtoha muni śvarāḥ .. itipubhāṣitaṃ śrutyā vismitā munijanāstadā .. rājādhammakalyopi vismita saṃ pramohitam .. 38 ..
 
-yamapuyāṃthāṃśrutvā tveṣāṃ catan. hāḥ ...  
-punarapidhātute joja nakattaṃsamavṛvīt .. 39..
+yamapuyāṃthāṃśrutvā tveṣāṃ catan. hāḥ ... punarapidhātute joja nakattaṃsamavṛvīt .. 39..
 
 tātadhammakalyayamapuryākathāṃśaṇuḥ .. ye picapāpinolokāḥ parathanaṃ pumūḥśyati . 60 .. te gṛhītvā yamadnerva dhāgāre puveśati .. hastapādau parigṛhmalo hakolaṃpukolati . 61 .. yecāpipāpinolokā gurunidrāṃ karoti ca .. tehūdayeyamadūtamu ṭagalenapuhāti .. 62 ..
 
-yeccāpipāpinolokāḥparakathāṃśṛṇotihi .  
-te caśrotreyamad tela. hasakena vidvate .. 63 .  
-ye cāpipādina. lokāḥ parahiṃsāṃ karotica ..  
-te cādijī vahareṭa te agnikuṇḍeṣukṣiptati .. 64 ..
+yeccāpipāpinolokāḥparakathāṃśṛṇotihi . te caśrotreyamad tela. hasakena vidvate .. 63 . ye cāpipādina. lokāḥ parahiṃsāṃ karotica .. te cādijī vahareṭa te agnikuṇḍeṣukṣiptati .. 64 ..
 
 yecā pipāpinolokāḥ śiśudyātaṃ karotihi jalokakuṇḍepukṣiptaṃ śa. sanāṃcapurvati . 65 .. re cāpine lokāḥ pittadravyap yati .. te camale yamadte le. hakolaṃpuviddhati .. 66 ..
 
@@ -2516,9 +2420,8 @@ ekohi dahine pāce ekohivāma pārśvake .. 11 .
 sthitvāca yamadūtauḍo nīyataṃkula dīpaka.m ..  
 kuladīpo dūtasā idamapuryāma ntadāgamata .. 12 ..
 
-asipatrākhyāraṇyaṃ kuladīpa nadṛśyatama .. tasmindaneyathānāmata
-
-thāvṛkṣena chāditam ..13..
+asipatrākhyāraṇyaṃ kuladīpa nadṛśyatama ..  
+tasmindaneyathānāmata thāvṛkṣena chāditam ..13..
 
 ane kaśāle malyā di vṛkṣalatābhiḥ śobhitam ..  
 tasminabṛkṣaṃ vāyasādipakṣibhikaḥ jitaṃmudā .. 14 ..
@@ -2532,26 +2435,26 @@ kacitkākamukhāda tā kacitga dhumukhāstathā .. 16 ..
 kacita koṣṭumu khāda tāḥba cita śvānamukhāstathā ..  
 kacisiṃhamukhā dattāḥ kacivyāghramukhāstathā .. 17 ..
 
-kaci kolamukhādatāḥ kacit_hastimkhāstathā ..  
-kacita iyamukhādatā, kācita śukamukhāsta thā ... 18 ..  
+kaci kolamukhādatāḥ kacit·hastimkhāstathā ..  
+kacita iyamukhādatā, kācita śukamukhāsta thā . .. 18 ..
+
 etede tagaṇaiḥ sarve militārataïnethitāḥ ..  
 tatsarva kuladīpena pradarśita samāśritama .. 19 ..
 
 tadākuladīposauṃ saṃtrastāsaraṇaṃjinam .. namobuddhāyadharmmāya saṃghāyetiudīritam .. 20 . tadāyamadūtoḍo mātrahī tisamabubīta .. triratnanāmaṃ itiśrulā pāpikī hastariṣyati . 21 .. ityuktvāyamada toḍo mukhe hastena chāditau kohaśa ca yamahasto himavatsītalaukikaḥ ... tadabhyaṃtaraṃdatābhyāṃ nīyata kuladīpakam 2 .. tatoyama puyāṃ vehi asi ratragahanena parivartita: .. gahanaṃ kathaṃ bhūtaṃ asiribapatraiṇāchā ḍitam .. 23..
 
-śālmalivṛnādi anekavṛkṣasamuddhataṃ ....  
-datainīnā pukārera paraśudhanurvā gahastai jvaladdhiḥ .. 24 ..
+śālmalivṛnādi anekavṛkṣasamuddhataṃ .... datainīnā pukārera paraśudhanurvā gahastai jvaladdhiḥ .. 24 ..
 
 bhaumāsyaidu ṣṭadabdregajataragamukhe siṃhavakai śvavakaiḥ ..  
 nānā raṃgeḥ pu ko paicya kuśasa ca ritebhīṣaṇecī ranādaiḥ .. 25 ..
 
-trastaṃcetīnarasyakṣaṇabhapiśa minoyahune samvasaṃti .. tatrayamada tenanīyamānena buṣṭhasatvebhyaḥ svasvakarmānusāreṇaśā sanīpukutraṃ tisma ... 26 .. arepāpitvayāmanuṣyajanmani mātāpitṛbhyāṃ daṇḍenapuhāre ṇasvagṛhāta vahinirgataḥ .. tatpāpakarmaṇā etata śāsanābhavata . ityuktvādaṇḍenapu hāritaḥ ... tadāduṣṭalīkāhādaivetikiṭakaśāsanānubhūta ityukavarurīda tathākasmina syāne siṃhamakhadatena duṣṭhasatvasyamukhe tapta ayogudāṃṣubhippaśāsanāpu kurvantisma .. are pāpitvayāmanuṣya janmanisāṃghikadrapaddhatvākhādita .. te napāṣe naetaṣuḥ khānubhū ti ityuktvādmāsanāṃ pukurvit tadāduṣṭasa tyohārdave ti kihakaśāsanānubhūta ityukravāra roda ..
+trastaṃcetīnarasyakṣaṇabhapiśa minoyahune samvasaṃti .. tatrayamada tenanīyamānena buṣṭhasatvebhyaḥ svasvakarmānusāreṇaśā sanīpukutraṃ tisma ... 26 ..
 
-punara pittatraivavanaṃtu raṇasukhadūtena duṣṭhasatvāyavāṇaśayane pusuptya khar̤age napuhāri vāeṃtaduktam. are pāpitvayāmanuṣyajanmaninadyā pulinaṃ puḍignataḥ .. dūtyuktvāśā sanāṃpukuvita tadāduṣṭhatvohāmāta tikiṭakaśāsanānubhūta ityuktvārurod .. punarapi tatraivatrane gajamukhadateḥ esavāyanāma hastena śikhāṃga hitvā daṇḍe napuhāritaḥ ... are pāpitvyāguraveniṃdā patra hirāgataḥ .. ityukrāśāsanāṃpṛkuvit.. tadādaghchasatvohā
+arepāpitvayāmanuṣyajanmani mātāpitṛbhyāṃ daṇḍenapuhāre ṇasvagṛhāta vahinirgataḥ .. tatpāpakarmaṇā etata śāsanābhavata . ityuktvādaṇḍenapu hāritaḥ ... tadāduṣṭalīkāhādaivetikiṭakaśāsanānubhūta ityukavarurīda tathākasmina syāne siṃhamakhadatena duṣṭhasatvasyamukhe tapta ayogudāṃṣubhippaśāsanāpu kurvantisma .. are pāpitvayāmanuṣya janmanisāṃghikadrapaddhatvākhādita .. te napāṣe naetaṣuḥ khānubhū ti ityuktvādmāsanāṃ pukurvit tadāduṣṭasa tyohārdave ti kihakaśāsanānubhūta ityukravāra roda .. punara pittatraivavanaṃtu raṇasukhadūtena duṣṭhasatvāyavāṇaśayane pusuptya khar̤age napuhāri vāeṃtaduktam. are pāpitvayāmanuṣyajanmaninadyā pulinaṃ puḍignataḥ .. dūtyuktvāśā sanāṃpukuvita tadāduṣṭhatvohāmāta tikiṭakaśāsanānubhūta ityuktvārurod ..
 
-piteti kiṭakaśāsanānā ityuktvā ruroda .. punarapitatraiva vane śvānamukhad tena svā midrohikāstriye keśaṃga pādaṇḍe natāḍitatatkṣaṇe kālasape nave ṣṭhita vṛścikenāpisa baugadaṣṭaḥ .. tadāsvāmiḥ (hikāstrī ākaṃditena hāhādaiva ti ruroda .. punarapitatraivada ne vāyasamūkha dūtena durasatvasyaśirasiḥ agniṃ pujyālya pādau pāśenavadhvādaṇḍenatāḍi taḥ .. arepāvitvayāmanuṣyajanmanivanadāhaṃ kṛtaṃtatkāmaṃgā etatśāsanānubhūt .. ta dāduṣṭapsatva asahya vedanānubhūt .. ityuktvā ākunditaśabdena ruroda .. punarapieka smin dhyānegṛdhumukha ilena duṣṭhasatvasyaśirasi cañcunādraṣṭā majjāṃniṣkāsyabhuktvā ityukta areṣṭhasa tvatvayāmanuṣyajanmani ..
+punarapi tatraivatrane gajamukhadateḥ esavāyanāma hastena śikhāṃga hitvā daṇḍe napuhāritaḥ ... are pāpitvyāguraveniṃdā patra hirāgataḥ .. ityukrāśāsanāṃpṛkuvit.. tadādaghchasatvohā piteti kiṭakaśāsanānā ityuktvā ruroda .. punarapitatraiva vane śvānamukhad tena svā midrohikāstriye keśaṃga pādaṇḍe natāḍitatatkṣaṇe kālasape nave ṣṭhita vṛścikenāpisa baugadaṣṭaḥ .. tadāsvāmiḥ (hikāstrī ākaṃditena hāhādaiva ti ruroda .. punarapitatraivada ne vāyasamūkha dūtena durasatvasyaśirasiḥ agniṃ pujyālya pādau pāśenavadhvādaṇḍenatāḍi taḥ .. arepāvitvayāmanuṣyajanmanivanadāhaṃ kṛtaṃtatkāmaṃgā etatśāsanānubhūt .. ta dāduṣṭapsatva asahya vedanānubhūt .. ityuktvā ākunditaśabdena ruroda ..
 
-viśvāsaghātaṃ kṛtaṃ tatkarmaṇā etadavasthā nubhūte .. tadāduṣṭasatvohāmāte ti ruroda .. punarapitatraivavane .. bhairekhākāra atikrodhi kadutena buṣṭhastriye pādaura ujanāvadhvā .. śāhamalovṛkṣa cāvalaṃbya .. daṇḍenapuhāritvā śāsanāṃpukuvīta .. kāre pāpitvayāmanuṣyajanmanti .. ātmasvāminaṃ helāśakṛtya parapau karṣaratā uluktvā daṇḍetatāditāḥ .. tadāsāstrī aho ātmāsvāminaṃ ninditapāpena etatyu pralānubhūta .. ityuklāhāda vetti ruroda .. 21 ..
+punarapieka smin dhyānegṛdhumukha ilena duṣṭhasatvasyaśirasi cañcunādraṣṭā majjāṃniṣkāsyabhuktvā ityukta areṣṭhasa tvatvayāmanuṣyajanmani .. viśvāsaghātaṃ kṛtaṃ tatkarmaṇā etadavasthā nubhūte .. tadāduṣṭasatvohāmāte ti ruroda .. punarapitatraivavane .. bhairekhākāra atikrodhi kadutena buṣṭhastriye pādaura ujanāvadhvā .. śāhamalovṛkṣa cāvalaṃbya .. daṇḍenapuhāritvā śāsanāṃpukuvīta .. kāre pāpitvayāmanuṣyajanmanti .. ātmasvāminaṃ helāśakṛtya parapau karṣaratā uluktvā daṇḍetatāditāḥ .. tadāsāstrī aho ātmāsvāminaṃ ninditapāpena etatyu pralānubhūta .. ityuklāhāda vetti ruroda .. 21 ..
 
 tadabhyaṃtraṃ dūtābhyāṃnīyataṃkula dīpakam ..  
 sītāmbujñāhitāṃnayā ttīyataṃkuladīpakam .. 22 ..
@@ -2585,12 +2488,10 @@ tadā kuladīposo śivamūtipuṇāmitam .. 31 ..
 catyavimvaṃ śivanti puṇatvāsa mpaharṣitam ..  
 tadabhyantaraṃ datāmyāṃ nīyataṃkuladīpakam .. 32 ..
 
-anekaveṭavṛkṣādi pippalaḥ pariveṣṭanaḥ ...  
-tasminvṛkṣekokilādi paśnibhiḥ putikūjita m .. 34 ..
+anekaveṭavṛkṣādi pippalaḥ pariveṣṭanaḥ ... tasminvṛkṣekokilādi paśnibhiḥ putikūjita m .. 34 ..
 
-campakādipātalāni puṣyāṇipuṣyitasadā . itatra dyānekuladīpa samāśri
-
-vyāvalokitam .. 35 ..
+campakādipātalāni puṣyāṇipuṣyitasadā .  
+itatra dyānekuladīpa samāśri vyāvalokitam .. 35 ..
 
 ahe ramaṇīyodyāna mivyaktasampratiṣṭhitam ..  
 tadāyamadūtā bhyāṃ kuladīpaṃ samādiśata .. 36 ..
@@ -2607,14 +2508,12 @@ tadabhyaṃtare dūtāmyāṃ nīya nakuladīpa kama ..
 yamapuyādroṇagaṇeḥpariva tāvaloktim .. 40 ..
 
 tadādroṇagaṇāḥsa vakūjitaṃmadhurasvaram ..  
-ahodhārmikepuruṣaḥ sajjīvaïhāgataḥ ... 41 ..  
+ahodhārmikepuruṣaḥ sajjīvaïhāgataḥ . .. 41 ..
+
 ityuktvādro gagaṇāḥ sarve kajitaṃmadhurasvaram ..  
 tadamyataraṃ utāmyānīpartakuladīpakam .. 42..
 
-ya na puyyābyādhugaḥ parivṛtāvalokitama ..  
-tadābyoghugaṇāḥ sarve garjitamadhurasvaram .. 3  
-udbhyantaraṃda tābhyānauyatakuladīpakam ..  
-yama pṛthyācyā ghuganaiḥ pariśvatābale. kitam .. 42..
+ya na puyyābyādhugaḥ parivṛtāvalokitama .. tadābyoghugaṇāḥ sarve garjitamadhurasvaram .. 3 udbhyantaraṃda tābhyānauyatakuladīpakam .. yama pṛthyācyā ghuganaiḥ pariśvatābale. kitam.. 42..
 
 tadāvyāghragaṇāḥ sarve garjitamadhurasva ram ..  
 ahodhārmikapuruṣaḥ sajjīvaiva dūhāga taḥ ..45..
@@ -2629,7 +2528,8 @@ tadāyakṣagaṇāḥ save mānitaṃputipūjitam ..
 ahodhārmi kapuruṣaḥ sajjīveva cūhāgataḥ. ..48 ..
 
 ityuktvāyakṣagaṇāḥ sarve sanmānaṃ pukṛtaṃ bahuḥ ..  
-ta dabhyaṃtaraṃṭa tābhyāṃ nīyataṃkuladīpakam ... 49 ..  
+ta dabhyaṃtaraṃṭa tābhyāṃ nīyataṃkuladīpakam . .. 49 ..
+
 yamapuryākoṣṭagaṇeḥ parivṛttāvalokita ma ..  
 bhīmasyaghora nāiñca kūjitaroditansadā .. 50 ..
 
@@ -2642,16 +2542,12 @@ pāṃnīyatakuladīkajama .. 52 ..
 yamapurṇyāṃ vānaṃga gopaśvita va kinamaḥ ..  
 bhīmāsya toranātha kūjitarohitaṃsadā .. 53 ..
 
-tadāśvāna gaṇāsave kajitaṃ madhurastarama ..  
-aho dhāsmika puruṣaḥ sajjīke ihāgataḥ ..  
-ityukvāṇva nagagāsatre mili vevāvale. kitam ..  
-tadabhyaṃtaraṃḍa nāmyāṃ nīyatakuladīpa kam .. 35 ..
+tadāśvāna gaṇāsave kajitaṃ madhurastarama .. aho dhāsmika puruṣaḥ sajjīke ihāgataḥ .. ityukvāṇva nagagāsatre mili vevāvale. kitam .. tadabhyaṃtaraṃḍa nāmyāṃ nīyatakuladīpa kam.. 35 ..
 
 yamapuyāsiṃhagaṇe, pariva-tāvale kitam .  
 vatavarṇastha laromaṃ garjitanma gharasvarama .. 36 ..
 
-tadāsiṃhagagāssarve garjitamadhurasvaram ..  
-aha. dhāmrmika puruṣaḥ sajjīvaikyūhāgataḥ .. 37 ..
+tadāsiṃhagagāssarve garjitamadhurasvaram .. aha. dhāmrmika puruṣaḥ sajjīvaikyūhāgataḥ .. 37 ..
 
 ityuktāsiṃhagaṇāḥ save gajjitamai dhurasvaram ..  
 tadamya taradūtadhyānītakuladīpakam ..  
@@ -2662,7 +2558,9 @@ tadāhastigaṇāḥ save parasyaraṃ pubhāṣitam ..
 vajrapāṇigaṇāssarve valoktiṃmudīritam ..  
 ahodhāmmi kapuruṣa: sanjovaive dūhāgataḥ .. 65 ..
 
-nūpuktvāvajrapāṇi gaṇāssarve dalokitam .. itiśrīvikramāna ndaviracitāyāṃ adbhuta kuladīpa dhamrmarājakathāpāṃ kuchadopāyarogāditasamaye tandrāyāṃ yamadvārābhigamanapuśaṃsā ekādaśo'dhyāya .. 11 .... punarapivṛhmadantaṃ jñānadantaḥ samā ahodhārmika puruṣaḥ sañjive vacūhāgataḥ.. 60 ..
+nūpuktvāvajrapāṇi gaṇāssarve dalokitam .. itiśrīvikramāna ndaviracitāyāṃ adbhuta kuladīpa dhamrmarājakathāpāṃ kuchadopāyarogāditasamaye tandrāyāṃ yamadvārābhigamanapuśaṃsā ekādaśo'dhyāya .. 11 ....
+
+punarapivṛhmadantaṃ jñānadantaḥ samā ahodhārmika puruṣaḥ sañjive vacūhāgataḥ.. 60 ..
 
 ityukvāistigaṇāssarve militvevā valokitam ..  
 tadabhyaṃtaraṃ dūtābhyāṃnīyataṃkuladīpakama .. 61..
@@ -2673,9 +2571,7 @@ kare vajupāśadhara karālāsyamahāvalama, ..62..
 raktavarṇa udda keśaṃ muṇḍamālā pul̤aṃbitam ..  
 vyāghaca māmbaradharaṃ sanpralaṃkārabhūṣitam .. 63 ..
 
-a menavajrapāṇinā pāpinaḥśāsanāṃkṛtam .. dhārmikaṃrakṣaka va pālakaṃcatathaiśca .. 64
-
-diśāta .. gupāsiṣapahaladanta jagadise samāhi..1..
+a menavajrapāṇinā pāpinaḥśāsanāṃkṛtam .. dhārmikaṃrakṣaka va pālakaṃcatathaiśca .. 64 diśāta .. gupāsiṣapahaladanta jagadise samāhi..1..
 
 tadabhyaṃtaraṃ dattābhyāṃ nīyataṃ ku ladīpakrama ..  
 krūpa samāṃ saraktakya sthimadhjāpubā hikāra .. 2 ..
@@ -2698,10 +2594,10 @@ pādā kāṃtacamātreṇa tānna dīpāragobhavat .. 7 ..
 tadākuladīposaunadyāṃtaure samāśritaḥ ..  
 tadabhyaṃtaraṃda tābhyarthī nīyataṃ kuladīpakaṃ .. 8 ..
 
-indāgniyamarakṣeca varuṇaya.yutathaiveca .. .. 9 ..
+indāgniyamarakṣeca varuṇaya.  
+yutathaiveca .. .. 9 ..
 
-vaiśravaṇovāmadevo cāṣṭau digyālasaṃsthitau ...  
-indrādidigyālāgenau yataṃkula daupakam .. 10..
+vaiśravaṇovāmadevo cāṣṭau digyālasaṃsthitau ... indrādidigyālāgenau yataṃkula daupakam .. 10..
 
 kuladīpolokapālebhyo balokitaṃpuṇāmitam ..  
 tadādigyālābhiḥ svasvamūntipradarśitam .. 11..
@@ -2721,8 +2617,7 @@ dūtitaduddhamā kaṇya kuladī pasamohitaḥ ..
 kuladīpakimāyā ta samjīvebayamālaye ..  
 dūtitaduktamākaṇya kuladīpaḥ samakvīta .. 16 ..
 
-deśvānarabha bānmahyaṃ rakṣasvasavaṃdākilaḥ ...  
-itivijñāpitaṃ śrutvācyāśivādaṃ pudāpayet .. 18 ..
+deśvānarabha bānmahyaṃ rakṣasvasavaṃdākilaḥ ... itivijñāpitaṃ śrutvācyāśivādaṃ pudāpayet .. 18 ..
 
 kuladīpasarvathāta jīvarakṣāṃsadā bhavet ..  
 ititaduktamākaṇya kuladaupaḥ samohitaḥ .. 19  
@@ -2761,17 +2656,16 @@ dhvajaṃbā yunāsaṃ gṛhasaṃkuladīpaṃsamā didvaśat .. 31 ..
 kuladīpakimāyāta. sajjīvevayamālaye ..  
 ititaduktamākaṇrṇya kula dopaḥ samava baut .. 32 ..
 
-vāyurājabhavānmahyaṃ rakṣasvasarvadākiṅaḥ ...  
-dūtivijñāpitaṃ śrutvā āśirvādaṃ pradāpayet .. 33..
+vāyurājabhavānmahyaṃ rakṣasvasarvadākiṅaḥ ... dūtivijñāpitaṃ śrutvā āśirvādaṃ pradāpayet .. 33..
 
 kuladopasarvathāta jīvarakṣāṃ sadābhave ta ..  
-dūti taduktamārṇya kuladopasamohitaḥ ... 34 ..  
+dūti taduktamārṇya kuladopasamohitaḥ . .. 34 ..
+
 gadāṃdhanadenasaṃgṛhya kuladīpaṃsamādiśat ..  
 kuladīpasamāyātaḥ sajjīvevasamālaye .. 35 ..
 
-ititaduktamākarṇya kuladīpasamabu
-
-vīt .. vaiśravaṇabhavānmahya rakṣasvasarvadākilaḥ .. 36 ..
+ititaduktamākarṇya kuladīpasamabu vīt ..  
+vaiśravaṇabhavānmahya rakṣasvasarvadākilaḥ .. 36 ..
 
 itivijñāpitaṃbhutvā ā śivīrda pudāpayet ..  
 kuladaupasarvathāte jīvarakṣāṃsadābhavet .. 37 ..
@@ -2782,8 +2676,7 @@ triśūlaṃ śivenasaṃgṛhya kuladopansamādiśata .. 38 ..
 kuladīpa kimāyāta sañjove vayamālaye ..  
 dūtitaduktatmākarārya kuladīpaḥ samabravīt .. .. 39 ..
 
-vāmadevabhavānmahya rakṣasvasarvadākilaḥ ...  
-dūtivijñāpitaṃ śrutvā āśirvāda pudāpayet .. 40 ..
+vāmadevabhavānmahya rakṣasvasarvadākilaḥ ... dūtivijñāpitaṃ śrutvā āśirvāda pudāpayet .. 40 ..
 
 kuladīpasarvadhāte jīvarakṣāṃ sadābhavet ..  
 ititaduktamākarāyaṃ kaladīpaḥ samohitaḥ .. 41 ..
@@ -2821,7 +2714,11 @@ gaṃdhavāgṛhagaṇāguṣṭā dūdṛśaṃ rūpalakṣaṇama natyategāya
 
 pulubdhasatyavādīca hasatekuṣyatepunaḥ tavāyate raktanetraujvaro syādviṣame sadā .. 52 ..
 
-ugmipatinacakṣuśca śayata caparāṅa mukhaḥ .. bhavanticūhaśaṃrūrya lakṣaṇañcamanuṣyakon ...53.. dūtyādiṣṭhayacaṃ śrutvābuladīpa pumohitaḥ .. kuladīpaṃtathāhūya viruḍaṃka samādiśat .. 54 ..
+ugmipatinacakṣuśca śayata caparāṅa mukhaḥ ..  
+bhavanticūhaśaṃrūrya lakṣaṇañcamanuṣyakon . ..53..
+
+dūtyādiṣṭhayacaṃ śrutvābuladīpa pumohitaḥ ..  
+kuladīpaṃtathāhūya viruḍaṃka samādiśat .. 54 ..
 
 catupaṣṭhisahasrāṇi ku mbhāṇḍāḥ parivārakāḥ ..  
 niśritādakṣiṇebhāge pīḍayantimanuṣyakān .. 55 ..
@@ -2847,16 +2744,16 @@ bhavatidū harśarūpaṃ lakṣarṇacamanuṣyakān ..
 ityādiṣṭha pari śrutvākula dīpaḥ pumohitaḥ .. 63 ..
 
 kuladīpa samāhūya vaiśravaṇa, samādiśat ..  
-catuḥṣaṣṭhīsahasā ṇi yakṣagṛhāḥ parivārakāḥ ... 64 ..  
+catuḥṣaṣṭhīsahasā ṇi yakṣagṛhāḥ parivārakāḥ . .. 64 ..
+
 niśritāṣṭhantarebhāge pauḍayaryāntamanuṣyakān ..  
 ya kṣaguhagaṇāguṣṭhā dūdṛśaṃrūpalakṣaṇam .. 65 ..
 
 hasatitrasate bhakṣaṃ pulaṃpaścavikuppati ..  
 nidrāścāpisate tasya sūrovāvyupajāyate .. 66 ..
 
-uīsampukṣate nityaṃ nakṣatrānyupa
-
-dhāvati .. rātrau puharṣamāyāti vepatestaṃbhate sadā .. 67 ..
+uīsampukṣate nityaṃ nakṣatrānyupa dhāvati ..  
+rātrau puharṣamāyāti vepatestaṃbhate sadā .. 67 ..
 
 bharvatimūharu pe lakṣaṇañca manuṣyakān ..  
 ityādiṣṭhaṃvacaṃśrutvā kuladīpaḥ pumohitaḥ .. 58 ..
@@ -2875,7 +2772,11 @@ ityādiṣṭaṃvacaṃ śrutvā kuladau5 samabrabīt .. 72 ..
 nāgarājāḥ sadāmahya rakṣasvakaruṇānvitam ..  
 dūtivijñāpitaṃśrutvā āśi nodapudāpayet .. 73 ..
 
-kuladīpasarvathāte jīvarakṣāṃsadābhavet .. ititaduktamākarṇya kaladopaḥ samohitaḥ ... 74.. tadabhyaṃtaraṃ dūtābhyāṃ nīyata kuladīpakam .. aṣṭhapadmadale madhyeṣaṭko paṭṅgatibhavet .. 75 ..
+kuladīpasarvathāte jīvarakṣāṃsadābhavet ..  
+ititaduktamākarṇya kaladopaḥ samohitaḥ . .. 74..
+
+tadabhyaṃtaraṃ dūtābhyāṃ nīyata kuladīpakam ..  
+aṣṭhapadmadale madhyeṣaṭko paṭṅgatibhavet .. 75 ..
 
 devāsuramānavāṃśca tauryako taścanārakāḥ ..  
 ta spādhipaudhammarājo vijahāramahaddikāḥ .. 76 ..
@@ -2884,7 +2785,8 @@ dhammarārjakathaṃ bhūtaṃ dhāmmikaṣu tipā lakam ..
 pāpinaṃśāsanaṃ kṛtyaṃ mahāghoraṃ bhayānakama .. 76 ..
 
 śratavarṇaśāṃtarūpaṃ nirmalaṃcā tisundaram ..  
-hastāṃgulinakhākṣauraṃ vahatibyākulaḥ ... 78 ..  
+hastāṃgulinakhākṣauraṃ vahatibyākulaḥ . .. 78 ..
+
 tadāyamadūtābhyāṃ dha svarājaṃsamavṛvīt ..  
 dhammaṃrājakuladīpastaṃ nīyataṃ bhavadāntayā ..79 ..
 
@@ -2902,14 +2804,12 @@ itivijñāpitaśrutvā dhamrmarājaḥ samādiśata .. 83 ..
 akadopata kantavyaḥ khaśāsanam .  
 etāha śaṃbhrammarājaṃ kaladope nadṛśyate .. 84..
 
-tadākṛudo posau dhammarājaṃpuṇāmitam ..  
-tadra. dharmmarā joto kuladīpansamādiśataḥ .. 85 ..
+tadākṛudo posau dhammarājaṃpuṇāmitam .. tadra. dharmmarā joto kuladīpansamādiśataḥ .. 85 ..
 
 phuladau kamāyātaḥ sajjīvevamamāntike ..  
 ityādiṣṭaṃvacaṃ śrutvākul̤adīpaḥ samabuddīta .. 87..
 
-dhammare. jabhavānumatvaṃ rakṣasvakaruṇā nvitama ..  
-itivijña vitaṃbhutvā āśirvādadedaumudā .. 88 ..
+dhammare. jabhavānumatvaṃ rakṣasvakaruṇā nvitama .. itivijña vitaṃbhutvā āśirvādadedaumudā .. 88 ..
 
 sadāte maṅgala bhūyāta āyurve hiṃbhavetsadā ..  
 dūtyāśirvacanaṃ śrutvā kuchadīpaḥ pramoditaḥ .. 89..
@@ -2939,9 +2839,8 @@ asmābhiḥśatava bobhūta yamasyadarśanaṃnahi .. 98 ..
 ititaduktamā karṇyakuladīpastatovṛdhīt ..  
 dharmareyā nubhavena prāpto yamadarśanam .. 99 ..
 
-ityuktvā kuladīposo sahasānivṛta kilaḥ .. ta
-
-cākuladīpīsau tandrāyāḥ putivadhyate .. 100 ..
+ityuktvā kuladīposo sahasānivṛta kilaḥ ..  
+ta cākuladīpīsau tandrāyāḥ putivadhyate .. 100 ..
 
 māyāputrapautrādīn samālokyasabi rimataḥ .. .. itiśrīvikumānandāderacitāyāṃ ṛtakuladīpadhamrmarājakathā saṃkuladīṣāyarogāditasamaye tandrāyāṃ yamadvārābhigamanapuśaṃsā dvādaśī 'dhyāyaḥ ..12 ayābuvītjñānadaptovṛdyadantasvajhiṣyakam .. tandrābāṃkuladauposo yamapurātsu nivṛ taḥ .. 1 ..
 
@@ -2957,15 +2856,21 @@ baṃdhujanā nadāsave kuudopeparyapuchat .. 4 ..
 koḍaśīyamarājasya purasyamahimāṃvada ..  
 itiṣi jñāpitaṃ śrutvā kuṭhadīpa. samādiśat .. 5..
 
-aṣṭapadmadalemadhye ṣaṭkoṇaṃṣaṭgatiṃ bhavet devāsuramānavāṃśca tauryape taścanārakāḥ ... 6 .. madhyetadrājadhānyāntu dhammarājanive sanaṃ .. ekasvarṇamayaṃdvāraṃ dvitīyaṃrūppasaṃskṛtam .. 7 ..
+aṣṭapadmadalemadhye ṣaṭkoṇaṃṣaṭgatiṃ bhavet devāsuramānavāṃśca tauryape taścanārakāḥ ... 6 ..
 
-tṛtīyaṃsphaṭikaṃdvāraṃ caturtha ratna saṃskṛtam .. suvarṇaretnadhvajādi pulamvitaṃ samantataḥ ... 80.. asmingṛhe samāsīnaṃ dha mmarājaṃgdarśitam .. yamarājastadāmahyaṃ sanmānaṃ pukṛrtabahuḥ .. 9 ..
+madhyetadrājadhānyāntu dhammarājanive sanaṃ ..  
+ekasvarṇamayaṃdvāraṃ dvitīyaṃrūppasaṃskṛtam .. 7 ..
+
+tṛtīyaṃsphaṭikaṃdvāraṃ caturtha ratna saṃskṛtam ..  
+suvarṇaretnadhvajādi pulamvitaṃ samantataḥ . .. 80..
+
+asmingṛhe samāsīnaṃ dha mmarājaṃgdarśitam ..  
+yamarājastadāmahyaṃ sanmānaṃ pukṛrtabahuḥ .. 9 ..
 
 kuladīpasañjīva tvaṃ kimāyātosiucitam ..  
 ahamapikatāṃtāya sanmānaṃ pukṛtaṃstadā .. 10 ..
 
-yama rājamavadrupandarśanakatu māgatam ...  
-itimayodita śrutvā yamarājastadābīta .. 11 ..
+yama rājamavadrupandarśanakatu māgatam ... itimayodita śrutvā yamarājastadābīta .. 11 ..
 
 kuladīpa mamaṃ rūpan darśayasvatvayādhunā ..  
 ityukvāśrīdhammarājaḥ sāmūrtindarśaye rtadā .. 12 ..
@@ -2982,7 +2887,8 @@ tadāsaudhamā kone su pusannaivamabuvīt ..15..
 kuladīpakimartha evaṃ sanjīvamihāgataḥ..  
 dūtyādiṣṭaṃyacabhuvā tadāvijñāpitaṃ mayā .. 16 ..
 
-pañcasahasukalīgate gaddenaparipīḍitaḥ. tandrāyāṃ batyurā t ho yamada tausamāgatau .. 17..
+pañcasahasukalīgate gaddenaparipīḍitaḥ.  
+tandrāyāṃ batyurā t ho yamada tausamāgatau .. 17..
 
 ekohidahineṣāce ekohivāma pārthaka sthityāca yamadatauḍo hastaṃ gṛhyasunīpatam .. 18 ..
 
@@ -2991,13 +2897,13 @@ dūtimayoditaṃ śrutvā dharmarājaratadāivīt paṭagatibhyaścyatāyeta jā
 teṣāṃde vādisatvānāṃmānu myajā vanāṃtathā ..  
 svabhāvākāraliṃgāni putrakṣyāmiviśeṣatāṃ .. 20..
 
-cyulyāye daivala kādi imanu jagatau sampujātānarāste yogācārāratā. sadguṇapaṭumatayaḥ satyadhamrmānuraktā .. niḥslajhādāntāṃca-tāvijitakalimatāḥ saumyarūṇaśubhāṃśāḥ satvānāmartha kārāḥ pumu
-
-ditamanasāī mavarṇābhavaṃti .. 21 ..
+cyulyāye daivala kādi imanu jagatau sampujātānarāste yogācārāratā. sadguṇapaṭumatayaḥ satyadhamrmānuraktā .. niḥslajhādāntāṃca-tāvijitakalimatāḥ saumyarūṇaśubhāṃśāḥ satvānāmartha kārāḥ pumu ditamanasāī mavarṇābhavaṃti .. 21 ..
 
 cyutvāye matyalokādihamanujagatausampujātāna rāste puṇyakamrmānuraktāḥ śubhaguṇaratayaḥ satyasaṃdhyāguṇācāḥ .. satvāthoyuktacitāgu rujanabhajanotsāhinaḥ śuddaśīlā dātārodhammakāmāḥ pṛthutarasudhiya dakṣaṇīyābhavanti .. 22 ..
 
-cyutvāye daityalokādihamanujagata sampujātānarāste tīvākodhā. suvīrāḥpu haraṇaguṇitoyuddhakāmāḥ sucintāḥ .. sāhaṃkārāḥ pucaṇḍāḥ suraguṇaviratādibyakāṃtāpa hārā stedurgandhā. sthalakeśā piśunavivadināmadyamosātirāgāḥ ... 23.. nirlajjābho jyatṛṣnā vilitamanasaḥ satyadhamrmātakāśca bhuṣṭhācārābinaṣṭhāḥśubhaguṇabiratāḥkutsi tāṃgābhavanti .. tiryagebhyoye pujātā ihamanujagataute narābhāntacittā vāṇigvṛntipu saktā aviratacaraṇāklāṃtadehāvisaucā .. 24 ..
+cyutvāye daityalokādihamanujagata sampujātānarāste tīvākodhā. suvīrāḥpu haraṇaguṇitoyuddhakāmāḥ sucintāḥ .. sāhaṃkārāḥ pucaṇḍāḥ suraguṇaviratādibyakāṃtāpa hārā stedurgandhā. sthalakeśā piśunavivadināmadyamosātirāgāḥ ... 23..
+
+nirlajjābho jyatṛṣnā vilitamanasaḥ satyadhamrmātakāśca bhuṣṭhācārābinaṣṭhāḥśubhaguṇabiratāḥkutsi tāṃgābhavanti .. tiryagebhyoye pujātā ihamanujagataute narābhāntacittā vāṇigvṛntipu saktā aviratacaraṇāklāṃtadehāvisaucā .. 24 ..
 
 nidhyādhamrmānu cārāmadhurasuvacanā pañcakāhīnasatyāḥ kodheppī mānayuktāvirahitasukhatā nirvivekābhacaṃti .. cyutvāyenā svabhyomanujagatigatāste narāḥsatyahīnā mātsagyokāṃtacintā avinayavacanālobha māhākulāśāḥ . bhītātmānaḥ kuśīlā vicaritahṛdayāḥ pāpasaṅgānusaktā duḥkhātāḥ bale śamaḍhāḥ kumativaśagatāsatvaduṣṭhābhavanti .. 24 ..
 
@@ -3020,7 +2926,8 @@ avaśyama vabhoktavyaṃyatkṛtatatphalaṃ bhavet ..
 abhuktaṃkṣīyate naiva karma kāpikayaṃccana .. 31..
 
 agnauna dahyate karma vāyubhirnā piśuṣyate ..  
-kliyatenajaleścā pi kṣīyatenaivabhūmiṣa ... 32 ..  
+kliyatenajaleścā pi kṣīyatenaivabhūmiṣa . .. 32 ..
+
 nanaśyaṃ tihikamā ṇikalpakoṭiśatairapi ..  
 samagrīpāṣpa kālañca phalaṃtipāṇināṃkhalu .. 33 ..
 
@@ -3033,7 +2940,14 @@ anantavāsukitakṣa padmāścaivayathākramāt .. 35..
 śītanīlarakka haritā va ṇīścasuśobhitāḥ ..  
 savete nāgarājānaḥ saptaphaṇākṛtāṃjali .. 36 ..
 
-dūtite nāgarā jānā yasmin pṛthivīmaṇḍale .. vidyotayaṃtikālehi kālehigajayaṃtica... 37 .. niṣyādayatiśasyāni kāle hivarṣayanti ca .. pāpinaḥ pāṇinodṛṣchā kodhenaveṣṭayaṃticca ... 38 .. dharmmiṇaḥ pāṇinoḍaṇḍā kurvantisanamā nikam .. sarve tenāgarājānī mahādṛṣṭā samādiśata .. 39 ..
+dūtite nāgarā jānā yasmin pṛthivīmaṇḍale ..  
+vidyotayaṃtikālehi kālehigajayaṃtica. .. 37 ..
+
+niṣyādayatiśasyāni kāle hivarṣayanti ca ..  
+pāpinaḥ pāṇinodṛṣchā kodhenaveṣṭayaṃticca . .. 38 ..
+
+dharmmiṇaḥ pāṇinoḍaṇḍā kurvantisanamā nikam ..  
+sarve tenāgarājānī mahādṛṣṭā samādiśata .. 39 ..
 
 kimāyāto si kuladīpasajjīvaṃvayamālaye ..  
 sadāte maṃgalaṃ bhūyā ta jīvarakṣāṃ sadābhavet ..40..
@@ -3041,18 +2955,21 @@ sadāte maṃgalaṃ bhūyā ta jīvarakṣāṃ sadābhavet ..40..
 dūtyāśivacanaṃ śrutvā niva toha suhṛjjanāḥ ..  
 tadāsuhu jjanāḥ sarve kuladīpaṃsamavuvīt .. 41 ..
 
-yamasyapūvahārasya mahāgyavedasantama. iti vijñāpitaṃśrutvā kuladīpa samādiśat .. 42..
+yamasyapūvahārasya mahāgyavedasantama.  
+iti vijñāpitaṃśrutvā kuladīpa samādiśat .. 42..
 
-suhṛnjanāyayaṃ sarve kathayāmisamāsata padiśisthitārājā dhṛtarāṣṭrābhidhonapaḥ ...43 .. mahaddiko mahāvīraḥ sarvaśatrununika ntanaḥ .. mahākūromahāraudro mahābhayabhayaṃkaraḥ .. 44 ..
+suhṛnjanāyayaṃ sarve kathayāmisamāsata padiśisthitārājā dhṛtarāṣṭrābhidhonapaḥ ...43 ..
+
+mahaddiko mahāvīraḥ sarvaśatrununika ntanaḥ ..  
+mahākūromahāraudro mahābhayabhayaṃkaraḥ .. 44 ..
 
 rājādhṛtarāṣṭreṇa mahmapāhūyamavu vīt puṣyarāsīvaütphulla kalaviṃkarutasvaḥ.. 45..
 
 mora kokilanigho ṣo meghadundu bhirjitaḥ ..  
 catuḥṣaṣṭhīsahasrāṇigaṃdharvāḥparivārakāḥ .. 26 ..
 
-niśritāpūrvadigbhāge
-
-lape .. ititaduktamākaṇrya tada vijñāpimeyā .. 35 ..
+niśritāpūrvadigbhāge lape ..  
+ititaduktamākaṇrya tada vijñāpimeyā .. 35 ..
 
 devarājasahasākṣa jīvarakṣāṃ kurumama ..  
 dūtivi jñāpitaṃ bhutvā devarājaḥ samādiśat .. 56..
@@ -3085,7 +3002,11 @@ apsarābhi. samāyātā sevitāsarvadāmudā .. 67..
 rasāyanāni annāni pubhuktvānisamāśritaḥ ..  
 kauśeyāni cavaratrāṇi pāvṛ taṃ casamāśritaḥ .. 68 ..
 
-suvarṇādibhūṣaṇāni manditānisamāśritaḥ .. ekadāsausā yaṃ rāho dhamrmacūḍaḥ sanādiśata ...69.. svadaḥkhaduḥkhaṃparaduḥkhatopisukhausvasaukhyaiśca parai samānāḥ .. dūtthaṃnarāye satataṃvadaṃtidharma rthakāmāpimautaṃṭhabhanti .. 70 ..
+suvarṇādibhūṣaṇāni manditānisamāśritaḥ ..  
+ekadāsausā yaṃ rāho dhamrmacūḍaḥ sanādiśata . ..69..
+
+svadaḥkhaduḥkhaṃparaduḥkhatopisukhausvasaukhyaiśca parai samānāḥ ..  
+dūtthaṃnarāye satataṃvadaṃtidharma rthakāmāpimautaṃṭhabhanti .. 70 ..
 
 dharmme gadravyaparipūrayaṃti dharmeṇalakṣmī satataṃtra haṃti ..  
 dharmeṇa lokān paritaparyaṃtī dhammeṇakā mā nsahasālabhante .. 71 ..
@@ -3115,7 +3036,8 @@ suhṛjjanābhirāgatya pari vṛtāḥ samantatā .. 2 ..
 tadāputrapautrādīn samālo kyasamādiśat ..  
 kṛtāṃtasyapūraṃga tvā nivṛ tohaṃ suha njanāḥ .. 3 ..
 
-dūtyādiṣṭaṃvarcaśrutvā vismitāḥ suhṛṣjanāstadā. ve dhujanāstadāsatre kuladīpaṃ paryapṛṣṭhata .. 4 ..
+dūtyādiṣṭaṃvarcaśrutvā vismitāḥ suhṛṣjanāstadā.  
+ve dhujanāstadāsatre kuladīpaṃ paryapṛṣṭhata .. 4 ..
 
 kīdṛśīdamarājasya purasyamahimāṃbada ..  
 itivijñāpitaṃgatvākuladīpaḥ samabuvīt .. 6 ..
@@ -3126,13 +3048,11 @@ itisamādita śra vābubīṣuḥ sahajjanāstadā .. 7 ..
 yamasyadakṣiṇadvāre kiṃ kimastisamādiśata ..  
 itivijñāpitaśrutvā sahujjanānsamavṛvīt .. 8 ..
 
-suhunja nāyūyansarve śṛṇudhvaṃkathayāmyaha ṃ ...  
-tatrādaudakṣiṇadvāre padavīle.hamayamabhūt .. 9 ..
+suhunja nāyūyansarve śṛṇudhvaṃkathayāmyaha ṃ ... tatrādaudakṣiṇadvāre padavīle.hamayamabhūt .. 9 ..
 
-ta
-
-nmāge lāikolañca kolitāca samantataḥ .  
-tathācakṣuradhāre.pi puvartatai samantataḥ .. 10 ..
+ta nmāge lāikolañca kolitāca samantataḥ .  
+tathācakṣuradhāre.  
+pi puvartatai samantataḥ .. 10 ..
 
 kacittamapi kaṣṭhakāca pusāritaṃsamantataḥ ..  
 kacintaptabālukāñca pusāritā samantatāḥ .. 11 ..
@@ -3158,8 +3078,7 @@ pāividhvāyamadateḥ śāsanāṃ cakurvīta .. 17 ..
 are pāvityayāpūrva puṭinaśca puṇāśitam ..  
 ityuktvāyamadūtahi pusupte taptavāluke .. 18 ..
 
-tadāpāpinoloko hātāte tipure. dati ..  
-mayāpūrvaka tapāpaṃpha.laṃbhuva tvetiroditam .. 99 ..
+tadāpāpinoloko hātāte tipure. dati .. mayāpūrvaka tapāpaṃpha.laṃbhuva tvetiroditam .. 99 ..
 
 tathācapāpinaṃlo rka agnikuṇḍepukṣiptitama ..  
 sarvāṅgañcapadāhitvā hāmātetipurīdati .. 20 ..
@@ -3193,9 +3112,7 @@ natrasthapāpinole ko hādeva tipuroditam .. tadāyamadūte hi bhavā papādinan
 kacityāpinaṃlokaṃ sappa kuṇḍe pakṣiptitam ..  
 tatrasthapāpinolo ko vaktumnāpipuśakyate .. 32 ..
 
-are pāpitvayāpūrva paradravyapemapitam .. etatkarma vipākenamappanāvivadaṣṭhitam 33 .. etatsammayālokya nivṛ te. haṃ suhūjjanāḥ ...
-
-suhūjjanāstadāsarve kuladīpaṃsamabuvīt .. 34 ..
+are pāpitvayāpūrva paradravyapemapitam .. etatkarma vipākenamappanāvivadaṣṭhitam 33 .. etatsammayālokya nivṛ te. haṃ suhūjjanāḥ ... suhūjjanāstadāsarve kuladīpaṃsamabuvīt .. 34 ..
 
 anyerepikuladīpa yamaka thāṃbadapra bho ..  
 itivijñāpitaṃśratvā kaladīpaḥ samādiśat .. 35 ..
@@ -3219,8 +3136,7 @@ kecitsarpamukhādatāḥ kecitkolamukhāstathā ke citśvānamukhādattāḥ ke 
 ke citkāṣṭhamukhādatāḥ ke ci tkākamukhāstathā ..  
 kecit dhūlanayanā ke ciduīśirorujāḥ .. 42 ..
 
-keciṭda tāsthaladaṃṣṭāḥ kecidetā bhayaṃkarā ...  
-etadete. śatasahastraṃ bhumatinārakhe khalu .. 43..
+keciṭda tāsthaladaṃṣṭāḥ kecidetā bhayaṃkarā ... etadete. śatasahastraṃ bhumatinārakhe khalu .. 43..
 
 etatsarvemayālokya nivṛ toha sahajjanāḥ ..  
 kaphapayamā sarakta asthimajjāpuvāhitā ma .. 44 ..
@@ -3259,14 +3175,16 @@ te camuskheyamadateḥ ko hakīlaṃ pukīṭhati ..
 tathāmātāpitā bhātṛ baṃdhu mitrānpu bhinnati .. 33 ..
 
 tecapāpinolīkā narakakuṇḍepukṣiptati ..  
-teca aṃgekṛmikīṭo pra daṣṭhaṃ sarvadākilaḥ ... 36 ..  
+teca aṃgekṛmikīṭo pra daṣṭhaṃ sarvadākilaḥ . .. 36 ..
+
 tasmādyamanuṣyalokāḥ pāpaṃnaivapukārayet ..  
 itiprabhāṣita śrutvā su hujjanāḥ suvismitāḥ .. 57 ..
 
 punarapikuladīpaḥ suhunjanānsamādiśat ..  
 ya pūrvaparyāyañjagaṇe. parivṛttāḥ samāśritāḥ .. 58 ..
 
-kapiyakṣa raktaromaṃ raktavaṇaṃ bhayaṃkara ma. pāpilokānsamāgṛhya bhakṣantiyakṣarākṣaseḥ .. 59..
+kapiyakṣa raktaromaṃ raktavaṇaṃ bhayaṃkara ma.  
+pāpilokānsamāgṛhya bhakṣantiyakṣarākṣaseḥ .. 59..
 
 tatovahi anantādi nāga rājāḥ samāśritāḥ ..  
 anantavāsukitakṣapadmāścaivayathākumāt .. 60 ..
@@ -3274,7 +3192,11 @@ anantavāsukitakṣapadmāścaivayathākumāt .. 60 ..
 śītanolarakta haritāvaṇarṇāśca suśobhitāḥ ..  
 sarve te nāgarājānaḥ saptaphaṇāḥ kṛtāñjali .. 61 ..
 
-ilye tenāgarājāno yasmin pṛthvīmaṇḍale .. vidyotayaṃtikālehi kālehigarjayaṃ tica .. 6 2 .. niṣyādayantiśasyāni kālehivarpayantica .. pāpinaḥ pāṇinīipṭā kodhenaveṣṭa yantica .. 63 ..
+ilye tenāgarājāno yasmin pṛthvīmaṇḍale ..  
+vidyotayaṃtikālehi kālehigarjayaṃ tica .. 62 ..
+
+niṣyādayantiśasyāni kālehivarpayantica ..  
+pāpinaḥ pāṇinīipṭā kodhenaveṣṭa yantica .. 63 ..
 
 dharmiṇaḥ pāṇinodṛṣṭā kurya ntisanmānikam ..  
 save tenāgarājānāma khaṃḍaṇḍāsamādiśat .. 64 ..
@@ -3282,15 +3204,14 @@ save tenāgarājānāma khaṃḍaṇḍāsamādiśat .. 64 ..
 kimāyātā sikuṭhadīpa sanjīve vayamālaye ..  
 sadāte maṃgala bhūyāt jīvarakṣāṃ sadābhavet .. 65 ..
 
-ityānirvicanaṃ śrutvānivṛtiḥ haṃ suhūjjanāḥ
-
-tadāsuddhagjanāḥ sarve kuladīpaṃ samabutraut .. 66..
+ityānirvicanaṃ śrutvānivṛtiḥ haṃ suhūjjanāḥ tadāsuddhagjanāḥ sarve kuladīpaṃ samabutraut .. 66..
 
 yamasyakṣiṇadvārasya mahātmyaṃbad sa ma ..  
 itivijña vitaṃśrutvā kurudoṣaḥ samādiśā .. 67 ..
 
 suhṛjjanāya yasave ka thayāmisamāsataḥ ..  
-dakṣiṇadiśisthitārājā virūḍhakābhidhonṛpaḥ ... 68 ..  
+dakṣiṇadiśisthitārājā virūḍhakābhidhonṛpaḥ . .. 68 ..
+
 maharddi komahāvīra sarvaśatra nnikṛntana ..  
 mahākarīmahāraudro mahābhayabhayaṃkaraḥ .. 68 ..
 
@@ -3363,25 +3284,23 @@ lubdhakaṃta samāgṛhāṃ daṇḍairapiptāḍitam .. .. 100 ..
 
 tadāsaulubdhakapāpi hādevetipurodita .. tadākāśādevatābhi lubdhaktaṃsa mādiśat .. 1 1.. .. yathātvayāpakṣidyātaṃ pakṣibhiyā tirtatathā . kadāpicapakṣiyātaṃ ka mmañcaivanakārayet .. 2 ..
 
-ityudīritaṃśrutvā lubdhakaḥ punaro ditam .. etatsarvama yālokya nivṛ toīsuhṛjjanāḥ ... 3 .. ityudāhṛtaṃ śrutvā suhujjanāḥ subismitāḥ .. .. dūtiśrīvikamānandaviracitāyāṃ adbhutakuṭhadopadhamrmarāja kathāyāṃ taṃdrā yāṃkuladīpayamasya dakṣiṇakārātyutyāgata puśaṃsā catudaśo'dhyāyaḥ .. 15 ..
+ityudīritaṃśrutvā lubdhakaḥ punaro ditam ..  
+etatsarvama yālokya nivṛ toīsuhṛjjanāḥ . .. 3 ..
 
-punaḥ pāha
+ityudāhṛtaṃ śrutvā suhujjanāḥ subismitāḥ .. .. dūtiśrīvikamānandaviracitāyāṃ adbhutakuṭhadopadhamrmarāja kathāyāṃ taṃdrā yāṃkuladīpayamasya dakṣiṇakārātyutyāgata puśaṃsā catudaśo'dhyāyaḥ .. 15 ..
 
-jñānadanto buhmadattaṃ svaśiṣyakam ..  
+punaḥ pāha jñānadanto buhmadattaṃ svaśiṣyakam ..  
 tunhārākuladīpāsau yamapuṃrātsu nirvṛtaḥ .. 1 ..
 
 tadāputrapautrādi samālokyaputiṣṭhitaḥ .  
 muha jjanānsamāklākya kula kuladīpaḥ samādiśa t .. 2 ..
 
-kṛtāṃtasyapurogatvā nivṛ toha suhṛjjanāḥ ...  
-ityādiṣṭhavacaṃ śrutvā vismito sunjanāstadā .. 3 ..
+kṛtāṃtasyapurogatvā nivṛ toha suhṛjjanāḥ ... ityādiṣṭhavacaṃ śrutvā vismito sunjanāstadā .. 3 ..
 
 tadā su hunjanāḥ sarve kuladīpaṃ paryapṛchat ..  
 kuladīpayama purasyabhā ṣasvamahimāṃkhalu .. 4 ..
 
-dūtivijñāpitaṃ śrutvā kuladīpaḥ samādiśat ..  
-tatrādaupa ścimedvāre padavītāmumayimabhūta ..  
-5\. yimabhūt .. 5 ..
+dūtivijñāpitaṃ śrutvā kuladīpaḥ samādiśat .. tatrādaupa ścimedvāre padavītāmumayimabhūta .. 5. yimabhūt .. 5 ..
 
 tasminmārge apsarābhibahe bhiścasamāśri tāḥ ..  
 kābhirjal̤ayaṭaṃgṛhya kābhiścabālavyaṃjanam .. 6 ..
@@ -3392,8 +3311,7 @@ kābhidhammadhvajaṃkṣatra ñcāmala saguṇaṃstathā .. 7 ..
 kābhiḥ phalam lādi gṛhītvācasamāśritāḥ ..  
 tathākinnarakanyābhigamyamānaṃ sugītakam .. 8 ..
 
-ta dhānyagaṃdharvakanyābhiḥ nānāvādyapuvāditāḥ ...  
-tathādevakanyābhi nīnāstotra kīntima .. 9 ..
+ta dhānyagaṃdharvakanyābhiḥ nānāvādyapuvāditāḥ ... tathādevakanyābhi nīnāstotra kīntima .. 9 ..
 
 tathāca paścinne dvāre dharmaśālāṃ sunirmitam ..  
 tathābu dhammasaṃgha putiviṃvaṃsuni mmitama .. 10 ..
@@ -3423,7 +3341,8 @@ uddapādāṃ adhohastāṃ pañcāgnitāpitānkacita ..
 kecinnagnānvi rūkṣāṃgān jaṭilānkṣīṇakāyikān .. 18 ..
 
 evaṃkaṣṭatapastaptān sarvāstāna ṛ ṣipuṅgavān ..  
-tānḍaṣdvātatragatvā mayāsaṃ pārthitaṃṛpon ... 19 ..  
+tānḍaṣdvātatragatvā mayāsaṃ pārthitaṃṛpon . .. 19 ..
+
 ṛṣijanāyuyansa ve kimartha mankaṣṭhamāśritam ..  
 dūtimayoditaṃśrutvā ṛṣijanaiḥ samādiśan sādiśan .. 20 ..
 
@@ -3433,9 +3352,7 @@ yaśovalakṣaṇārogya guṇasampatsamṛddhimān .. 21 ..
 etatsarvamvijānīhi yantvayāśrayāpurā ..  
 sukṣetreṣusupātreṣu pada-taṃtatphalaṃ tvi daṃ .. 23 ..
 
-sune trasaugata kṣetrasupātrabauddhasādhikam ... itisarvamunīndra hi sarvajñaḥ saṃpucakṣate 23.. tatrayatpukṛtaṃ puṇyaṃ nakṣīṇotikadācana .. kumā ihiṃsamāpnoti tatpha
-
-laṃbahusaṃmpudam .. 25..
+sune trasaugata kṣetrasupātrabauddhasādhikam ... itisarvamunīndra hi sarvajñaḥ saṃpucakṣate 23.. tatrayatpukṛtaṃ puṇyaṃ nakṣīṇotikadācana .. kumā ihiṃsamāpnoti tatpha laṃbahusaṃmpudam .. 25..
 
 bhūtimatyākuladīpa baṃrissaraṇataḥ ..  
 supātra loga le kṣe sampadāla samaīsi .. 25 ..
@@ -3476,7 +3393,8 @@ dūtimatvākuladīpa yadivodhinsamochati ..
 triralabhajanakṛtvā sadā rthinaputappayaḥ .. 38 ..
 
 svāyaśīḍabutaṃ bhṛtvā satvāndhame nive śayet ..  
-kṣamaṃdhutvāsu bhekārya praudyamasvasamāhitaḥ ... 39 ..  
+kṣamaṃdhutvāsu bhekārya praudyamasvasamāhitaḥ . .. 39 ..
+
 sveṣṭadevānsamabhyacya puccāratnamupājjayaḥ..  
 puya lenāpisaṃkadhi puṇidhisāgaraṃtaraḥ .. 40 ..
 
@@ -3493,8 +3411,7 @@ triratnasaṃramaraṃ nityaṃ sarvalokahitaṃcaraḥ .. 25 ..
 ititargaditaṃ śrutvā nivṛto haṃsuddha jjanā: ..  
 tadāsu hujjanā save kuladīpaṃsamava vīt ..46 ..
 
-yamasyapaścimadvārasya māhātmyaṃvedasa-tamaḥ ...  
-itivijñāpitaṃ śrutvā kuladīpasamādiśat .. 47 ..
+yamasyapaścimadvārasya māhātmyaṃvedasa-tamaḥ ... itivijñāpitaṃ śrutvā kuladīpasamādiśat .. 47 ..
 
 suhṛjjanāyya sarve kathayāmisamāsataḥ ..  
 paścimadi śisthitārājā virupākṣābhibonapaḥ .. 48 ..
@@ -3514,20 +3431,18 @@ svidyatephenalālāśca śvapate napunaḥ punaḥ 53..
 varṇavānbha vatisūro vepate dhāvatetathā ..  
 punarnavādhidarśayati māhiṃ viṃśatirīditi .. 34 ..
 
-bhavaṃ tiheśaṃrūpaṃ lakṣaṇaṃcamanuṣyakān ....  
-tadā virupākṣeṇa mahyaṇḍāsamādiśata ... 35 ..  
+bhavaṃ tiheśaṃrūpaṃ lakṣaṇaṃcamanuṣyakān .... tadā virupākṣeṇa mahyaṇḍāsamādiśata ... 35 ..
+
 kuladīpakimāyāta sanjīvetra yamālaye ..  
 ityādiṣṭhavacaṃ śrutvā tadāvijñāpitaṃ mayā .. 36 ..
 
-tandrāyāṃyamaḍha tābhyāṃ nīyatemeyamālaye .. virupākṣamahārāja jīvarakṣāṃkuru
-
-mama .. 37 ..
+tandrāyāṃyamaḍha tābhyāṃ nīyatemeyamālaye ..  
+virupākṣamahārāja jīvarakṣāṃkuru mama .. 37 ..
 
 ititriyādhundā viruvātasamādiśata ..  
 sadātemaṃgalaṃbhūyāta jī varasāṃsadābhavet .. 38 ..
 
-dūtyāśirvacanaṃ śrutvā nivṛ tohūṃ suhṛjjanāḥ ...  
-tadāsuhunja nāḥ sarve kuladīpaṃ paryapucchata .. 59 ..
+dūtyāśirvacanaṃ śrutvā nivṛ tohūṃ suhṛjjanāḥ ... tadāsuhunja nāḥ sarve kuladīpaṃ paryapucchata .. 59 ..
 
 yamasyapaścimedvāre kiṃkrimastivadasvabho ..  
 i tivijñāpitaṃ śrutvā kurudopaḥ samādiśat .. 62 ..
@@ -3554,13 +3469,11 @@ uttare māghasiddhiśca vanusatvaṃ vasundharām .. 67 ..
 ā yyatārālokanāthaṃ mañjuśriyaṃ sarasvatīm ..  
 pujñāpāramitā jananī puṣṭhāpitāṃ mayākhala .. 68 ..
 
-ityudāhṛtaṃ śrutvā saha jjanāḥ puvodhitāḥ ...  
-ahodhamrmma ahopuṇya ahe.dharma svabhāvataḥ .. 69 ..
+ityudāhṛtaṃ śrutvā saha jjanāḥ puvodhitāḥ ... ahodhamrmma ahopuṇya ahe.dharma svabhāvataḥ .. 69 ..
 
 sagjīvevaṃyamadvārāta putyāgatomahaddikaḥ .. ityudāhṛtaṃkṛtvā su hṛjjanāḥ suvismitā .. .. dūtiśrīvikumānaṃ daviracitāyāṃ adbhuta kuladīpadha marājakathāyātaṃdrāyāṃ kuladīpa yamasya paścimahārātputyāgatapuśaṃsā pañcadaśo 'dhyā yaḥ.. 15 ..
 
-athābuvītjñānadatovahmadattaṃ svaśiṣyakam....  
-tandrāyāṃ kuladīposau yama purātsunivṛttaḥ .. 1..
+athābuvītjñānadatovahmadattaṃ svaśiṣyakam.... tandrāyāṃ kuladīposau yama purātsunivṛttaḥ .. 1..
 
 tadāputrapautrādin samāleākyaputiṣṭhitaḥ ..  
 suijjanānsamā lolā kuladīpaḥ samādiśam .. 2 ..
@@ -3588,9 +3501,7 @@ kokilādimagrareścaku jitaṃ sataptaṃstathā .
 tatramāge su gaṃdhādi vāyunāparivāhitā ..  
 anegasugaṃdhadha saṃdhūṣitaṃcasamaṃtataḥ .. 10 ..
 
-ṣoḍaśevaṣa
-
-saṃyukairapsarābhirnivāsitāḥ ..  
+ṣoḍaśevaṣa saṃyukairapsarābhirnivāsitāḥ ..  
 kīdṛśārapsarābhiḥ ramyamānātisuṃdarāḥ ..11..
 
 navayau vanasampannā kāmarasaiḥ samanvitāḥ ..  
@@ -3680,12 +3591,10 @@ vaiśravaṇamahārāja jīvarakṣāṃkurumama ..40..
 itinive naṃ śrutvānivṛ tohasuhṛjjanāḥ ..  
 hujjanāssarve kuladīpaṃ paryapūcchat .. 41 ..
 
-yā myāntaradvāre kiṃkrimastivadasvabho ...  
-itivijñāpitaṃ dhutvā kuladīpaḥ samādiśata .. 42 ..
+yā myāntaradvāre kiṃkrimastivadasvabho ... itivijñāpitaṃ dhutvā kuladīpaḥ samādiśata .. 42 ..
 
-kṛtāṃtasthātaredvāre astihimālayonagaḥ .. tatrāsīṣurmahāṇu jño munijanā
-
-mahaddhikāḥ ..43..
+kṛtāṃtasthātaredvāre astihimālayonagaḥ ..  
+tatrāsīṣurmahāṇu jño munijanā mahaddhikāḥ ..43..
 
 tatragalāmuni janānmayā māthi saṃstadā ..  
 munijanāḥ yūryasarve ki mathankaṣṭamāśritam ..44..
@@ -3717,7 +3626,8 @@ duḥśī lāhidurātmānno vauiśāsanada pakāḥ .. 52..
 māracaryānusaṃrakkā. aṭheśabyākulita ndriyāḥ .  
 teṣāṃnevābhivāktavya āvāse saugatāśrame .. 33 ..
 
-dātavyoduratastaiṣā mā vāsa āśramāhahiḥ. saṃghālaponavātabdhīduḥ śīlānāṃkadācana .. 54 ..
+dātavyoduratastaiṣā mā vāsa āśramāhahiḥ.  
+saṃghālaponavātabdhīduḥ śīlānāṃkadācana .. 54 ..
 
 nate posāṃdhi kī bhumī nedāha tikuhā pihi ..  
 nateṣāṃ vidyate kiṃcidaīnsaṃvṛnticā .. 26 ..
@@ -3733,7 +3643,8 @@ bhāyaryāputrasatābhāta jñātivaṃdhunsamanvitāḥ yathākāmaṃsukhaṃb
 te 'nītyāhṛtyasaṃghānāṃ sarvopakaraṇānyapi ..  
 sarvāṇi svātmasānkṛtvābhaviṣyaṃ tijinālayaṃ ..60..
 
-yathecchyāsamādāya bhurūnabhogya yarthā sa taḥ. kuṭu' basādhanopāye saṃcareranpugalmikāḥ .. 61 ..
+yathecchyāsamādāya bhurūnabhogya yarthā sa taḥ.  
+kuṭu' basādhanopāye saṃcareranpugalmikāḥ .. 61 ..
 
 tesāṃdhikopacārepī kurya viṇmūtra sādhanam..  
 kleṣmalālodamocchiṣṭhaṃ visṛjeyuścasarvataḥ .. 62..
@@ -3754,13 +3665,10 @@ vīhidravyāṇicahṛtvā bhukṣyuye sāṃghikānica .. 66 ..
 tebhaveyamahāpe tāḥ śucimu khānagodarāḥ ..  
 yenapānādikaṃddhṛtvā mulyuyeccāpisāṃghikam .. 37..
 
-te syuhīnaku le
-
-jātā hone ntriyaścayācakāḥ ..  
+te syuhīnaku le jātā hone ntriyaścayācakāḥ ..  
 tataścyutāicate jātā saṃgitakubjadamukhāḥ .. 38 ..
 
-kuṣṭavyādhipanītāṃgā bhatreyaḥ pattivāhikāḥ ...  
-yadāte utthitāyāyaya ṣṭhidhṛtvāśane bhuvi .. 39 ..
+kuṣṭavyādhipanītāṃgā bhatreyaḥ pattivāhikāḥ ... yadāte utthitāyāyaya ṣṭhidhṛtvāśane bhuvi .. 39 ..
 
 nipate vaistadāsteṣā sarva jipiśitānyavi ..  
 evaṃte bahuvāṇiṭuḥ khānivi vidhānica .. 70..
@@ -3796,7 +3704,8 @@ tataścyutvā cate jaṃbu dvīpe jātāsuduḥkhinaḥ ..
 daridvitāścajātyaṃdhā bhaveyuduritāśayāḥ .. 82..
 
 evaṃ cabahu dukhāni pubhuktvāvahujanmasu ..  
-sadākleśāgnisaṃtaptā bhrameyubhavasāgare ... 83 ..  
+sadākleśāgnisaṃtaptā bhrameyubhavasāgare . .. 83 ..
+
 ta smākuladīpa saṃdhānāṃsavo pakaraṇānyapi .  
 dravyāryā vasavarvāṇi rakṣitavyā niyatnataḥ ..84 ..
 
@@ -3814,9 +3723,7 @@ sāṃghika vastuha-tumna pāpa' ke. nāpiśāmpate .. 87 ..
 
 dūrimatvātrase sāresa vodhiśrīsakhepsabhiḥ sāghikaṃbastuyatnena rakṣitabpaṃ sadādarāt .. 89 ..
 
-evaṃvijñā yasavodhi citaṃdha bāsamāhitaḥ .. trividhāṃvodhimāsādya sambuddhapadamāpnuyāt .. 90 itimu nijanādiṣṭaṃ śrutvāpuvasānica... tathācamunijanāssarva kebhpa tedhamrmadānakama
-
-.. 91 ..
+evaṃvijñā yasavodhi citaṃdha bāsamāhitaḥ .. trividhāṃvodhimāsādya sambuddhapadamāpnuyāt .. 90 itimu nijanādiṣṭaṃ śrutvāpuvasānica... tathācamunijanāssarva kebhpa tedhamrmadānakama .. 91 ..
 
 dhātrīharitakora bhā pataṃcaphanasādikam ..  
 skaṃdhamūlādikadānaṃ yathepsitaṃ phalaṃḍabhet .. 92 ..
@@ -3830,14 +3737,18 @@ itima tvākuladīpatvaṃ dānadhammansadākuru ..94..
 dūtyādiṣṭhavacaṃ śrutvā nivṛtoha suijjanāḥ suddhagñjanāyūryasave putyāmataḥ kathāṃśaṇuḥ .. 95 ..
 
 yamasyadarśanaṃ kṛtvā niva toha suvi starāṃ ..  
-pṛthamaṃvaikṛtāṃtasya sthānātvahisamāgataḥ ... 96 ..  
+pṛthamaṃvaikṛtāṃtasya sthānātvahisamāgataḥ . .. 96 ..
+
 tatovahiṣaṭ koṇa maṣṭhako rṇatayevaca ..  
 puthamahāre samāsinā digyāṭhyacātibhīṣaṇāḥ .. 97 ..
 
-dvitīyaḍāre nāga gagāḥ samāśritābhayaṃkarāḥ ...  
-tṛtīyadvāre caturmahārājāsthitāmahaddikāḥ .. 98 ..
+dvitīyaḍāre nāga gagāḥ samāśritābhayaṃkarāḥ ... tṛtīyadvāre caturmahārājāsthitāmahaddikāḥ .. 98 ..
 
-catu orānīccatuthe dvāra sthitāpumohitāḥ .. pañcamahāre aṣṭalokapālāsamāśritāḥ ..9 9 .. tatāba hivaitaraṇī nadī vahatisakdā .. ṣaṣṭadvāre khaḍagapāṇi samāśritāmaïḍikāḥ ..100 ..
+catu orānīccatuthe dvāra sthitāpumohitāḥ ..  
+pañcamahāre aṣṭalokapālāsamāśritāḥ ..99 ..
+
+tatāba hivaitaraṇī nadī vahatisakdā ..  
+ṣaṣṭadvāre khaḍagapāṇi samāśritāmaïḍikāḥ ..100 ..
 
 saptamadvāre hastigaṇāḥ parivṛtāsamāśritāḥ ..  
 aṣṭamadvāre siṃhagaṇā samā śritābhayaṃkarāḥ .. 1 ..
@@ -3859,8 +3770,7 @@ tatovahicetyaviṃvā rporavṛtātiśobhitāḥ .. 6 ..
 tatohiśivaliṅgā pa rivṛtātiśobhitāḥ ..  
 tatovahi agnijvālā parivṛtāmaho jvalā jvalā .. 7..
 
-tataurvāhamahā nadī puvāhitābhayaṃkarāḥ ...  
-tateovahi asipatra vanenaparivartitāḥ .. 8 ..
+tataurvāhamahā nadī puvāhitābhayaṃkarāḥ ... tateovahi asipatra vanenaparivartitāḥ .. 8 ..
 
 etatsarvalaṃ ghayitvā nivṛ tāha suhṛjjanāḥ ..  
 māturgabharbhātyathākaṣṭa bhavatinirgataṃ stathā .. 9 ..
@@ -3870,8 +3780,7 @@ kṛtāṃtasyakathāṃśrutvā suhūñjanāḥ subismitāḥ ..10..
 
 tadāsuhṛjjanāsarve prābhyanandanpuvodhitāḥ .. .. itiśrīvikumānandaviraci tāyāṃ adbhuta kuladīpadhamrmarājakathāyāṃtandrāyāṃ kuladīpa yamasyāntaraddhārātyutyāgatapuśaṃ sā ṣaṣṭado 'dhyāyaḥ .. 16 ..
 
-athāvukīta buhmadattaṃ jñānada-tomahāvibhuḥ ...  
-ekadā kuladīpāyaguṣṭavisūcikāṃgadām .. 1 ..
+athāvukīta buhmadattaṃ jñānada-tomahāvibhuḥ ... ekadā kuladīpāyaguṣṭavisūcikāṃgadām .. 1 ..
 
 adhovāyumuhagataṃ uddhavāyunirodhitam ..  
 śotalaṃhastapāḍhauca savāṃ gaṃśītalaṃ stathā .. 2 ..
@@ -3884,7 +3793,10 @@ ahoī hāmāyurī rogaṃbhūtasamabruvan .. 4..
 tasminkāleyamadvārā dhamadunāḥ samāgatā ..  
 āgatyapatra pāśena pādāṃguṣṭheṣubaṃdhitama .. 5 ..
 
-kaṭikaṇṭhepuba dhitvātacyā gu saṃputiṣṭhitāḥ .. tasminkāle hita janyā maṃguṣṭāta vanhinirgatam .. 6 ... tathāmadhyamāṃgu ṣṭhāt dhamucāpivinirgatam .. tathaiva caturaguṣṭhāddāyuktāpivinirgatam .. 7 ..
+kaṭikaṇṭhepuba dhitvātacyā gu saṃputiṣṭhitāḥ ..  
+tasminkāle hita janyā maṃguṣṭāta vanhinirgatam .. 6 ...  
+tathāmadhyamāṃgu ṣṭhāt dhamucāpivinirgatam ..  
+tathaiva caturaguṣṭhāddāyuktāpivinirgatam .. 7 ..
 
 pañcāṃgu himavata nīraṃcāpivinitam ..  
 tadākuladīpāya dāhaśītaṃ bhavetkilaḥ .. 8 ..
@@ -3897,9 +3809,8 @@ potaśyāmaṃvicitraṃca vastre ṇaveṣṭhitaṃtathā ..
 vyādhusiṃhāṃ kolamukhā dūtairmanīyate tathā ..  
 tadākārīmayāhṛṣṭha vairoca naṃmahāmunim .. 11 ..
 
-śvatarūpaśāṃtamūrti vajrāsanasamāśritā .. tathākṣobhyaṃsayāhaeṃ
-
-nīlavarṇamahāmunim .. 12..
+śvatarūpaśāṃtamūrti vajrāsanasamāśritā ..  
+tathākṣobhyaṃsayāhaeṃ nīlavarṇamahāmunim .. 12..
 
 pītavarṇaśāṃtarūpaṃ ratnasaṃbhavaśogatam ..  
 amitābharekkanava pām̐ca bajāsana samāśritam 13 ..  
@@ -3913,7 +3824,8 @@ dūtagaṇāḥ kuladīpāya mānīyaṃ yamasannidhau ..
 sāsanāpinaka-tavyaṃ visṛjetsva nive sanam .. 16 ..
 
 dūtyādiṣṭavacaśra vā dūnā māḥputrodhitāḥ ..  
-tadādūtagaṇāsave nirvṛptastaṃpurayayauḥ ... 17 ..  
+tadādūtagaṇāsave nirvṛptastaṃpurayayauḥ . .. 17 ..
+
 nivṛṃrte dūtagaṇāḥ sarve śāṃtabhūtaṃ vicikām ..  
 viṇmūtravamanaṃścaiva śāṃtaṃbhūtantadākilaḥ ..18 ..
 
@@ -3923,8 +3835,7 @@ tadākuladīpena suhṛjjanānsamavṛbot .. 19..
 sahajjanāpūryakhace śugudhvaṃ tusamāhitaḥ .  
 visūcikā mahānyādhiṃ mahāghoraṃ bhayānakama .. 20 ..
 
-pūrvajanmenayāpāpaṃ pukṛtaṃ bahudhākilaḥ ...  
-pāpasyānubhāvena rogabhūtaṃpunaḥ punaḥ .. 21 ..
+pūrvajanmenayāpāpaṃ pukṛtaṃ bahudhākilaḥ ... pāpasyānubhāvena rogabhūtaṃpunaḥ punaḥ .. 21 ..
 
 tasmātsuhṛnjanā, pāpaṃ kadāpipakṛtaṃnahi ..  
 dhamrma medhasadāloke pukartabahudhāki laḥ .. 22..
@@ -3935,7 +3846,11 @@ dharmmeṇaharatepāpaṃ dharmeṇadha nbhavet .. 23 ..
 dhammeṇasvargamāpnoti mokṣaṃ cāpipalabhyate ..  
 tasmātsu hujjanā loke dhammadānaṃpuśasyate .. 24..
 
-dhammaiṇadevalokasya darśanaṃca pulabhyate .. dharmeṇa cavi sūciko rogaṃharatisavadhāḥ ... 25.. visūcikāṃ mahārogenapuyojanamauṣadham .. pūrvaja namasyapāpena rogaṃ bhavatisū cikām ..56..
+dhammaiṇadevalokasya darśanaṃca pulabhyate ..  
+dharmeṇa cavi sūciko rogaṃharatisavadhāḥ . .. 25..
+
+visūcikāṃ mahārogenapuyojanamauṣadham ..  
+pūrvaja namasyapāpena rogaṃ bhavatisū cikām ..56..
 
 visūcyāṃharaṇopāyaṃpāṭhaṃpūjāṃcakārayeta pāṭhapujānubhāvena rogaṃharatisarvathā .. 27 ..
 
@@ -3960,9 +3875,13 @@ yamadūtaḥ samāgṛhya yamapārśanabadhyate .. 33..
 pā śaivaṃdhyā aṃdhakāre nārakenīyatatadā ..  
 aṃdhakārātsamuddhṛtya rauravenīyatetathā .. 34 ..
 
-rauravāccasamuddatya avīcyāṃpacyatekhaluḥ .. avīcyāñcasamuddatya kṣaradhāre punīyate ..3 5.. kṣaradhārātsamāgṛhya nīyateṣu tanārake .. petanadyāṃyamadūtaiḥ pukṣippatetathākhalu ..36 pretanayātsamutsṛjya honakale pujāyate .. hīnakul̤e samāśritya mahārogaṃsamudbhavam . ..37
+rauravāccasamuddatya avīcyāṃpacyatekhaluḥ ..  
+avīcyāñcasamuddatya kṣaradhāre punīyate ..35..
 
-mahārīmānubhāvena hastapādāpudhyate . evaṃsarva mahāduḥkhaṃbhū vāhiruraṇa bhavet .. 3 8 .. tasmācasuhṛjjanā lokā dhampadānaṃkura sadā .. dhammaṃdānānubhāvena sadagātumu cyate .. 39 ..
+kṣaradhārātsamāgṛhya nīyateṣu tanārake .. petanadyāṃyamadūtaiḥ pukṣippatetathākhalu ..36 pretanayātsamutsṛjya honakale pujāyate .. hīnakul̤e samāśritya mahārogaṃsamudbhavam . ..37 mahārīmānubhāvena hastapādāpudhyate . evaṃsarva mahāduḥkhaṃbhū vāhiruraṇa bhavet .. 38 ..
+
+tasmācasuhṛjjanā lokā dhampadānaṃkura sadā ..  
+dhammaṃdānānubhāvena sadagātumu cyate .. 39 ..
 
 dhammadadhanānubhāvena svargaloke prayotihi .. itisamāditśruḥcā suhujja nāḥpuvodhitāḥ .. .. itiśrīvikramānandaviracitāyāṃ acatakuladīpa dhamrmarā jaruthāyā kuladīpāyavis cirogabhūna ghyapu śaṃsā saptadaśo'dhyāyaḥ ..17..
 
@@ -4006,11 +3925,14 @@ yecatrira tnāyasamarpayati supathyabhaiṣajyagaṇānibhastyāḥ ..
 tāmvulaśraṃgādirasāyanāni yecatriratnāyasamaparyaṃti ..  
 divyāṃgasaudaryaguṇābhirāmā bhāṃti teśrīguṇinaḥ surāśca .. 15 ..
 
-vitānamuccevi tanotiye caratnatraye sarvanupābhivaṃdyaḥ .. viśālavaṃśoguṇavānsudhīro mahānubhāvaputhi
+vitānamuccevi tanotiye caratnatraye sarvanupābhivaṃdyaḥ ..  
+viśālavaṃśoguṇavānsudhīro mahānubhāvaputhi tobhavetsaḥ .. 16 ..
 
-tobhavetsaḥ .. 16 ..
+dhvajānvicitrānavarīṣayaṃ ti yecatriratnālaya utsavācaṃ ..  
+seśrī samṛddhā sugugābhirāmā bhāṃtināthādivibhataleca. .. 17..
 
-dhvajānvicitrānavarīṣayaṃ ti yecatriratnālaya utsavācaṃ .. seśrī samṛddhā sugugābhirāmā bhāṃtināthādivibhataleca... 17.. śrīmadhyatākā alāba yati ratnatraya ye surasābhiyuktāḥ .. ukṣmīśvarāsta jinaduṣṭhasaṃghā bhaktyadhīśādisim taleca .. 18 ..
+śrīmadhyatākā alāba yati ratnatraya ye surasābhiyuktāḥ ..  
+ukṣmīśvarāsta jinaduṣṭhasaṃghā bhaktyadhīśādisim taleca .. 18 ..
 
 trāṇisauvarṇamayāniye ca ko śeyadṛṣyairacitānivāca .. suśuvaraṃga maṃpanaiśca puṣyai ratnatraye ye bhpatraropayanti .. 19, .. tebhuparājāvalasiddimaṃto lakṣmīśva rāḥsa hitārtha kāmāḥ .. sahammakāmā guṇaralapaṇo baṃdyābhavatipravaraddhirmataḥ .. 20..
 
@@ -4024,14 +3946,18 @@ nadurgātaṃtesalattabu jatisvargaprayātāsamagārabhūte ..
 punaḥ pājñānadattā vṛhada taṃ svaśiṣyakama 23 ..  
 śu ṇa va hi hahmadatta dānapāla viśeṣa gam .. 24 ..
 
-bhūmaudukulasukumāravicitrapaṭa saṃtā rakhetsugatacaparikramāya .. ye nāpitevipṛlabhogyamahānidhāna tenāvanīpatirabhū sabhave butasya .. bhūpaṭasya ....25.. nakiśviduṣṇodakapādamevaca suśītalaṃsvacchasugeṃdhike tathā .. pukṣālpapādau surātasyaśraddhayātataḥ kuvairatdamupetyasaunaraḥ .. pādārthaḥ .. 26 ..
+bhūmaudukulasukumāravicitrapaṭa saṃtā rakhetsugatacaparikramāya ..  
+ye nāpitevipṛlabhogyamahānidhāna tenāvanīpatirabhū sabhave butasya ..  
+bhūpaṭasya .. ..25..
+
+nakiśviduṣṇodakapādamevaca suśītalaṃsvacchasugeṃdhike tathā ..  
+pukṣālpapādau surātasyaśraddhayātataḥ kuvairatdamupetyasaunaraḥ ..  
+pādārthaḥ .. 26 ..
 
 supītavāsārpitabhūmiṇḍale parikumāryapukarotilīlayā ..  
 tathāgatasyāryagaṇotamaspa vācaupamāṃsadyabhahībhujeśvaraḥ .. 27 ..
 
-pītavāsaraya ..  
-vikīyatenasapuṣparā jiko mo nondrasaghāryagaṇītamāgataḥ ..  
-bhavaṃtyasāṃkāṃtivapurdhanādhipaḥ pravuṣvavṛddhatvāpadaṃyayausudhi .. 28 ..
+pītavāsaraya .. vikīyatenasapuṣparā jiko mo nondrasaghāryagaṇītamāgataḥ .. bhavaṃtyasāṃkāṃtivapurdhanādhipaḥ pravuṣvavṛddhatvāpadaṃyayausudhi .. 28 ..
 
 puṣparājikasya . .. śrīkhaṇḍa kunkuma suśobhita candanāca kurvantitesatirakānsa ibuddhasaṃdhaiḥ .. 29 ..
 
@@ -4039,30 +3965,32 @@ teāpnuvantijagatāṃtilakopamatvam saundaryarūpaṃ pṛthudravyavi śālava�
 
 tiṭakasya .. kāśmīraśīlamṛganābhisugaṃ dhidravyaṃ ye sauga tasyavapṛṣipatilepayanti .. sambuddhavaṃśavipulaṃcasugaṃdhadehaṃ teṣāṃbhavaṃtiparamabhogyamahā nidhānam .. 31 ..
 
-sugandhale panasya .. svarṇasyatilakaṃ saṃghaḥ śraddhayāya cadāsyati śuddha tejābhivarṇāyatribhaveṣu sajāyate .. 32..
+sugandhale panasya ..  
+svarṇasyatilakaṃ saṃghaḥ śraddhayāya cadāsyati śuddha tejābhivarṇāyatribhaveṣu sajāyate .. 32..
 
 svarṇa tilakasya ..  
 puvālamuktādyapiratnamā lāsaṃghebhyaḥ śraddhānvitaugopudadyāt ..  
 dravyādhidravyavibhavabhavatyadhīnaḥ saṃbhāvikośā puruṣobhavanti ..33 ..
 
-muk_ādimālāyāḥ .. sarvatāthāgatālaṃkṛtasabhaba molaudandatiya saupusannacintanasahiglakhacitaṃ makuṭañcayatnān .. 34 ..
+mukādimālāyāḥ .. sarvatāthāgatālaṃkṛtasabhaba molaudandatiya saupusannacintanasahiglakhacitaṃ makuṭañcayatnān .. 34 ..
 
 sampūjyadevādhikasaṃgha sahenasamahādareṇa sambuddhavodhimahāsukhamāśrayeṣu divanayaṃti .. 35 ..
 
 ratnamakuṭasya yajñopavīta sukumāravā sasapādayantihagaṇotamasya ..  
 bhūyoṣṭhakoṣa samavā 85 bhūpasteprā pnuvatīndrapadaṃ viśālavastraṃ .. 36 ..
 
-divyaṃkāṣāyavastrasahigairikaṣābhiliptaṃ pātha rāṃcasaha cīvarasaṃghabare puyena .. dadyātsajātauyatiṣu putibhiputibhiḥsajanme naśīyate śītavasanenanahiye ṣṭitena .. 37 ..
+divyaṃkāṣāyavastrasahigairikaṣābhiliptaṃ pātha rāṃcasaha cīvarasaṃghabare puyena ..  
+dadyātsajātauyatiṣu putibhiputibhiḥsajanme naśīyate śītavasanenanahiye ṣṭitena .. 37 ..
 
 cīvarakāṣāyavastrasya ..  
 govārijāṃbavidhatva sugandhiyukta śravānvitaṃ sumanasāṃputipādayanti ..  
 yesogatārya sahasāsanasādhikebhya ste pāpnutisarañjanamahendralakṣmī .. 38 ..
 
-puṣyamāṭhāyāḥ .. chatrībhūto bhavantijagata mātāpatra pudānāt chayāramye vasatisaruciraṃ līlayārājalakṣmī .. dhammasvāmī bhavati niyatta sarva lokasyanāthaḥ.. 39 ..
+puṣyamāṭhāyāḥ ..  
+chatrībhūto bhavantijagata mātāpatra pudānāt chayāramye vasatisaruciraṃ līlayārājalakṣmī ..  
+dhammasvāmī bhavati niyatta sarva lokasyanāthaḥ .. 39 ..
 
-chatradānasya .. sāyojika sahaja saurabhadhūpavāsa bhaba vyādadātisagatā yasasādhikāya .. te prāpnuvaṃ tavipṛṭhaṃdhanadhānyabhogān savuddhamavyaya
-
-parde khaluyelabhante ..40..
+chatradānasya .. sāyojika sahaja saurabhadhūpavāsa bhaba vyādadātisagatā yasasādhikāya .. te prāpnuvaṃ tavipṛṭhaṃdhanadhānyabhogān savuddhamavyaya parde khaluyelabhante ..40..
 
 eksya .. taitilā jyeṣu ca diptadīpaṃ ye sāṃdhikāṣaputipā dayaṃti .. sadarśanīyonayanābhirāmābhavaṃtitedivyasukhopabhogī .. 41 ..
 
@@ -4078,7 +4006,13 @@ bhogyeśvaro bhavatiyobhu viśāṃtamāne satkāyavākyamanasājinasādhikāya 
 
 lādukādipūpa sya .. pañcāmṛteḥ pañcasugaṃdha ranĕduvīkṣataiḥ kuṇḍasalājatoyaḥ .. yenārghadānaṃ pukarotise ghaṃ teprāpnuvaṃ tisukhamānidhānama 45 .. arghācamanasya .. sauvarṇaruṣpaṃ vividhadhātujam kamarthakā śālodane suparipūrṇa supiṇḍapātram .. bhaktyādadātisugatāryagaṇa ptamāyaṃ syāttasyapuṇyamasa puṇyamasa maṃphalama pume yam ..46 ..
 
-piṇḍapātrasya .. māhiṣyagora savaraṃkani kāntritaṃya prakṛtyatandulamahodakamodanaṃte .. tasmaidadaṃ tisatataṃ jinasāṃdhikāya te pā pnuvaṃtyañchatabhāgyasarājalakṣmī ... 47 .. kṣīrodtasya .. vaṭavānsthānasaṃpannorājābha vaṃtimahaddhikāḥ .. saghebhyobhojanaṃdakṣā sarvatra sukhamedhate .. 48 ..
+piṇḍapātrasya ..  
+māhiṣyagora savaraṃkani kāntritaṃya prakṛtyatandulamahodakamodanaṃte ..  
+tasmaidadaṃ tisatataṃ jinasāṃdhikāya te pā pnuvaṃtyañchatabhāgyasarājalakṣmī . .. 47 ..
+
+kṣīrodtasya ..  
+vaṭavānsthānasaṃpannorājābha vaṃtimahaddhikāḥ ..  
+saghebhyobhojanaṃdakṣā sarvatra sukhamedhate .. 48 ..
 
 bhojanasya .. a śvatthamappādyamamārgakāṣṭheyo saudadaṃ tisu gate sahidantakāṣṭham .. himasyavarṇānvitasabha danaḥśucauviśuddhavimalaṃpubhañcakāśam .. 49 ..
 
@@ -4092,21 +4026,21 @@ naṃdalasya śuddhasphaṭikarsa kārśa rajasavasarū nvitam .. .. latraṇa�
 
 tailasya .. karpūramodābhisugaṃdhitoyaḥ pukṣālanā yamukhapāta viśuddhi nāya.. dada tiyosausugatasyaśraddhayā saṃśuddhavaṃśavipulaṃ camahānidhānam .. 54..
 
-ā cananatya ..  
-navyādhiroga' nacavṛddabhāva mārogyatānityamanaṃ tabhogyaṃḥ ..  
-bhavetsudhīrīsu viśālavaṃśo bhaiṣajyadānālabhateṃ manoccam .. 35 ..
+ā cananatya .. navyādhiroga' nacavṛddabhāva mārogyatānityamanaṃ tabhogyaṃḥ .. bhavetsudhīrīsu viśālavaṃśo bhaiṣajyadānālabhateṃ manoccam .. 35 ..
 
 bhaiṣajyasya .. rājāyaccakavatīdhanu rati kuliśa īnhi kuntādivarṣe nābhinnādivyade hai. bhavatiri pugaṇaiścāpadhuṣyodhanādhyaḥ pāyacchatyumbu jānoyadūhamunivare kāṃśabhāṇḍādidānam .. saṃgha saṃsārasāra puvarasurana taṃyātibuddhatvameṣaḥ .. 56 ..
 
-tāmrādikaṃ śubhāṃjanasya śubhāṃjanasya .. yathānulabhyatedravyadakṣaṇāyaḥ puyuti dharmārtha kāmamokṣa capāpnuvaṃtibhaktimānasaḥ .. evametadvidhānena deśayitvānara vipaḥ .. yathātathāgatāyārhante dīpaṃkaramunīśvaram .. 37 ..
+tāmrādikaṃ śubhāṃjanasya śubhāṃjanasya ..  
+yathānulabhyatedravyadakṣaṇāyaḥ puyuti dharmārtha kāmamokṣa capāpnuvaṃtibhaktimānasaḥ ..  
+evametadvidhānena deśayitvānara vipaḥ ..  
+yathātathāgatāyārhante dīpaṃkaramunīśvaram .. 37 ..
 
 dakṣaṇā .. yatyānaṃdaṇagāṃ dhaṃvakṛtiguṇayuta kalpitaṃ bhṛṣṭināśi .. upmāghātoṣṇavālaḥ puśamanacaturaṃ pippalīkha ṇḍacaṇam .. grīṣmakāle yabhinaṃśaśikarasahaśaṃbhāṃjanesaṃ sthitamtata datvāsaghe pubhaktya amarabhuvanagatodivyamāpnotipānam .. 57..
 
 pānakasya .. athakhalurājāsavandhayi vā bhagavaṃtame tadavocat .. ayame saphalaṃjanma saphalaṃ jīvitaṃ came .. adhabuddakuleto buddhaputrosmitāmputam .. parābhavaṃtusadāsakhi āyurārogyasampadam .. 58 ..
 
-itiśrīvikramānandaviracitāyo añjuna kuladīpa dharmarājakathāyāṃ pūjādānapusadmā
+itiśrīvikramānandaviracitāyo añjuna kuladīpa dharmarājakathāyāṃ pūjādānapusadmā aṣṭādaśo 'dhyāyaḥ ... 18 ..
 
-aṣṭādaśo 'dhyāyaḥ ... 18 ..  
 athānuvīt jñānadanto budantasvaśipyakam ..  
 ekadā kalavisyavanasatvasyattikam .. 1 ..
 
@@ -4128,14 +4062,14 @@ deśayātrāmpukurvitvā svagṛhenīyataratadā .. 6..
 svaga he saṃṭve śivā nityapūrjāpukārayet ..  
 bajusatvānubhāvena dānaṃ kartṛnsamicchitaḥ .. 7 ..
 
-nirmi vvāsvagṛhe nikaṭe dānaśālāṃ suśobhitām ..  
-taṇḍulānicadravyāṇi dhānyādivividhā nicā 8 ..  
-phaṭa mūlādipānātisarvopakaraṇānica...  
-etaiḥ sabaiḥ parayitvā dānaṃ kaḥ tunsa miḍitaḥ .. 9 ..
+nirmi vvāsvagṛhe nikaṭe dānaśālāṃ suśobhitām .. taṇḍulānicadravyāṇi dhānyādivividhā nicā 8 .. phaṭa mūlādipānātisarvopakaraṇānica... etaiḥ sabaiḥ parayitvā dānaṃ kaḥ tunsa miḍitaḥ .. 9 ..
 
 tadāmunīśvarodhīmān dīpaṃkarā disaugatāḥ ... .. āgatyadānaśālāyāṃṣu veśitāyathā kumāt .. 10 ..
 
-savaṃ dānaṃgṛhītvāce āśirvādandadantute dānadhammonubhā vena ca teyāyātsukhāva .. ... 11 .. dūtyāśiṣadecaṃśrutvā kuṭadopasaharṣitaḥ .. tadā kurur̤ī rena dorṣa karā disaugatān .. 12 ..
+savaṃ dānaṃgṛhītvāce āśirvādandadantute dānadhammonubhā vena ca teyāyātsukhāva .. ... 11 ..
+
+dūtyāśiṣadecaṃśrutvā kuṭadopasaharṣitaḥ ..  
+tadā kurur̤ī rena dorṣa karā disaugatān .. 12 ..
 
 pādābje vaṃdanā kṛtvā kṣamāpaṇaṃ tadākṛtam ..  
 bhagavanmuniśārdula mamoparikṣamāṃkuruḥ .. 13 ..
