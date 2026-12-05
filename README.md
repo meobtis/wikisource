@@ -52,7 +52,8 @@ the text runs on; each verse closed by a number between double dandas is set apa
 it clearly; page markers and bare leaf numbers are removed. Machine translations that follow the manuscript text on a
 page are removed, from the files listed in the script. Signs typed in a way that is not Devanāgarī spelling (a vowel
 sign in two parts, U+093A for the anusvāra, a virāma beside a vowel sign) are put right. `data/front.tsv` holds front
-matter assessed later.
+matter assessed later. A leaf that stands in the scan where it cannot belong is set before the first page (an-94,
+page 2; see the script).
 
 `transliterate.py` (which needs the Aksharamukha package) then writes the romanised file of every Sanskrit or mixed
 Buddhist text from the converted Devanāgarī, paragraph for paragraph and verse line for verse line. The scripts also

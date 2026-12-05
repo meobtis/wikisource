@@ -41,6 +41,11 @@ ALSO_TRANSLATED = {"an-88": "मुख्यतया म देवताहर�
 # A page whose first line, beginning with these words, finishes the last line of the page before.
 CONTINUES = {"an-88": "तं ॥ डाक"}
 
+# Leaves that stand in the scan where they cannot belong, by page: they are set before the first page. In an-94 page 2
+# is a whole leaf of two dhāraṇīs (Vairocana, Akṣobhya) with its closing ornament; page 1 breaks off inside a word
+# ("बोधिसत्वे") that page 3 completes ("न महा सत्वेन").
+STRAY_LEAVES = {"an-94": (2,)}
+
 DANDA = r"(?:॥|।।|\|\||\.\.(?!\.)|।|\||(?<=\s)\.(?=\s|$))"
 DOUBLE = r"(?:॥|।।|\|\||(?<!\.)\.\.(?!\.))"
 SECTION = r"(?:॥\s॥|।।\s।।|\.\.\s\.\.)"
@@ -251,8 +256,28 @@ def assessed(name: str):
             yield row.split("\t")[1:]
 
 
+def apart(groups: list, lines: list, count: int) -> list:
+    """The groups of lines, none running on from the ``count`` leaves moved to the head into the text after them."""
+    starts = [n for n, line in enumerate(lines) if PAGE.match(line.strip())]
+    first = starts[count]  # the marker of the first page that was not moved
+    return [part for group in groups for part in ([n for n in group if n < first], [n for n in group if n > first])
+            if part]
+
+
+def stray_first(body: str, pages: tuple) -> str:
+    """The transcription with the given pages moved before its first page."""
+    parts = re.split(r"(?m)^(?=<!--\s*page )", body)
+    moved = [part for part in parts if any(re.match(rf"<!--\s*page {n}\s*-->", part) for n in pages)]
+    if len(moved) != len(pages):
+        raise ValueError(f"pages {pages} not found")
+    rest = [part for part in parts[1:] if part not in moved]
+    return "".join([parts[0]] + [part.rstrip("\n") + "\n\n" for part in moved + rest]).rstrip("\n")
+
+
 def convert(path, front, body, log) -> str:
     body = normalise(body.rstrip("\n"))
+    if number_of(path) in STRAY_LEAVES:
+        body = stray_first(body, STRAY_LEAVES[number_of(path)])
     for key, value in assessed(path.stem):
         typed = value == "true" if key == "buddhist" else int(value) if key == "pages" else value
         front.set(key, typed, after="language")
@@ -268,8 +293,11 @@ def convert(path, front, body, log) -> str:
     if plan["removed"]:
         total = int(front.get("machine_translations_removed") or 0) + len(plan["removed"])
         front.set("machine_translations_removed", total, after="buddhist")
+    groups = plan["groups"]
+    if number_of(path) in STRAY_LEAVES:
+        groups = apart(groups, lines, len(STRAY_LEAVES[number_of(path)]))
     blocks = []
-    for group in plan["groups"]:
+    for group in groups:
         text = layout.join(join_numbers([PAGE.sub("", lines[n]).strip() for n in group]), log)
         if text:
             blocks.extend(blocks_for(text, log))
