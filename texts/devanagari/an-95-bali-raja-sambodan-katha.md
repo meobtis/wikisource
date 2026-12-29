@@ -1,20 +1,53 @@
 ---
-title: "Bali Raja Sambodan Katha"
-wikisource_index: "https://wikisource.org/wiki/Index%3AAN_95_Bali_Raja_Sambodan_Katha.pdf"
-source_url: "https://wikisource.org/wiki/Index%3AAN_95_Bali_Raja_Sambodan_Katha.pdf"
+title: Bali Raja Sambodan Katha
+wikisource_index: https://wikisource.org/wiki/Index%3AAN_95_Bali_Raja_Sambodan_Katha.pdf
+source_url: https://wikisource.org/wiki/Index%3AAN_95_Bali_Raja_Sambodan_Katha.pdf
 language: mixed
 script: deva
 buddhist: true
-language_note: "Sanskrit with Newar or Old Newar glosses and songs (assessed by reading samples)"
+language_note: Sanskrit with Newar or Old Newar glosses and songs (assessed by reading samples)
 machine_translations_removed: 0
-source_scan: "https://commons.wikimedia.org/wiki/File:AN_95_Bali_Raja_Sambodan_Katha.pdf"
+source_scan: https://commons.wikimedia.org/wiki/File:AN_95_Bali_Raja_Sambodan_Katha.pdf
 pages: 34
 proofreading: "level 1: 31, level 3: 2"
-proofread: "second pass against the scan, 2026-11-22; pages 3-34"
-note: "Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR."
+proofread: second pass against the scan, 2026-11-22; pages 3-34
+note: Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR.
+english_title: The Story of Lokeśvara's Instruction of King Bali
+summary: A bilingual Sanskrit-verse and Newar-prose retelling in which the Buddha Śākyasiṃha recounts Lokeśvara's descent to the underworld to instruct the demon king Bali in taking refuge in the Three Jewels, offering alms, exchanging self and others, patience, and striving.
+intro_updated: 2026-12-30
 ---
 
 # Bali Raja Sambodan Katha
+
+## Introduction
+
+### Background
+
+The *Balirājasaṃbodhanakathā* ("The Story of the Instruction of King Bali") is a bilingual devotional narrative from Nepal in which each Sanskrit verse is paired with a prose rendering in Newar (Nepal Bhasa). Its central episode—Lokeśvara (Avalokiteśvara) descending to the underworld (*pātāla*) to rescue and instruct the demon king Bali, framed as a discourse spoken by the Buddha to the bodhisattva Sarvanīvaraṇaviṣkambhin—belongs to the *Kāraṇḍavyūha* tradition.[^studholme2002] Studying the earlier prose *Kāraṇḍavyūha Sūtra*, Alexander Studholme shows how the narrative draws Purāṇic mythology—specifically the story of Bali's defeat by Viṣṇu in his dwarf form (*Vāmana*) and confinement in *pātāla*—into a Mahāyāna framework in which Avalokiteśvara stands supreme over Brahmanical deities and Bali repents his pride to turn toward the Dharma.[^studholme2002] The *Kāraṇḍavyūha* was also translated into Chinese in the late tenth century by Tianxi Zai as the *Foshuo Dasheng zhuangyan baowang jing* (T 1050) and into Tibetan as Toh 116.[^t1050]
+
+In medieval Nepal, the *Kāraṇḍavyūha* was recast into an expanded verse scripture, the *Guṇakāraṇḍavyūha*, which holds a central place in Newar Buddhism.[^tuladhar2006] As Will Tuladhar-Douglas explains in his study of fifteenth-century Newar Buddhism, the *Guṇakāraṇḍavyūha* belongs to a regional genre of "garland texts" (*mālā*) that reworked Indian Mahāyāna narratives for Newar ritual and devotional life—in part by weaving substantial passages from Śāntideva's *Bodhicaryāvatāra* directly into the verse narrative.[^tuladhar2006] Todd Lewis likewise notes how bilingual Sanskrit-and-Newar storytelling literature brought Mahāyāna narratives and ethical instruction directly to Newar lay and monastic audiences.[^lewis2000]
+
+### Summary
+
+Opening with homage to Lokanātha (*oṃ namaḥ lokanāthāya*), the work pairs each Sanskrit verse with a Newar prose explanation and closes after the final explanation on striving without a separate colophon. In the opening frame, the bodhisattva Sarvanīvaraṇaviṣkambhin bows to Bhagavān Śākyasiṃha and asks to hear more of the excellence of Lokeśvara's true Dharma, prompting Śākyasiṃha to recount Lokeśvara's visit to King Bali.
+
+- **Lokeśvara's arrival and Bali's plea:** Lokeśvara, son of the Tathāgata, descends to the underworld (*pātāla*) to rescue beings and enters the assembly of the daitya king Bali, who dwells there with his household after being subdued by Vāmana. Recognising the radiant visitor, Bali falls at his feet with his retinue, rejoices that he is freed from bondage, seats Lokeśvara on a jewelled throne inside his palace, worships him, and asks him to draw him and his people—who wander in the ten unwholesome paths and fear ageing and death—out of the ocean of cyclic existence into the Dharma that accomplishes awakening.
+- **Refuge in the Three Jewels and the merit of offering:** Lokeśvara teaches Bali to remember, bow to, and take refuge in the Three Jewels and worship Dharmadhātu (glossed in Newar as *Dharmadhātu Vāgīśvara*) and the Saṅgha, leading beings to Sukhāvatī or the Jina's abode. He declares that the merit of offering even a single alms-bowl (*piṇḍapātra*) with confidence to an arhat or the Three Jewels exceeds any possible count—more than the drops in all oceans and rivers, grains of sand, leaves, or raindrops, and more than all beings practising the optimal life (*brahmacarya*) on the ten bodhisattva stages—and explains that devotion to the Three Jewels brings the perfections (*pāramitā*) to completion, overcomes Māra's hosts, and leads to the three kinds of awakening.
+- **Bali's confession and bodhisattva conduct:** Weeping, Bali confesses that under the sway of non-Buddhist teachers (*tīrthika*) he sacrificed deer, birds, fish, and other creatures, resulting in his present captivity. The remaining verses set out teachings on bodhisattva conduct: giving rather than hoarding for oneself, letting go of self-grasping by exchanging one's own ease for the relief of others' dissatisfaction, practising patience (*kṣānti*) and conquering anger (since hatred destroys merit built up over a thousand aeons and wrongdoers act under the force of causes), honouring sentient beings as a field equal to the Jinas (since pleasing beings pleases the Buddhas and harming them pains them), and cultivating striving (*vīrya*) and restraint (*śīla*, *saṃyama*) as the raft across cyclic existence.
+
+### About this edition
+
+A transcription in Devanāgarī of a Nepalese manuscript in Archive Nepal's Nepalbhasa manuscripts collection ("Bali Raja Sambodan Katha"), digitised with UNESCO and the Asha Archives and transcribed on Wikisource by volunteers. On Wikisource 31 pages of the scan stood at proofreading level 1 (unproofread OCR) and two at level 3; pages 3 to 34 of the Markdown text were proofread a second time against the scan on 22 November 2026. The text is of mixed language, Sanskrit with Newar or Old Newar glosses and songs, and the transcription is licensed CC BY-SA 4.0.[^archive95][^commons95][^record95]
+
+[^studholme2002]: Studholme, A. (2002). *The origins of Oṃ Maṇipadme Hūṃ: A study of the Kāraṇḍavyūha Sūtra*. State University of New York Press.
+[^t1050]: Tianxi Zai (Trans.). (n.d.). *Foshuo Dasheng zhuangyan baowang jing* [佛說大乘莊嚴寶王經, Taishō Tripiṭaka No. 1050, Vol. 20]. CBETA Online. https://cbetaonline.dila.edu.tw/en/T1050_001
+[^tuladhar2006]: Tuladhar-Douglas, W. (2006). *Remaking Buddhism for medieval Nepal: The fifteenth-century reformation of Newar Buddhism*. Routledge.
+[^lewis2000]: Lewis, T. T. (2000). *Popular Buddhist texts from Nepal: Narratives and rituals of Newar Buddhism*. State University of New York Press.
+[^archive95]: Archive Nepal. (n.d.). *Bali Raja Sambodan Katha* [Manuscript, Nepalbhasa manuscripts collection]. Archive Nepal. Retrieved November 22, 2026, from https://www.archivenepal.org/search?q=Bali%20Raja%20Sambodan%20Katha
+[^commons95]: Wikimedia Commons contributors. (n.d.). *File:AN 95 Bali Raja Sambodan Katha.pdf*. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:AN_95_Bali_Raja_Sambodan_Katha.pdf
+[^record95]: MEOBTIS. (n.d.). *Bali Raja Sambodan Katha* [Transcription, Markdown record]. MEOBTIS Wikisource repository. Retrieved December 2, 2026, from https://github.com/meobtis/wikisource/blob/main/texts/romanized/an-95-bali-raja-sambodan-katha.md
+
+## Text
 
 वलि राजा संवोधनकथा मूल भाषा सहितंम् पत्र ४०
 
