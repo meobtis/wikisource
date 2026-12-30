@@ -14,7 +14,8 @@ proofread: second pass against the scan, 2026-11-22; pages 2, 3, 4, 5, 6
 note: Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR.
 summary: An incomplete Sanskrit verse account of the monthly Upoṣadha observance in which Upagupta tells King Aśoka how the Buddha instructed the brahmin Vasiṣṭha to replace his hundred-year fast with the eight-day Lokeśvara rite.
 intro_updated: 2026-12-30
-category: narratives/avadana
+category: narratives/vrata-purana
+source_category: narratives/avadana
 ---
 
 # Uposadhāvadāna

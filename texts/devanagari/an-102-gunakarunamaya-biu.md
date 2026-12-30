@@ -14,7 +14,8 @@ proofread: second pass against the scan, 2026-11-22; pages 1, 2, 33, 60
 note: Transcribed by Wikisource volunteers from a manuscript scan digitised with UNESCO; some pages are unproofread OCR.
 summary: A twenty-chapter Nepalese verse sūtra in which Upagupta recounts to King Aśoka how the Buddha Śākyamuni, questioned by Sarvanīvaraṇaviṣkambhin, taught the qualities and deeds of the bodhisattva Avalokiteśvara (Lokeśvara).
 intro_updated: 2026-12-30
-category: sutra/mahayana-sutra
+category: sutra/pure-land
+source_category: sutra/mahayana-sutra
 ---
 
 # Guṇakāraṇḍavyūha
