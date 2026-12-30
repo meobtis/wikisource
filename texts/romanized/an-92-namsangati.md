@@ -37,6 +37,7 @@ parallels:
     title: 聖妙吉祥真實名經
     url: https://cbetaonline.dila.edu.tw/en/T1190_001
 intro_updated: 2026-12-30
+category: tantra/tantras
 ---
 
 # Nāmasaṅgīti

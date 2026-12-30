@@ -20,6 +20,7 @@ note: Transcribed by Wikisource volunteers from a manuscript scan digitised with
 english_title: Newar Caryāgīti
 summary: A Newar Vajrayāna ritual handbook containing caryāgīti songs in Sanskrit and vernacular verse with rāga, tāla, and refrain markings alongside Nepal Bhasa liturgical directions.
 intro_updated: 2026-12-30
+category: tantra/giti
 ---
 
 # Caryāgīti

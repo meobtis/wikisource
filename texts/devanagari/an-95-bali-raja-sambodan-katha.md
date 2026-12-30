@@ -15,6 +15,7 @@ note: Transcribed by Wikisource volunteers from a manuscript scan digitised with
 english_title: The Story of Lokeśvara's Instruction of King Bali
 summary: A bilingual Sanskrit-verse and Newar-prose retelling in which the Buddha Śākyasiṃha recounts Lokeśvara's descent to the underworld to instruct the demon king Bali in taking refuge in the Three Jewels, offering alms, exchanging self and others, patience, and striving.
 intro_updated: 2026-12-30
+category: narratives/avadana
 ---
 
 # Bali Raja Sambodan Katha

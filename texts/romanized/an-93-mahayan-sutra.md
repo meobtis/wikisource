@@ -20,6 +20,7 @@ note: Transcribed by Wikisource volunteers from a manuscript scan digitised with
 english_title: The Tale of Dharmarāja and the Marvellous Kuladīpa
 summary: A Sanskrit verse narrative in nineteen chapters, attributed in its colophons to Vikramānanda, teaching the results of wholesome and unwholesome actions and the merit of giving through nested dialogues and the story of Kuladīpa's journey to Yama Dharmarāja's city.
 intro_updated: 2026-12-30
+category: narratives/avadana
 ---
 
 # Dharmarājakathā

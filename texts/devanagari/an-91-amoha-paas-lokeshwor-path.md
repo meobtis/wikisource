@@ -31,6 +31,7 @@ parallels:
     title: 佛說聖觀自在菩薩不空王祕密心陀羅尼經
     url: https://cbetaonline.dila.edu.tw/en/T1099_001
 intro_updated: 2026-12-30
+category: tantra/dharani
 ---
 
 # Amoghapāśahṛdaya Mahāyāna Sūtra

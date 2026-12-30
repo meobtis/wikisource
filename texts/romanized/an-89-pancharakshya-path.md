@@ -62,6 +62,7 @@ parallels:
     title: gsang sngags chen po rjes su 'dzin pa'i mdo
     url: https://84000.co/translation/toh563
 intro_updated: 2026-12-30
+category: tantra/dharani
 ---
 
 # Pañcarakṣā

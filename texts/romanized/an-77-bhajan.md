@@ -48,6 +48,7 @@ parallels:
     title: 佛說壞相金剛陀羅尼經
     url: https://cbetaonline.dila.edu.tw/en/T1417_001
 intro_updated: 2026-12-30
+category: tantra/dharani
 ---
 
 # Grahamātṛkā, Vasudhārā-nāmāṣṭottaraśataka and Vajravidāraṇā dhāraṇīs
